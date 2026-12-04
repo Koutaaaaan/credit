@@ -113,6 +113,7 @@ export function ResultScreen({
   judgedAt,
   unverifiedId,
   transferred,
+  selfImported = false,
   toast,
   onCloseToast,
   onLogout,
@@ -128,6 +129,8 @@ export function ResultScreen({
   unverifiedId: boolean;
   // 出席番号401以降（転籍・編入学）.
   transferred: boolean;
+  // Rules imported by the student from their own handbook PDF (参考).
+  selfImported?: boolean;
   toast: string;
   onCloseToast: () => void;
   onLogout: () => void;
@@ -574,6 +577,11 @@ export function ResultScreen({
             {transferred && (
               <span className="meta-warn">
                 転籍・編入学の学籍番号：認定単位などは教務窓口で確認してください
+              </span>
+            )}
+            {selfImported && (
+              <span className="meta-warn">
+                参考判定：卒業条件はあなたが学生便覧から取り込んだもので、大学・このサイトは確認していません
               </span>
             )}
           </div>

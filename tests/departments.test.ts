@@ -64,8 +64,24 @@ describe("学籍番号の2文字目で学科を決める", () => {
     expect(p.curriculumId).toBe(curricula[dept as keyof typeof curricula].id);
     expect(p.departmentLabel).toBe(label);
   });
-  it("2025年度入学など未登録の年度は対象外", () =>
-    expect(parseStudentNumber("J225001").supported).toBe(false));
+  it("2025年度入学など未登録の年度は対象外（便覧から自分で取り込める）", () => {
+    const p = parseStudentNumber("J225001");
+    expect(p.supported).toBe(false);
+    expect(p.selfImport).toEqual({
+      facultyId: "information",
+      facultyLabel: "情報学部",
+      entryYear: 2025,
+      departments: [{ id: "id", label: "情報デザイン学科" }],
+    });
+  });
+  it("未登録の年度のJXは4学科から選んで取り込む", () =>
+    expect(
+      parseStudentNumber("JX26001").selfImport?.departments.map((d) => d.id),
+    ).toEqual(["ic", "cs", "id", "is"]));
+  it.each(["AX24001", "J424001", "J124241"])(
+    "%s は取り込みの対象にしない（学部・学科が分からない、または対応済み）",
+    (id) => expect(parseStudentNumber(id).selfImport).toBeUndefined(),
+  );
 });
 
 describe("学籍番号JX（学科未定）と転籍・編入学（学生便覧）", () => {

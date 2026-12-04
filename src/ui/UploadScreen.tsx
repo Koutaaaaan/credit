@@ -24,6 +24,7 @@ export function UploadScreen({
   department,
   entryYear,
   onChangeDepartment,
+  onRedoImport,
   transferred,
   onLogout,
   onJudge,
@@ -33,6 +34,8 @@ export function UploadScreen({
   entryYear: number;
   // JX students picked the department themselves and may change it here.
   onChangeDepartment?: () => void;
+  // The rules were imported from the student's handbook PDF (参考): redo it.
+  onRedoImport?: () => void;
   // 出席番号401以降（転籍・編入学）.
   transferred: boolean;
   onLogout: () => void;
@@ -147,10 +150,23 @@ export function UploadScreen({
           <div className="account-info" style={rise(600)}>
             <div className="account-head">
               <span className="label-muted">
-                {onChangeDepartment
-                  ? "選択した所属"
-                  : "Googleアカウントから確認した情報"}
+                {onRedoImport
+                  ? "便覧から取り込んだ条件（参考）"
+                  : onChangeDepartment
+                    ? "選択した所属"
+                    : "Googleアカウントから確認した情報"}
               </span>
+              {onRedoImport && (
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  iconLeft="refresh-cw"
+                  disabled={phase === "selected" || busy}
+                  onClick={onRedoImport}
+                >
+                  取り込み直す
+                </Button>
+              )}
               {onChangeDepartment && (
                 <Button
                   variant="ghost"
@@ -172,6 +188,11 @@ export function UploadScreen({
                 <span className="num">{entryYear}</span>年度
               </dd>
             </dl>
+            {onRedoImport && (
+              <p className="account-note warn">
+                この入学年度の卒業条件は、あなたが学生便覧から取り込んだものです。大学やこのサイトが確認したものではないため、結果は参考にとどめてください。
+              </p>
+            )}
             {transferred && (
               <p className="account-note warn">
                 転籍・編入学の学籍番号（出席番号401以降）です。認定された単位や適用されるカリキュラムは、教務窓口で確認してください。

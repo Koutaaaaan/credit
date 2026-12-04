@@ -34,6 +34,15 @@ export function masterFor(c: Pick<Curriculum, "faculty" | "entryYear">) {
   return m;
 }
 export const registry = all.filter((c) => c.releaseStatus === "verified");
+// A curriculum the student imported from their own handbook PDF (参考判定) for
+// an entry year that has no data here: its master is found by masterFor too.
+// Never replaces an imported (official) year.
+export function registerSelfImported(c: Curriculum, m: CourseMaster) {
+  const key = `${c.faculty}/${c.entryYear}`;
+  if (all.some((x) => `${x.faculty}/${x.entryYear}` === key))
+    throw new Error("この入学年度は対応済みです");
+  masters.set(key, m);
+}
 // コンピュータ科学科 2024 (hand-checked first, docs/evidence.md): the reference
 // curriculum of the tests.
 export const official = all.find(
@@ -121,6 +130,18 @@ export function parseStudentNumber(input: string) {
     ? undefined
     : registry.find((x) => x.id === choices[0]?.curriculumId);
   const supported = undecided ? choices.length > 0 : !!candidate;
+  // Not supported, but the faculty, entry year and department(s) are known
+  // from the number: the student can import the rules from their own handbook
+  // PDF and judge for reference (SelfImportScreen).
+  const selfImport =
+    !supported && f && departments.length
+      ? {
+          facultyId: f.id,
+          facultyLabel: f.label,
+          entryYear: year ?? 2000 + Number(m[3]),
+          departments: departments.map((d) => ({ id: d.id, label: d.label })),
+        }
+      : undefined;
   return {
     normalized,
     supported,
@@ -132,6 +153,7 @@ export function parseStudentNumber(input: string) {
     // JX: the department cannot be read from the number; the student picks it.
     choices: undecided && supported ? choices : [],
     transferred: Number(m[4]) >= studentNumberPolicy.transferFrom,
+    selfImport,
     label:
       candidate?.label ??
       (supported
