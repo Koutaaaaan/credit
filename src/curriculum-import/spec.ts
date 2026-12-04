@@ -73,16 +73,28 @@ const departmentSchema = z
       })
       .strict(),
     checkedAt: z.string(),
-    // 第Ⅲ群 区分: the first course of each 区分 in table order (p3).
+    // A spreadsheet (CSV) of the course table to use instead of reading the
+    // PDF's table, relative to this file. For a year whose PDF table cannot be
+    // read automatically (docs/adding-a-year.md).
+    courseTableCsv: z.string().optional(),
+    // 第Ⅲ群 区分 (III-A …) and its name. In the "ruled" table (2024・2025) the
+    // 区分 cell cannot be read, so `first` names the first course of each 区分
+    // in table order. In the "columns" table (2026〜) the 区分 is read from the
+    // text (「A区分【…】」 or the name), and `first` is not needed.
     thirdGroup: z
       .array(
         z
-          .object({ section: z.string(), first: z.string(), label: z.string() })
+          .object({
+            section: z.string(),
+            first: z.string().optional(),
+            label: z.string(),
+          })
           .strict(),
       )
       .min(1),
-    // First course of the 第Ⅲ群 rows after the 区分 (セミナー・実験など).
-    thirdGroupCommonFirst: z.string(),
+    // "ruled" table only: first course of the 第Ⅲ群 rows after the 区分
+    // (セミナー・実験など).
+    thirdGroupCommonFirst: z.string().optional(),
     // Groups of 選択必修 courses that cut across 区分 (情報通信工学科 p4 注3).
     crossAreas: z.array(
       z

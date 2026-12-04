@@ -34,6 +34,18 @@ function firstGroupSection(section: string) {
   return letter ? `I-${letter}` : "";
 }
 
+// 第Ⅲ群 区分 written as text ("columns" table): 「A区分【コンピュータ応用】」 by
+// its letter, otherwise by a thirdGroup label. Empty: セミナー・卒論 rows.
+function thirdGroupSection(text: string, d: DepartmentSpec) {
+  const t = nameKey(text);
+  if (!t) return "";
+  const letter = t.match(/^([A-Z])区分/)?.[1];
+  const hit = letter
+    ? d.thirdGroup.find((a) => a.section === `III-${letter}`)
+    : d.thirdGroup.find((a) => t.includes(nameKey(a.label)));
+  return hit?.section ?? "?";
+}
+
 export function buildCourseMaster(
   spec: ImportSpec,
   tables: Record<string, DepartmentTable>,
@@ -52,7 +64,8 @@ export function buildCourseMaster(
     let seq = 0;
     for (const { page, rows } of table.pages)
       for (const r of rows) {
-        if (!r.name || !r.credits || !r.form) {
+        // 授業形態 is not used, but an empty one marks a stray PDF line.
+        if (!r.name || !r.credits || (!r.form && r.layout !== "csv")) {
           problems.push(
             `${d.label} p${page}: 読み取れない行 ${JSON.stringify(r)}`,
           );
@@ -63,9 +76,18 @@ export function buildCourseMaster(
           problems.push(`${d.label} p${page}: 「${r.name}」の群が不明`);
           continue;
         }
-        const section = group === "I" ? firstGroupSection(r.section) : "";
+        const section =
+          group === "I"
+            ? firstGroupSection(r.section)
+            : group === "III" && r.layout !== "ruled"
+              ? thirdGroupSection(r.section, d)
+              : "";
         if (group === "I" && !section)
           problems.push(`${d.label} p${page}: 「${r.name}」の区分が不明`);
+        if (section === "?")
+          problems.push(
+            `${d.label} p${page}: 「${r.name}」の区分「${r.section}」が書き写しファイルの thirdGroup にありません`,
+          );
         courses.push({
           id: `kgu-${dept}-${String(++seq).padStart(3, "0")}`,
           name: r.name,
@@ -121,6 +143,9 @@ export function buildCurriculum(
   spec: ImportSpec,
   dept: string,
   master: CourseMaster,
+  // Only this department's table is at hand (a student's own handbook PDF),
+  // so other departments' courses named in p4 注1 cannot be checked.
+  options: { singleDepartment?: boolean } = {},
 ) {
   const d: DepartmentSpec = spec.departments[dept];
   const src = master.departments[dept]?.source;
@@ -146,25 +171,41 @@ export function buildCurriculum(
     return hit[0];
   };
 
-  // 第Ⅲ群: split by the first course of each 区分, in table order.
+  // 第Ⅲ群 区分: read from the table ("columns" layout, master.section set),
+  // or split by the first course of each 区分 in table order ("ruled" layout).
   const third = rows.filter((x) => x.group === "III");
-  const starts = [
-    ...d.thirdGroup.map((a) => ({
-      section: a.section,
-      at: third.indexOf(byName(a.first)),
-    })),
-    {
-      section: "III-common",
-      at: third.indexOf(byName(d.thirdGroupCommonFirst)),
-    },
-  ];
+  const isThesis = (x: (typeof rows)[number]) =>
+    nameKey(x.name) === nameKey("卒業論文(PBL)");
+  const fromText = third.some((x) => x.section);
+  const starts = fromText
+    ? []
+    : [
+        ...d.thirdGroup.map((a) => ({
+          section: a.section,
+          at: third.indexOf(
+            byName(
+              a.first ?? fail(`thirdGroup「${a.label}」の first がありません`),
+            ),
+          ),
+        })),
+        {
+          section: "III-common",
+          at: third.indexOf(
+            byName(
+              d.thirdGroupCommonFirst ??
+                fail("thirdGroupCommonFirst がありません"),
+            ),
+          ),
+        },
+      ];
   if (
-    starts[0].at !== 0 ||
-    starts.some((s, i) => i && s.at <= starts[i - 1].at)
+    !fromText &&
+    (starts[0].at !== 0 || starts.some((s, i) => i && s.at <= starts[i - 1].at))
   )
     fail("第Ⅲ群の区分の最初の科目が、表の順番と合いません");
   const thirdSection = (x: (typeof rows)[number]) => {
-    if (nameKey(x.name) === nameKey("卒業論文(PBL)")) return "thesis";
+    if (isThesis(x)) return "thesis";
+    if (fromText) return x.section || "III-common";
     const i = third.indexOf(x);
     return starts.filter((s) => s.at <= i).at(-1)!.section;
   };
@@ -323,7 +364,7 @@ export function buildCurriculum(
           ["II-b", "III"].includes(x.group),
       ),
   );
-  if (unknown.length)
+  if (unknown.length && !options.singleDepartment)
     fail(
       `類似科目が他学科の第Ⅱ群b・第Ⅲ群にありません: ${unknown.map(([n, l]) => `${n}（${l}）`).join("、")}`,
     );

@@ -53,6 +53,7 @@ src/
   ui/tokens.css          同じくデザイントークン（色・文字・余白など）
 curricula/information/2024.json 書き写しファイル（p3の区分の境目・p4の進級・卒業条件表）
 scripts/import-curriculum.mjs    入学年度の取り込み（npm run import-curriculum）
+scripts/export-course-table.mjs  科目の表をCSVに書き出す（npm run export-course-table）
 tests/                   単体・ブラウザテスト（別年度の架空条件含む）
 docs/evidence.md         公式資料との対応と未確定事項
 docs/adding-a-year.md    新しい入学年度の追加手順
@@ -117,6 +118,7 @@ Basic English I | | 1 | 任意の原記号 | 2025 | 修得
 ```sh
 npm run import-curriculum -- curricula/information/2024.json            # PDFを取得して作り直す
 npm run import-curriculum -- curricula/information/2024.json --dry-run  # 確認だけ（書き込まない）
+npm run export-course-table -- information/2024 <フォルダ>               # 科目の表をCSV（Excel）に書き出す
 ```
 
 PDFはGitに入れず、`.pdf-cache/` に置きます。ハッシュ値が記録と違う（改訂された）PDFは拒否します。今のデータや前の入学年度との違いを一覧で表示します。新しい入学年度の追加手順は `docs/adding-a-year.md` にあります。

@@ -1,11 +1,16 @@
-// Reads the curriculum table (学則別表第１, p2・p3 of each department's handbook
-// PDF) into rows. Works in the browser and in Node: the caller passes a pdf.js
-// page and pdf.js's OPS table, so this file does not load pdf.js itself.
+// Reads the curriculum table (学則別表第１) of a department's handbook PDF into
+// rows. Works in the browser and in Node: the caller passes a pdf.js page and
+// pdf.js's OPS table, so this file does not load pdf.js itself.
 //
-// Group (群) and section (区分) come from the table's ruled cells: a horizontal
-// rule starting at the table's left edge closes a 群, one starting at the next
-// column closes a 区分. Columns are found from the header row (授業科目・選必種別・
-// 授業形態・学年・履修期・単位数).
+// Two layouts are known, told apart by the header row:
+// - "ruled" (2024・2025年度入学, p2・p3): grouped by 群 and 区分 in merged
+//   cells. Group and section come from the table's rules: a horizontal rule
+//   starting at the table's left edge closes a 群, one starting at the next
+//   column closes a 区分. Header: 授業科目・選必種別・授業形態・学年・履修期・単位数.
+// - "columns" (2026年度入学, p11・p12): sorted by 学年・選必種別・履修期, with 群 and
+//   科目区分 written as text columns. A merged cell is printed once, on the first
+//   row of its block. Header: 配当学年・選必種別・履修期・群・科目区分・科目名・授業形態・単位数.
+// A new layout needs a new reader here (docs/adding-a-year.md).
 
 export interface PdfPage {
   getTextContent(): Promise<{ items: unknown[] }>;
@@ -21,6 +26,8 @@ export interface TableRow {
   credits: string;
   group: string;
   section: string;
+  // "csv": typed into a spreadsheet by a person (csv.ts).
+  layout: "ruled" | "columns" | "csv";
 }
 
 const NUMBER = /^\d+(\.\d)?$/;
@@ -31,6 +38,7 @@ interface Item {
   s: string;
   x: number;
   y: number;
+  w: number;
 }
 
 export async function readCourseTable(
@@ -39,9 +47,28 @@ export async function readCourseTable(
 ): Promise<TableRow[]> {
   const content = await page.getTextContent();
   const items: Item[] = content.items
-    .map((i) => i as { str?: string; transform?: number[] })
+    .map((i) => i as { str?: string; transform?: number[]; width?: number })
     .filter((i) => typeof i.str === "string" && i.str.trim() && i.transform)
-    .map((i) => ({ s: i.str!.trim(), x: i.transform![4], y: i.transform![5] }));
+    .map((i) => ({
+      s: i.str!.trim(),
+      x: i.transform![4],
+      y: i.transform![5],
+      w: i.width ?? 0,
+    }));
+  const has = (label: string) => items.some((i) => i.s === label);
+  if (has("授業科目")) return readRuledTable(page, ops, items);
+  if (has("科目名") && has("科目区分") && has("群"))
+    return readColumnTable(items);
+  throw new Error(
+    "カリキュラム表の形式が分かりません（見出しに「授業科目」も「科目名」もありません）",
+  );
+}
+
+async function readRuledTable(
+  page: PdfPage,
+  ops: { constructPath: number },
+  items: Item[],
+): Promise<TableRow[]> {
   const list = await page.getOperatorList();
   const vertical = new Set<number>();
   const horizontal: { x: number; y: number }[] = [];
@@ -120,6 +147,7 @@ export async function readCourseTable(
       group: label(groupCuts, y, left, groupRight),
       // The "a）/b）" marker sits on the column boundary, so read up to the name column.
       section: label(sectionCuts, y, groupRight, nameLeft),
+      layout: "ruled",
     });
   }
   // A long name can wrap so that its text and its other cells land on adjacent
@@ -131,9 +159,80 @@ export async function readCourseTable(
       !!a.credits !== !!b.credits &&
       !!a.name === !a.credits
     ) {
-      for (const k of Object.keys(a) as (keyof TableRow)[]) a[k] ||= b[k];
+      for (const k of Object.keys(a) as (keyof TableRow)[])
+        if (k !== "layout") a[k] ||= b[k];
       rows.splice(i + 1, 1);
     }
   }
   return rows.filter((r) => r.name || r.credits);
+}
+
+// Columns of the "columns" layout whose merged cells are printed once and
+// carried down; a new value resets the carried columns to its right.
+const CARRIED = [
+  "配当学年",
+  "選必種別",
+  "履修期",
+  "群",
+  "科目区分",
+  "科目種類",
+];
+const COLUMNS = [...CARRIED, "科目名", "授業形態", "単位数"];
+
+function readColumnTable(items: Item[]): TableRow[] {
+  const names = items.filter((i) => i.s === "科目名");
+  const headerY = Math.max(...names.map((h) => h.y));
+  const header = items.filter(
+    (i) => near(i.y, headerY, 4) && COLUMNS.includes(i.s),
+  );
+  const center = (i: Item) => i.x + i.w / 2;
+  const at = new Map(header.map((h) => [h.s, center(h)]));
+  for (const c of ["選必種別", "群", "科目区分", "科目名", "単位数"])
+    if (!at.has(c)) throw new Error(`表の見出し「${c}」が見つかりません`);
+  // Every header (not only the ones read) bounds its neighbours' cells.
+  const all = items
+    .filter((i) => near(i.y, headerY, 4))
+    .map((h) => ({ label: h.s, x: center(h) }));
+  const columnOf = (i: Item) =>
+    all.reduce((best, h) =>
+      Math.abs(center(i) - h.x) < Math.abs(center(i) - best.x) ? h : best,
+    ).label;
+
+  const byY = new Map<number, Item[]>();
+  for (const i of items) {
+    if (i.y >= headerY - 2) continue;
+    const y = Math.round(i.y / 3) * 3;
+    (byY.get(y) ?? byY.set(y, []).get(y)!).push(i);
+  }
+  const carry: Record<string, string> = {};
+  const rows: TableRow[] = [];
+  for (const [, row] of [...byY].sort((a, b) => b[0] - a[0])) {
+    const cell: Record<string, string> = {};
+    for (const i of row.sort((a, b) => a.x - b.x)) {
+      const k = columnOf(i);
+      cell[k] = (cell[k] ?? "") + i.s;
+    }
+    // A row without a course (e.g. the 「その他」 block's note) still opens a
+    // block, so carried values are updated from every row.
+    let reset = false;
+    for (const k of CARRIED)
+      if (cell[k]) {
+        carry[k] = cell[k];
+        reset = true;
+      } else if (reset) carry[k] = "";
+    const credits = cell["単位数"] ?? "";
+    if (!cell["科目名"] || !NUMBER.test(credits)) continue;
+    rows.push({
+      name: cell["科目名"],
+      kind: carry["選必種別"] ?? "",
+      form: cell["授業形態"] ?? "",
+      year: carry["配当学年"] ?? "",
+      term: carry["履修期"] ?? "",
+      credits,
+      group: carry["群"] ?? "",
+      section: carry["科目区分"] ?? "",
+      layout: "columns",
+    });
+  }
+  return rows;
 }

@@ -34,6 +34,14 @@ const describe = (e: Curriculum["rules"][number]["expression"]) =>
       ? `${e.courseIds.length}科目すべて`
       : JSON.stringify(e);
 
+// Which column of the 進級・卒業条件表 a rule belongs to.
+const of = (r: Curriculum["rules"][number]) =>
+  r.assessment === "thesis-entry"
+    ? "卒論着手の"
+    : r.assessment === "progression"
+      ? "進級の"
+      : "卒業の";
+
 export function diffYears(
   before: Record<string, Curriculum>,
   after: Record<string, Curriculum>,
@@ -84,10 +92,11 @@ export function diffYears(
     for (const [k, r] of rb)
       if (!ra.has(k))
         lines.push(
-          `${label}: 条件が増えた「${r.label}」${describe(r.expression)}`,
+          `${label}: ${of(r)}条件が増えた「${r.label}」${describe(r.expression)}`,
         );
     for (const [k, r] of ra)
-      if (!rb.has(k)) lines.push(`${label}: 条件がなくなった「${r.label}」`);
+      if (!rb.has(k))
+        lines.push(`${label}: ${of(r)}条件がなくなった「${r.label}」`);
     for (const [k, r] of rb) {
       const old = ra.get(k);
       if (!old) continue;
@@ -99,10 +108,12 @@ export function diffYears(
           : JSON.stringify(r.expression) === JSON.stringify(old.expression);
       if (!same)
         lines.push(
-          `${label}: 条件「${r.label}」${describe(old.expression)} → ${describe(r.expression)}`,
+          `${label}: ${of(r)}条件「${r.label}」${describe(old.expression)} → ${describe(r.expression)}`,
         );
       else if (r.label !== old.label)
-        lines.push(`${label}: 条件の名前「${old.label}」→「${r.label}」`);
+        lines.push(
+          `${label}: ${of(r)}条件の名前「${old.label}」→「${r.label}」`,
+        );
     }
     const excluded = (c: Curriculum) =>
       new Set(c.excludedExternal.map((e) => `${e.name}（${e.department}）`));

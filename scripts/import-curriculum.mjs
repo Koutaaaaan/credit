@@ -13,13 +13,21 @@
 //   --pdf <dir>      use PDFs from this folder (file names as in the URLs)
 //   --no-download    never download; stop when a PDF is missing
 //   --dry-run        build and check, but write nothing
+//   --export-csv <dir>
+//                    also write each department's course table as CSV (opens
+//                    in Excel): the starting point when a later year's PDF
+//                    table cannot be read and has to be typed in instead
+//
+// A department with `courseTableCsv` in the transcription file takes its course
+// table from that CSV instead of the PDF (the PDF is still downloaded and its
+// SHA-256 checked, as the source of record).
 //
 // The logic lives in src/curriculum-import/ (shared with the browser); this
 // script only does the file and network work around it.
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { basename, join, resolve } from "node:path";
+import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createServer } from "vite";
 import { getDocument, OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
@@ -35,7 +43,7 @@ const dryRun = args.includes("--dry-run");
 const noDownload = args.includes("--no-download");
 if (!specPath) {
   console.error(
-    "使い方: npm run import-curriculum -- curricula/<学部>/<入学年度>.json [--pdf <フォルダ>] [--no-download] [--dry-run]",
+    "使い方: npm run import-curriculum -- curricula/<学部>/<入学年度>.json [--pdf <フォルダ>] [--no-download] [--dry-run] [--export-csv <フォルダ>]",
   );
   process.exit(2);
 }
@@ -69,6 +77,9 @@ try {
   const { diffYears } = await vite.ssrLoadModule(
     "/src/curriculum-import/diff.ts",
   );
+  const { exportCourseTableCsv, readCourseTableCsv } = await vite.ssrLoadModule(
+    "/src/curriculum-import/csv.ts",
+  );
 
   const spec = parseImportSpec(
     JSON.parse(await readFile(resolve(specPath), "utf8")),
@@ -101,20 +112,37 @@ try {
       throw new Error(
         `${d.label}: PDFが記録と違います（大学が差し替えた可能性）。内容を確認してから sha256 を "${sha256}" に書き換えてください`,
       );
-    // 2. The course table (p2・p3) is read automatically.
-    const pdf = await getDocument({
-      data: new Uint8Array(data),
-      verbosity: 0,
-    }).promise;
-    const pages = [];
-    for (const page of spec.courseTablePages)
-      pages.push({
-        page,
-        rows: await readCourseTable(await pdf.getPage(page), OPS),
-      });
+    // 2. The course table is read from the PDF, or from the CSV a person made.
+    let pages = [];
+    if (d.courseTableCsv) {
+      const csv = resolve(dirname(resolve(specPath)), d.courseTableCsv);
+      try {
+        pages = readCourseTableCsv(await readFile(csv, "utf8"));
+      } catch (e) {
+        throw new Error(`${d.label}: ${csv}: ${e.message}`);
+      }
+    } else {
+      const pdf = await getDocument({
+        data: new Uint8Array(data),
+        verbosity: 0,
+      }).promise;
+      for (const page of spec.courseTablePages)
+        try {
+          pages.push({
+            page,
+            rows: await readCourseTable(await pdf.getPage(page), OPS),
+          });
+        } catch (e) {
+          throw new Error(
+            `${d.label} p${page}: ${e.message}。自動で読めないときは、前の年度の表を --export-csv で書き出して直し、courseTableCsv で指定してください（docs/adding-a-year.md）`,
+          );
+        }
+    }
     tables[dept] = { sha256, pages };
     const n = pages.reduce((a, p) => a + p.rows.length, 0);
-    console.log(`  ${d.label}: 科目の表 ${n}行`);
+    console.log(
+      `  ${d.label}: 科目の表 ${n}行${d.courseTableCsv ? `（CSV: ${d.courseTableCsv}）` : ""}`,
+    );
   }
   if (newHashes.length)
     console.log(
@@ -172,6 +200,18 @@ try {
     );
     console.log(`\n■ ${prev}年度入学との違い: ${lines.length ? "" : "なし"}`);
     for (const l of lines) console.log(`  ${l}`);
+  }
+
+  const csvDir = option("--export-csv");
+  if (csvDir) {
+    await mkdir(resolve(csvDir), { recursive: true });
+    for (const [dept, c] of Object.entries(curricula))
+      await writeFile(
+        join(resolve(csvDir), `${dept}.csv`),
+        exportCourseTableCsv(master, c),
+      );
+    console.log(`
+CSVを書き出しました: ${resolve(csvDir)}`);
   }
 
   // 5. Write.
