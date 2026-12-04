@@ -1,24 +1,50 @@
-import raw from "./kogakuin-2024.json";
-import rawIc from "./kogakuin-2024-ic.json";
-import rawId from "./kogakuin-2024-id.json";
-import rawIs from "./kogakuin-2024-is.json";
-import rawMaster from "./course-master.json";
 import { validateCurriculum } from "../domain/validate";
-import { validateCourseMaster } from "../domain/master";
+import { validateCourseMaster, type CourseMaster } from "../domain/master";
 import type { Curriculum } from "../domain/schema";
 export { validateCurriculum } from "../domain/validate";
-// コンピュータ科学科 (hand-checked, docs/evidence.md). The other three are built
-// by scripts/build-curricula.mjs from the course master and each PDF's p4.
-export const official = validateCurriculum(raw);
-export const curricula = {
-  ic: validateCurriculum(rawIc),
-  cs: official,
-  id: validateCurriculum(rawId),
-  is: validateCurriculum(rawIs),
-};
-export const courseMaster = validateCourseMaster(rawMaster);
-export const registry = Object.values(curricula).filter(
-  (c) => c.releaseStatus === "verified",
+
+// Every imported entry year: src/data/<faculty>/<entry year>/master.json plus
+// one <department>.json each, written by `npm run import-curriculum` from the
+// transcription file in curricula/ (docs/adding-a-year.md). Adding a year is
+// adding a folder; nothing in this file changes.
+const files = import.meta.glob<unknown>("./*/*/*.json", {
+  eager: true,
+  import: "default",
+});
+const masters = new Map<string, CourseMaster>();
+const all: Curriculum[] = [];
+for (const [path, json] of Object.entries(files)) {
+  const [, faculty, year, file] = path.split("/");
+  if (file === "master.json") {
+    masters.set(`${faculty}/${year}`, validateCourseMaster(json));
+    continue;
+  }
+  const c = validateCurriculum(json);
+  if (c.faculty !== faculty || String(c.entryYear) !== year)
+    throw new Error(`${path}: 学部・入学年度がフォルダと違います`);
+  all.push(c);
+}
+// The course master of the curriculum's faculty and entry year.
+export function masterFor(c: Pick<Curriculum, "faculty" | "entryYear">) {
+  const m = masters.get(`${c.faculty}/${c.entryYear}`);
+  if (!m)
+    throw new Error(
+      `${c.faculty} ${c.entryYear}年度の科目マスターがありません`,
+    );
+  return m;
+}
+export const registry = all.filter((c) => c.releaseStatus === "verified");
+// コンピュータ科学科 2024 (hand-checked first, docs/evidence.md): the reference
+// curriculum of the tests.
+export const official = all.find(
+  (c) => c.id === "kogakuin-2024-information-cs-v1",
+)!;
+export const courseMaster = masterFor(official);
+// 2024年度入学・情報学部 by department (ic, cs, id, is), for the tests.
+export const curricula: Record<string, Curriculum> = Object.fromEntries(
+  all
+    .filter((c) => c.faculty === "information" && c.entryYear === 2024)
+    .map((c) => [c.department, c]),
 );
 export const institution = {
   id: "kogakuin",
@@ -42,7 +68,10 @@ export const institution = {
 export const studentNumberPolicy = {
   // 学科記号2文字＋入学年度の下2けた＋出席番号3けた（メールアドレスではハイフンなし）。
   pattern: /^([A-Z])([0-9A-Z])(\d{2})(\d{3})$/,
-  years: { "24": 2024 } as Record<string, number>,
+  // Two-digit year → entry year, for every entry year that has data.
+  years: Object.fromEntries(
+    all.map((c) => [String(c.entryYear).slice(-2), c.entryYear]),
+  ) as Record<string, number>,
   // 転籍・編入学の出席番号は401以降。
   transferFrom: 401,
   source:

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import {
   registry,
-  courseMaster,
+  masterFor,
   parseStudentNumber,
   type DepartmentChoice,
 } from "../data/registry";
@@ -124,7 +124,7 @@ export default function App() {
   };
   const evaluate = (c: Curriculum, gs: Grade[]) => {
     try {
-      return evaluateOutlook(c, gs, { master: courseMaster });
+      return evaluateOutlook(c, gs, { master: masterFor(c) });
     } catch {
       throw new Error(
         "ルールデータの検証に失敗しました。判定せず、管理者へ確認してください。",

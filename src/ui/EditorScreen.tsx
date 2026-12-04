@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { courseMaster, sectionLabel } from "../data/registry";
+import { masterFor, sectionLabel } from "../data/registry";
 import {
   units,
   type Curriculum,
@@ -9,6 +9,7 @@ import {
 import {
   isExcludedSimilar,
   lookupMaster,
+  type CourseMaster,
   type MasterCourse,
 } from "../domain/master";
 import { Button, StatusBadge } from "./ds";
@@ -21,15 +22,15 @@ const groupLabels: Record<MasterCourse["group"], string> = {
   III: "第Ⅲ群",
   other: "その他",
 };
-const offering = (x: MasterCourse) =>
-  `${courseMaster.departments[x.department]?.label ?? x.department}・${groupLabels[x.group]}・${x.credits}単位`;
+const offering = (master: CourseMaster, x: MasterCourse) =>
+  `${master.departments[x.department]?.label ?? x.department}・${groupLabels[x.group]}・${x.credits}単位`;
 
 // A row the engine cannot count as read: status undecided, course not
 // identified, or (for an earned course) credits differing from the master.
 export function needsReview(c: Curriculum, g: Grade) {
   const p = c.placements.find((x) => x.courseId === g.courseId);
   const m = g.otherDepartment
-    ? courseMaster.courses.find((x) => x.id === g.masterId)
+    ? masterFor(c).courses.find((x) => x.id === g.masterId)
     : undefined;
   const expected = p?.credits ?? m?.credits;
   if (g.status === "unknown" || expected === undefined) return true;
@@ -92,7 +93,7 @@ export function EditorScreen({
   };
   // Another department's offering chosen by the student (ambiguous name).
   const selectOffering = (g: Grade, id: string) => {
-    const x = courseMaster.courses.find((m) => m.id === id);
+    const x = masterFor(c).courses.find((m) => m.id === id);
     update(g.id, {
       masterId: id,
       ...(x ? { credits: x.credits, creditSource: "master" } : {}),
@@ -163,9 +164,9 @@ export function EditorScreen({
             if (focused && !focusIds.includes(g.id) && !added.includes(g.id))
               return null;
             const p = c.placements.find((x) => x.courseId === g.courseId);
-            const m = courseMaster.courses.find((x) => x.id === g.masterId);
+            const m = masterFor(c).courses.find((x) => x.id === g.masterId);
             const found = g.otherDepartment
-              ? lookupMaster(courseMaster, c, g.name, { otherDepartment: true })
+              ? lookupMaster(masterFor(c), c, g.name, { otherDepartment: true })
               : undefined;
             const choice = !m ? found : undefined;
             // Equivalent offerings in several departments: name them all,
@@ -191,11 +192,14 @@ export function EditorScreen({
                   <p
                     className={
                       "master-info" +
-                      (isExcludedSimilar(courseMaster, c, m) ? " warn" : "")
+                      (isExcludedSimilar(masterFor(c), c, m) ? " warn" : "")
                     }
                   >
-                    他学科の科目：{offerings.map(offering).join(" または ")}
-                    {isExcludedSimilar(courseMaster, c, m)
+                    他学科の科目：
+                    {offerings
+                      .map((x) => offering(masterFor(c), x))
+                      .join(" または ")}
+                    {isExcludedSimilar(masterFor(c), c, m)
                       ? " — 類似科目のため、学部枠として卒業単位に算入できません（公式PDF p4 注1）"
                       : " — 学部枠（最大6単位・選択扱い）の対象"}
                   </p>
@@ -211,8 +215,8 @@ export function EditorScreen({
                       <option value="">選択してください</option>
                       {choice.candidates.map((x) => (
                         <option key={x.id} value={x.id}>
-                          {offering(x)}
-                          {isExcludedSimilar(courseMaster, c, x)
+                          {offering(masterFor(c), x)}
+                          {isExcludedSimilar(masterFor(c), c, x)
                             ? "（類似科目・算入不可）"
                             : ""}
                         </option>

@@ -1,0 +1,369 @@
+// Builds the course master and each department's graduation rules from the
+// course tables read off the handbook PDFs (courseTable.ts) and the
+// transcription file (spec.ts). Pure functions: no file or network access, so
+// the same code runs in the import script and in the browser.
+import type { CourseMaster } from "../domain/master";
+import type { Curriculum, Expression, Selector } from "../domain/schema";
+import type { TableRow } from "./courseTable";
+import type { DepartmentSpec, ImportSpec, RuleCell, RuleSpec } from "./spec";
+
+export const nameKey = (s: string) => s.normalize("NFKC").replace(/\s+/g, "");
+
+export interface DepartmentTable {
+  sha256: string;
+  pages: { page: number; rows: TableRow[] }[];
+}
+
+// 【第Ⅱ群】専門共通科目 + b）専門基礎科目 → II-b
+function groupOf(group: string, section: string) {
+  const g = group.normalize("NFKC");
+  const s = section.normalize("NFKC");
+  if (/第I群/.test(g)) return "I";
+  if (/第II群/.test(g))
+    return /b\)/.test(s) ? "II-b" : /a\)/.test(s) ? "II-a" : "";
+  if (/第III群/.test(g)) return "III";
+  if (/その他/.test(g)) return "other";
+  return "";
+}
+
+// 第Ⅰ群 a)〜d): the 区分 cell starts with its letter. The 外国語 cell holds
+// sub-labels whose text interleaves ("コミュニケーション科目b応）用外英国語語…"),
+// so take the first a〜d anywhere in it.
+function firstGroupSection(section: string) {
+  const letter = section.normalize("NFKC").match(/[a-d]/)?.[0];
+  return letter ? `I-${letter}` : "";
+}
+
+export function buildCourseMaster(
+  spec: ImportSpec,
+  tables: Record<string, DepartmentTable>,
+) {
+  const problems: string[] = [];
+  const aliases = new Map(
+    Object.entries(spec.aliases).map(([name, list]) => [nameKey(name), list]),
+  );
+  const courses: CourseMaster["courses"] = [];
+  for (const [dept, d] of Object.entries(spec.departments)) {
+    const table = tables[dept];
+    if (!table) {
+      problems.push(`${d.label}: 科目の表がありません`);
+      continue;
+    }
+    let seq = 0;
+    for (const { page, rows } of table.pages)
+      for (const r of rows) {
+        if (!r.name || !r.credits || !r.form) {
+          problems.push(
+            `${d.label} p${page}: 読み取れない行 ${JSON.stringify(r)}`,
+          );
+          continue;
+        }
+        const group = groupOf(r.group, r.section);
+        if (!group) {
+          problems.push(`${d.label} p${page}: 「${r.name}」の群が不明`);
+          continue;
+        }
+        const section = group === "I" ? firstGroupSection(r.section) : "";
+        if (group === "I" && !section)
+          problems.push(`${d.label} p${page}: 「${r.name}」の区分が不明`);
+        courses.push({
+          id: `kgu-${dept}-${String(++seq).padStart(3, "0")}`,
+          name: r.name,
+          aliases: aliases.get(nameKey(r.name)) ?? [],
+          credits: r.credits,
+          department: dept,
+          group: group as CourseMaster["courses"][number]["group"],
+          ...(section ? { section } : {}),
+          kind: r.kind,
+          year: r.year,
+          term: r.term,
+          page,
+        });
+      }
+  }
+  const departments = Object.keys(spec.departments);
+  const master: CourseMaster = {
+    version: "1.0.0",
+    note: `${spec.faculty.label}${departments.length}学科の${spec.entryYear}年度入学生用カリキュラム表（学則別表第１）から npm run import-curriculum で生成。手で編集しない。`,
+    departments: Object.fromEntries(
+      Object.entries(spec.departments).map(([dept, d]) => [
+        dept,
+        {
+          label: d.label,
+          source: {
+            url: d.pdf.url,
+            pages: spec.courseTablePages,
+            checkedAt: spec.courseTableCheckedAt,
+            status: "verified" as const,
+            sha256: tables[dept]?.sha256 ?? d.pdf.sha256,
+          },
+        },
+      ]),
+    ),
+    courses,
+  };
+  return { master, problems };
+}
+
+const KIND: Record<string, Curriculum["placements"][number]["kind"]> = {
+  必修: "required",
+  選択必修: "selective",
+  選択: "elective",
+};
+
+export const curriculumId = (spec: ImportSpec, dept: string) =>
+  `${spec.university.id}-${spec.entryYear}-${spec.faculty.id}-${dept}-v1`;
+
+// Builds one department's curriculum. Throws when the transcription does not
+// fit the table (a course name that is not there, 区分 out of order, …);
+// returns warnings for numbers that look inconsistent but may be right.
+export function buildCurriculum(
+  spec: ImportSpec,
+  dept: string,
+  master: CourseMaster,
+) {
+  const d: DepartmentSpec = spec.departments[dept];
+  const src = master.departments[dept]?.source;
+  if (!d || !src)
+    throw new Error(`${dept}: 学科が書き写しファイルにありません`);
+  const fail = (message: string): never => {
+    throw new Error(`${d.label}: ${message}`);
+  };
+  const warnings: string[] = [];
+  const source = (pages: number[]) => ({
+    url: d.pdf.url,
+    pages,
+    checkedAt: d.checkedAt,
+    status: "verified" as const,
+    sha256: src.sha256,
+  });
+  const id = curriculumId(spec, dept);
+  const rows = master.courses.filter((x) => x.department === dept);
+  const byName = (name: string) => {
+    const hit = rows.filter((x) => nameKey(x.name) === nameKey(name));
+    if (hit.length !== 1)
+      fail(`「${name}」が科目の表で${hit.length}件見つかりました（1件のはず）`);
+    return hit[0];
+  };
+
+  // 第Ⅲ群: split by the first course of each 区分, in table order.
+  const third = rows.filter((x) => x.group === "III");
+  const starts = [
+    ...d.thirdGroup.map((a) => ({
+      section: a.section,
+      at: third.indexOf(byName(a.first)),
+    })),
+    {
+      section: "III-common",
+      at: third.indexOf(byName(d.thirdGroupCommonFirst)),
+    },
+  ];
+  if (
+    starts[0].at !== 0 ||
+    starts.some((s, i) => i && s.at <= starts[i - 1].at)
+  )
+    fail("第Ⅲ群の区分の最初の科目が、表の順番と合いません");
+  const thirdSection = (x: (typeof rows)[number]) => {
+    if (nameKey(x.name) === nameKey("卒業論文(PBL)")) return "thesis";
+    const i = third.indexOf(x);
+    return starts.filter((s) => s.at <= i).at(-1)!.section;
+  };
+
+  const areaOf = new Map<string, string>();
+  for (const a of d.crossAreas)
+    for (const name of a.courses) {
+      const x = byName(name);
+      if (x.kind !== "選択必修" || !["II-b", "III"].includes(x.group))
+        fail(
+          `「${a.label}」の「${name}」が第Ⅱ群b・第Ⅲ群の選択必修ではありません`,
+        );
+      areaOf.set(x.id, a.id);
+    }
+
+  const courses = rows.map((x) => ({
+    id: x.id,
+    officialCode: null,
+    name: x.name,
+    aliases: x.aliases,
+    university: spec.university.id,
+    faculty: spec.faculty.id,
+    department: dept,
+    source: source([x.page]),
+  }));
+  const placements = rows.map((x) => {
+    const section =
+      x.group === "I"
+        ? (x.section ?? "")
+        : x.group === "II-a" || x.group === "II-b"
+          ? x.group
+          : x.group === "III"
+            ? thirdSection(x)
+            : "excluded";
+    if (!section) fail(`「${x.name}」の区分を決められません`);
+    const excluded = section === "excluded";
+    const kind = excluded ? "excluded" : KIND[x.kind];
+    if (!kind) fail(`「${x.name}」の選必種別「${x.kind}」が分かりません`);
+    return {
+      courseId: x.id,
+      credits: x.credits,
+      section,
+      kind,
+      eligible: !excluded,
+      external: false,
+      ...(areaOf.has(x.id) ? { area: areaOf.get(x.id) } : {}),
+    };
+  });
+
+  const special = ["II-b", ...d.thirdGroup.map((a) => a.section), "III-common"];
+  const known = new Set([
+    ...special,
+    "I-a",
+    "I-b",
+    "I-c",
+    "I-d",
+    "II-a",
+    "thesis",
+    "external",
+  ]);
+  const expand = (sections: string[]) =>
+    sections.flatMap((s) => {
+      if (s === "@special") return special;
+      if (!known.has(s)) fail(`区分「${s}」が分かりません`);
+      return [s];
+    });
+  const sum = (ps: typeof placements) =>
+    ps.reduce((a, p) => a + Math.round(Number(p.credits) * 100), 0) / 100;
+
+  const expression = (r: RuleSpec, cell: RuleCell | boolean): Expression => {
+    if (r.type === "allRequired")
+      return {
+        type: "allCourses",
+        courseIds: placements
+          .filter((p) => p.kind === "required")
+          .map((p) => p.courseId),
+      };
+    if (r.type === "courses")
+      return {
+        type: "allCourses",
+        courseIds: r.courses.map((n) => byName(n).id),
+      };
+    const c = typeof cell === "object" ? cell : { minimum: String(cell) };
+    const sections = c.sections ?? r.sections;
+    const kinds = c.kinds ?? r.kinds;
+    const selector: Selector = {
+      ...(sections ? { sections: expand(sections) } : {}),
+      ...(kinds ? { kinds } : {}),
+      ...(r.areas ? { areas: r.areas } : {}),
+    };
+    for (const a of r.areas ?? [])
+      if (!d.crossAreas.some((x) => x.id === a))
+        fail(`「${r.label}」の areas「${a}」が crossAreas にありません`);
+    return { type: "credits", minimum: c.minimum, selector };
+  };
+  const rulesFor = (
+    assessment: "graduation" | "thesis-entry",
+    column: "graduation" | "thesisEntry",
+    prefix: string,
+  ) =>
+    d.rules.flatMap((r) => {
+      const cell = r[column];
+      if (cell === undefined || cell === false) return [];
+      return [
+        {
+          id: `${id}-${prefix}${r.id}`,
+          curriculumId: id,
+          entryYear: spec.entryYear,
+          department: dept,
+          assessment,
+          label: r.label,
+          // The list of 必修 courses comes from the course table, not only p4.
+          source: source(
+            r.type === "allRequired"
+              ? [...spec.courseTablePages, spec.rulePage]
+              : [spec.rulePage],
+          ),
+          expression: expression(r, cell),
+        },
+      ];
+    });
+  const rules = [
+    ...rulesFor("graduation", "graduation", ""),
+    ...rulesFor("thesis-entry", "thesisEntry", "entry-"),
+  ];
+  if (!rules.some((r) => r.id === `${id}-total`))
+    fail("id が total のルール（卒業に必要な合計単位）がありません");
+
+  // A 必修 minimum should equal the 必修 credits the table lists in those 区分.
+  for (const r of rules) {
+    const e = r.expression;
+    if (e.type !== "credits" || e.selector.kinds?.join() !== "required")
+      continue;
+    if (r.assessment !== "graduation") continue;
+    const listed = sum(
+      placements.filter(
+        (p) =>
+          p.kind === "required" &&
+          (!e.selector.sections || e.selector.sections.includes(p.section)),
+      ),
+    );
+    if (listed !== Number(e.minimum))
+      warnings.push(
+        `${d.label}「${r.label}」：条件は${e.minimum}単位、表の必修科目の合計は${listed}単位`,
+      );
+  }
+
+  // p4 注1 names courses of other departments' 第Ⅱ群b・第Ⅲ群.
+  const unknown = d.excludedSimilar.filter(
+    ([name, label]) =>
+      !master.courses.some(
+        (x) =>
+          nameKey(x.name) === nameKey(name) &&
+          master.departments[x.department].label === label &&
+          x.department !== dept &&
+          ["II-b", "III"].includes(x.group),
+      ),
+  );
+  if (unknown.length)
+    fail(
+      `類似科目が他学科の第Ⅱ群b・第Ⅲ群にありません: ${unknown.map(([n, l]) => `${n}（${l}）`).join("、")}`,
+    );
+
+  const curriculum: Curriculum = {
+    id,
+    university: spec.university.id,
+    faculty: spec.faculty.id,
+    department: dept,
+    entryYear: spec.entryYear,
+    label: `${spec.university.label}・${spec.entryYear}年度入学・${spec.faculty.label}${d.label}`,
+    version: "1.0.0",
+    publicationYear: null,
+    revisionYear: null,
+    publicationYearNote: spec.publicationYearNote,
+    applicability: `通常の${spec.entryYear}年度入学。編入・転学科・特例は別途確認。判定時所属が${d.label}であること。`,
+    releaseStatus: "verified",
+    source: source([...spec.courseTablePages, spec.rulePage]),
+    sectionLabels: Object.fromEntries(
+      d.thirdGroup.map((a) => [a.section, `専門 ${a.label}`]),
+    ),
+    courses,
+    placements,
+    equivalences: [],
+    caps: [
+      {
+        id: `other-department-${spec.facultyQuota}`,
+        maximum: spec.facultyQuota,
+        selector: { external: true },
+        source: source([spec.rulePage]),
+      },
+    ],
+    rules,
+    externalConditions: spec.externalConditions,
+    unresolved: d.unresolved,
+    excludedExternal: d.excludedSimilar.map(([name, department]) => ({
+      name,
+      department,
+    })),
+    totalRuleId: `${id}-total`,
+  };
+  return { curriculum, warnings };
+}

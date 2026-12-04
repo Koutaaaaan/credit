@@ -1,4 +1,4 @@
-import curriculum from "./src/data/kogakuin-2024.json" with { type: "json" };
+import curriculum from "./src/data/information/2024/cs.json" with { type: "json" };
 import { getSupportedStudents, validateStudentInfo } from "./studentInfo.js";
 
 const assessmentLabels = {

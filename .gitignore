@@ -10,3 +10,5 @@ test-results/
 *.log
 public/pdfjs/
 test-results-production/
+
+.pdf-cache/
