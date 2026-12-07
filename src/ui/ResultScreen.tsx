@@ -21,6 +21,9 @@ import {
   type Status,
 } from "./ds";
 import { TopBar } from "./TopBar";
+import { sectionLabel } from "../data/registry";
+import { reportUrl } from "../data/report";
+import { explainLimits, explainRules } from "../domain/explain";
 
 const GPA_SOURCE =
   "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/gpa_2024.pdf";
@@ -986,6 +989,8 @@ export function ResultScreen({
           </div>
         </section>
 
+        <HowJudged c={c} department={department} />
+
         <section className="block">
           <Heading eyebrow="NEXT" title="次にやること" />
           <ol className="next-grid">
@@ -1023,6 +1028,103 @@ export function ResultScreen({
         {toast && <Toast onClose={onCloseToast}>{toast}</Toast>}
       </div>
     </div>
+  );
+}
+
+// 「このサイトの判定のしかた」: every condition in words, what the site cannot
+// check, and a link to tell the maintainer when something looks wrong.
+function HowJudged({ c, department }: { c: Curriculum; department: string }) {
+  const [open, setOpen] = useState(false);
+  const rows = explainRules(c, (s) => sectionLabel(c, s) ?? s);
+  const limits = explainLimits(c);
+  const target = `${c.entryYear}年度入学・${department}`;
+  const report = (condition = "") => reportUrl(target, condition);
+  return (
+    <section className="block how-judged">
+      <Heading eyebrow="HOW" title="このサイトの判定のしかた" />
+      <p className="how-lead">
+        {target}の進級・卒業条件表を、次の条件として判定しています。
+        {c.automatic &&
+          "この条件は学生便覧をAIが読み取ったもので、人による確認はまだです。"}
+        便覧と違うところに気づいたら、知らせてもらえると直せます。
+      </p>
+      <button
+        type="button"
+        className="how-toggle"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+      >
+        {open ? "条件の一覧を閉じる" : `条件の一覧を見る（${rows.length}件）`}
+      </button>
+      {open && (
+        <>
+          <div
+            className={"how-table" + (report() ? " with-report" : "")}
+            role="table"
+          >
+            <div className="how-row how-head" role="row">
+              <span role="columnheader">条件</span>
+              <span role="columnheader">卒業</span>
+              <span role="columnheader">卒論着手</span>
+              <span role="columnheader">数える科目</span>
+              {report() && <span />}
+            </div>
+            {rows.map((r) => {
+              const url = report(r.label);
+              return (
+                <div className="how-row" role="row" key={r.key}>
+                  <span role="cell">{r.label}</span>
+                  <span role="cell">{r.graduation ?? "—"}</span>
+                  <span role="cell">{r.thesisEntry ?? "—"}</span>
+                  <span role="cell" className="how-counts">
+                    {r.counts}
+                  </span>
+                  {url && (
+                    <span role="cell">
+                      <a href={url} target="_blank" rel="noreferrer">
+                        違うと思ったら知らせる
+                      </a>
+                    </span>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+          {!!limits.length && (
+            <ul className="how-notes">
+              {limits.map((l) => (
+                <li key={l}>{l}</li>
+              ))}
+            </ul>
+          )}
+          {!!c.unresolved.length && (
+            <div className="how-notes">
+              <strong>このサイトでは判定できていないこと・注意</strong>
+              <ul>
+                {c.unresolved.map((u) => (
+                  <li key={u}>{u}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </>
+      )}
+      <p className="how-source">
+        もとの資料：
+        <a href={c.source.url} target="_blank" rel="noreferrer">
+          {c.entryYear}年度入学生用 学生便覧（公式PDF p
+          {c.source.pages.join("・")}）↗
+        </a>
+        {report() && (
+          <>
+            {" ／ "}
+            <a href={report()} target="_blank" rel="noreferrer">
+              判定が違うと思ったら知らせる ↗
+            </a>
+          </>
+        )}
+      </p>
+    </section>
   );
 }
 

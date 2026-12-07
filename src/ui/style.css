@@ -1902,3 +1902,80 @@ label.master-info {
   border-radius: 8px;
   font: inherit;
 }
+/* 「このサイトの判定のしかた」 */
+.how-lead,
+.how-source {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--text-body);
+}
+.how-source {
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+.how-toggle {
+  align-self: flex-start;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface-card);
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.how-toggle:hover {
+  background: var(--bg-subtle);
+}
+.how-table {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-default);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.how-row {
+  display: grid;
+  grid-template-columns: minmax(10em, 1.4fr) 7em 7em minmax(12em, 3fr);
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-default);
+  align-items: start;
+}
+.with-report .how-row {
+  grid-template-columns: minmax(10em, 1.4fr) 7em 7em minmax(12em, 3fr) 9em;
+}
+.how-head {
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+.how-counts {
+  color: var(--text-subtle);
+}
+.how-row a,
+.how-source a {
+  color: var(--teal-700);
+}
+.how-notes {
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--text-subtle);
+  padding-left: 1.2em;
+}
+.how-notes strong {
+  display: block;
+  margin-left: -1.2em;
+  color: var(--text-body);
+}
+@media (max-width: 760px) {
+  .how-row,
+  .with-report .how-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .how-head {
+    display: none;
+  }
+  .how-row > span:first-child,
+  .how-counts {
+    grid-column: 1 / -1;
+  }
+}
