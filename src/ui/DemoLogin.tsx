@@ -1,0 +1,52 @@
+import { useState } from "react";
+import { Button } from "./ds";
+
+// Development only (npm run dev): sign in as any student number without
+// Google, to try every pattern. App.tsx renders this only when
+// import.meta.env.DEV, so the published build never contains it.
+const presets = [
+  { number: "J124001", note: "2024年度・コンピュータ科学科（対応済み）" },
+  { number: "JX24001", note: "2024年度・学科未定（学科を選ぶ画面）" },
+  { number: "J124401", note: "2024年度・転籍/編入学（出席番号401以降）" },
+  { number: "J125001", note: "2025年度（未対応→便覧PDFから取り込み）" },
+  { number: "JX26001", note: "2026年度・学科未定（未対応→取り込み）" },
+  { number: "A124001", note: "情報学部以外（対象外）" },
+];
+
+export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {
+  const [number, setNumber] = useState("");
+  const login = (n: string) =>
+    n.trim() && onLogin(`${n.trim().toLowerCase()}@g.kogakuin.jp`);
+  return (
+    <div className="demo-login">
+      <strong>デモ用ログイン（このパソコンだけ・公開版には出ません）</strong>
+      <p className="muted">
+        学籍番号を選ぶか入力すると、Googleログインなしでその学生として入ります。成績PDFの学籍番号との照合はしません。
+      </p>
+      <div className="demo-presets">
+        {presets.map((p) => (
+          <button key={p.number} type="button" onClick={() => login(p.number)}>
+            <b>{p.number}</b> {p.note}
+          </button>
+        ))}
+      </div>
+      <form
+        className="demo-free"
+        onSubmit={(e) => {
+          e.preventDefault();
+          login(number);
+        }}
+      >
+        <input
+          value={number}
+          onChange={(e) => setNumber(e.target.value)}
+          placeholder="学籍番号（例：J225123）"
+          aria-label="デモ用の学籍番号"
+        />
+        <Button variant="outline" onClick={() => login(number)}>
+          この番号で入る
+        </Button>
+      </form>
+    </div>
+  );
+}
