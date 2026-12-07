@@ -60,6 +60,10 @@ const CATEGORIES = [
   ["II-a", "第II群", "共通基礎科目"],
   ["special", "第II群＋第III群", "専門基礎＋専門科目"],
 ] as const;
+// 第I群 a)〜c)・第II群 a) take this year's name from the condition table
+// (2026年度は外国語科目 → 言語コミュニケーション科目); the list above is the usual one.
+const ownName = (s: string, r: Rule | undefined, usual: string) =>
+  r && /^I{1,2}-[a-d]$/.test(s) ? r.label : usual;
 
 interface Detail {
   label: string;
@@ -171,7 +175,9 @@ export function ResultScreen({
     const r = result.results.find((x) => suffix(c, x) === s);
     if (r?.expression.type !== "credits") return [];
     const short = shortfallWithin(c, planned.results, r.expression.selector);
-    return short > 0 ? [{ id: r.id, group, name, short }] : [];
+    return short > 0
+      ? [{ id: r.id, group, name: ownName(s, r, name), short }]
+      : [];
   });
   const catShort = shorts.reduce((a, x) => a + x.short, 0);
   const free = Math.max(0, need - catShort);
@@ -250,6 +256,7 @@ export function ResultScreen({
   ): Row | null => {
     const rule = take(s);
     if (!rule) return null;
+    name = ownName(s, rule, name);
     const required = rule.required ?? 0;
     const earned = rule.earned ?? 0;
     const gain = (projectedOf(rule)?.earned ?? 0) - earned;
