@@ -26,10 +26,14 @@
 //   rules are the same only the PDF record changes, and a person's check stays.
 //
 // The decision (.ai-read/auto/<faculty>-<year>.json `status`):
-// - "merge": every check passed and the rules are the same as the previous
-//   year's (new) or as the file's (revised). Goes in without a person.
-// - "review": the data builds, but a check failed or the rules changed. A
-//   pull request waits for a person.
+// - "merge": every check passed. Goes in without a person, also when the
+//   rules changed from the previous year's (new) or the file's (revised): the
+//   site says the data was read by AI and not yet checked, shows every
+//   condition (結果画面「このサイトの判定のしかた」) and asks students to
+//   report what differs from the handbook. The merged pull request lists the
+//   changes, for whoever checks later.
+// - "review": the data builds, but a check failed. A pull request waits for a
+//   person.
 // - "fail": nothing usable (PDFs missing, pages moved, no API credit…). An
 //   issue says why.
 //
@@ -500,8 +504,8 @@ async function read(target, known) {
     );
   if (changed.length)
     return decide(
-      "review",
-      `確かめは通りましたが、${changed.map((k) => results[k].label).join("・")}の条件が${compared}と違います。本当に変わったのか、読み違いかを便覧で確かめてからマージしてください。`,
+      "merge",
+      `全学科で確かめが通ったので反映します。${changed.map((k) => results[k].label).join("・")}の条件が${compared}と違います（下の一覧）。サイトには「AIが読み取った・人の確認前」と表示されます。時間があるときに、違いが便覧どおりか（特に注記）を確かめてください。`,
       notes,
     );
   return decide(

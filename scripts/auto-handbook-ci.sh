@@ -2,8 +2,8 @@
 # Run by .github/workflows/handbook.yml after `auto-handbook.mjs --list`. For
 # each entry year to read: Claude reads it on a branch, the tests and the build
 # run, and a pull request is opened. It is merged at once when the decision is
-# "merge" (every check passed and nothing changed); otherwise it waits for a
-# person. When nothing usable came out, an issue says why.
+# "merge" (every check passed); otherwise it waits for a person. When nothing
+# usable came out, an issue says why.
 #
 # A year is not read again while its pull request exists (open or closed) or
 # its issue is open, so a failure is not paid for every month: close the issue
