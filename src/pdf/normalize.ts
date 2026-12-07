@@ -1,7 +1,7 @@
 import { matchCourse } from "../domain/engine";
 import { lookupMaster, type CourseMaster } from "../domain/master";
 import type { Curriculum, Grade } from "../domain/schema";
-import { courseMaster } from "../data/registry";
+import { masterFor } from "../data/registry";
 
 export interface TextItem {
   str: string;
@@ -126,7 +126,7 @@ function draftStatus(c: Columns): Grade["status"] {
 export function parseTextLines(
   rows: TextRow[],
   c: Curriculum,
-  master: CourseMaster = courseMaster,
+  master: CourseMaster = masterFor(c),
 ) {
   const grades: Grade[] = [];
   const identifiers = new Set<string>();

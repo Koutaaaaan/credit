@@ -37,9 +37,9 @@ npm.cmd run preview
 src/
   auth/session.ts         Googleログイン・署名検証
   data/registry.ts        大学/学科・学籍番号・カリキュラム選択
-  data/kogakuin-2024.json 科目、年度別の扱い、根拠、判定ルール（コンピュータ科学科）
-  data/kogakuin-2024-{ic,id,is}.json 同じく他の3学科。生成物
-  data/course-master.json 科目マスター（情報学部4学科の科目名・単位数・群）。生成物
+  data/information/2024/{ic,cs,id,is}.json 学科ごとの科目・区分・判定ルール。生成物
+  data/information/2024/master.json 科目マスター（情報学部4学科の科目名・単位数・群）。生成物
+  curriculum-import/     便覧PDFと書き写しファイルから上の2つを作る（ブラウザでも動く）
   domain/schema.ts        共通データ型・Zodスキーマ・整数単位演算
   domain/validate.ts      ルール参照・上限配分・版の整合性検査
   domain/engine.ts        科目照合・重複排除・上限・条件判定
@@ -51,10 +51,12 @@ src/
   ui/                    日本語の画面（ログイン・PDFアップロード・判定結果・成績の修正）
   ui/ds.tsx              Claude Designのデザインシステムの部品
   ui/tokens.css          同じくデザイントークン（色・文字・余白など）
-scripts/build-course-master.mjs  公式カリキュラム表PDFから科目マスターを生成
-scripts/build-curricula.mjs      科目マスターとp4の条件から他の3学科の判定データを生成
+curricula/information/2024.json 書き写しファイル（p3の区分の境目・p4の進級・卒業条件表）
+scripts/import-curriculum.mjs    入学年度の取り込み（npm run import-curriculum）
+scripts/export-course-table.mjs  科目の表をCSVに書き出す（npm run export-course-table）
 tests/                   単体・ブラウザテスト（別年度の架空条件含む）
 docs/evidence.md         公式資料との対応と未確定事項
+docs/adding-a-year.md    新しい入学年度の追加手順
 ```
 
 科目そのものと、カリキュラム別の単位・区分・必修種別は `courses` と `placements` で分離しています。公式科目コードは資料にないため `null` です。内部IDを公式コードとして扱いません。科目名が一致しても複数候補なら自動照合しません。学科の異なる「機械学習」などは別科目として扱う必要があります。
@@ -108,22 +110,18 @@ Basic English I | | 1 | 任意の原記号 | 2025 | 修得
 
 ## 科目マスターと単位の集計
 
-`src/data/course-master.json` は、情報学部4学科の2024年度入学生用カリキュラム表（学則別表第１、各PDFの2・3ページ）から生成した科目マスターです。科目ごとに正式名・別名・単位数・開講学科・群（第Ⅰ群／第Ⅱ群a・b／第Ⅲ群／その他）を持ちます。コンピュータ科学科の分は判定データ（`kogakuin-2024.json`）と同じ科目IDで、名前・単位数の一致をテストで保証しています。
+判定データ（`src/data/<学部>/<入学年度>/`）は、公式の便覧PDFと書き写しファイル（`curricula/<学部>/<入学年度>.json`）から `npm run import-curriculum` で作ります。手で編集しないでください。
+
+- **科目マスター**（`master.json`）：カリキュラム表（学則別表第１、各PDFの2・3ページ）を自動で読み取ったもの。科目ごとに正式名・別名・単位数・開講学科・群（第Ⅰ群は区分 a〜d も）を持ちます。群・区分は表の罫線から判定します。
+- **学科ごとの判定データ**（`ic.json` など）：科目マスターと、書き写しファイルに転記した第Ⅲ群の区分の境目・p4の進級・卒業条件表から作ります。
 
 ```sh
-# 公式PDF 4件（2025info1.pdf / 2025info2.pdf / 2025info3.pdf / 2025info4re1.pdf）を任意のフォルダに保存してから
-node scripts/build-course-master.mjs <PDFのフォルダ>          # JSONを生成
-node scripts/build-course-master.mjs <PDFのフォルダ> --check  # 抽出結果を表示するだけ
+npm run import-curriculum -- curricula/information/2024.json            # PDFを取得して作り直す
+npm run import-curriculum -- curricula/information/2024.json --dry-run  # 確認だけ（書き込まない）
+npm run export-course-table -- information/2024 <フォルダ>               # 科目の表をCSV（Excel）に書き出す
 ```
 
-PDFはGitに入れません。ハッシュ値が記録と違う（改訂された）PDFは拒否します。群・区分は表の罫線から判定します。マスターのJSONは手で編集しないでください。
-
-**他の3学科の判定データ**：情報通信工学科・情報デザイン学科・情報科学科の `kogakuin-2024-{ic,id,is}.json` は、科目マスター（科目・単位数・必修区分）と各PDF p4の進級・卒業条件表（スクリプト内に転記）から生成します。第Ⅰ群・第Ⅱ群aは4学科で同じ表であることを確認したうえでCSの区分を使い、第Ⅲ群の区分の境目は表の画像で確認した最初の科目名で指定しています。
-
-```sh
-node scripts/build-curricula.mjs          # 3学科のJSONを生成
-node scripts/build-curricula.mjs --check  # 同じ手順でCSを作り直し、検証済みの kogakuin-2024.json と一致するか確認
-```
+PDFはGitに入れず、`.pdf-cache/` に置きます。ハッシュ値が記録と違う（改訂された）PDFは拒否します。今のデータや前の入学年度との違いを一覧で表示します。新しい入学年度の追加手順は `docs/adding-a-year.md` にあります。
 
 学科ごとの違い（区分ごとの選択必修、注1の類似科目、卒論着手条件と他学科科目など）は `docs/evidence.md` にまとめています。
 
@@ -144,6 +142,15 @@ node scripts/build-curricula.mjs --check  # 同じ手順でCSを作り直し、�
 - 評価ごとの単位（A+〜F）を表示する。GPA・GPTは表示しない。
 - 要確認の行も含めた成績一覧そのものの集計で、卒業判定の算入単位とは別。
 
+## 未対応の入学年度（学生が便覧から取り込む・参考）
+
+学籍番号の入学年度のデータがまだないとき（学部・学科は学籍番号から分かる場合）、ログイン後に「便覧から取り込む」画面へ進みます（`ui/SelfImportScreen.tsx`）。
+
+- 学生が自分の学科の学生便覧PDFを選ぶと、ブラウザの中でカリキュラム表と進級・卒業条件表のページを探し、科目の表を読み取ります（`pdf/handbook.ts`。読み取りは取り込みの仕組みと同じ `curriculum-import/`）。
+- 卒業条件の数字は、同じ学科の最新の年度の書き写しファイルの値から始め、学生が条件表の画像と見比べて直します。必修の合計が表と合わないときは警告します。入学年度・学科が違うPDFは先へ進めません。
+- 結果には「参考判定」と表示します。取り込んだ条件はその端末のブラウザにだけ保存し（`data/self-curriculum.ts`）、どこにも送りません。正式なデータ（`src/data`）には入りません。
+- 学部が分からない学籍番号は、これまでどおり「対象外」で止めます。
+
 ## 判定の方針
 
 - 単位は小数第2位までを100倍した整数で計算し、浮動小数点の加算誤差を避ける。
@@ -158,6 +165,8 @@ node scripts/build-curricula.mjs --check  # 同じ手順でCSを作り直し、�
 
 ## 新しい年度・学科を追加する
 
+情報学部の新しい入学年度は、`docs/adding-a-year.md` の手順で取り込めます。以下は、取り込みの仕組みで表せない学部・条件を追加するときの考え方です。
+
 1. 対象入学年度の公式カリキュラム・条件表・注記を取得し、本文の対象年度を確認する。公開年度と入学年度を区別する。
 2. 表の結合セルを画像で確認し、科目・区分・必修・選択必修・例外をレビューする。
 3. `src/data/` に新しい不変ID/版のJSONを作る。元データを上書きせず、根拠URL・ページ・確認日・確認状態・ハッシュを残す。
@@ -165,7 +174,7 @@ node scripts/build-curricula.mjs --check  # 同じ手順でCSを作り直し、�
 5. `rules` に合計、区分、全必修、選択集合条件を追加する。`assessment` は卒業/進級/卒論着手を区別する。画面は卒業と卒論着手を表示する（進級は未表示）。
 6. 代替・同等科目は出典付き `equivalences` に定義する。複数段の代替や曖昧な対応は拒否する。
 7. `releaseStatus` を `preparing` で作成し、テスト・根拠レビュー完了後だけ `verified` にする。架空テストは `fixture` とし、通常のレジストリへ登録しない。
-8. `registry.ts` に検証済みデータと所属・入学年度の対応表を追加する。未対応の範囲を自動補完しない。
+8. 取り込んだ年度は `registry.ts` が自動で読み込む（学籍番号の入学年度もデータから決まる）。未対応の範囲を自動補完しない。
 9. 全充足、必修不足、区分不足、選択集合不足、重複、小数、上限、除外、未知科目、別年度混入を検証する。同名科目の単位・必修種別が違うケースも追加する。
 
 対応するルール式は `credits`（選択集合の最低単位）、`count`（最低科目数）、`allCourses`、`and`、`or`。集合は区分・必修種別・科目ID・他学科フラグで指定します。科目は一つの区分にのみ所属し、親条件（合計・専門全体）では同じ科目を参照できますが、合計に二重算入しません。

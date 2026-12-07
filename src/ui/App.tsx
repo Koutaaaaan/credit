@@ -1,10 +1,17 @@
 import { useEffect, useState } from "react";
 import {
   registry,
-  courseMaster,
+  masterFor,
   parseStudentNumber,
+  registerSelfImported,
   type DepartmentChoice,
 } from "../data/registry";
+import {
+  loadSelfCurriculum,
+  saveSelfCurriculum,
+} from "../data/self-curriculum";
+import type { SelfImported } from "../curriculum-import/selfImport";
+import { SelfImportScreen } from "./SelfImportScreen";
 import type { Curriculum, Grade } from "../domain/schema";
 import { evaluateOutlook, type Outlook } from "../domain/outlook";
 import { identityIssue } from "../pdf/normalize";
@@ -20,7 +27,10 @@ import { ResultScreen, useToast } from "./ResultScreen";
 import { EditorScreen, needsReview } from "./EditorScreen";
 
 type Result = Outlook;
-type Step = "login" | "department" | "upload" | "editor" | "result";
+type Step = "login" | "department" | "self" | "upload" | "editor" | "result";
+type SelfImportInfo = NonNullable<
+  ReturnType<typeof parseStudentNumber>["selfImport"]
+>;
 interface Account {
   email: string;
   student: string;
@@ -33,6 +43,11 @@ interface Account {
   choices: DepartmentChoice[];
   // 出席番号401以降（転籍・編入学）.
   transferred: boolean;
+  // Entry year without data: what is known from the number, for importing
+  // the rules from the student's own handbook PDF.
+  selfImport?: SelfImportInfo;
+  // The curriculum was imported by the student (参考).
+  selfImported?: boolean;
 }
 // The account with a JX student's chosen department applied.
 const withDepartment = (a: Account, curriculumId: string): Account => {
@@ -73,6 +88,35 @@ export default function App() {
     const parsed = parseStudentNumber(email.split("@")[0] ?? "");
     const curriculum =
       registry.find((x) => x.id === parsed.curriculumId) ?? null;
+    // Entry year without data: import from the student's own handbook PDF,
+    // or reuse what they imported on this device before.
+    if (!parsed.supported && parsed.selfImport) {
+      const info = parsed.selfImport;
+      const base: Account = {
+        email,
+        student: parsed.normalized,
+        curriculum: null,
+        faculty: info.facultyLabel,
+        department: "",
+        entryYear: info.entryYear,
+        choices: [],
+        transferred: parsed.transferred,
+        selfImport: info,
+      };
+      const saved = loadSelfCurriculum(parsed.normalized);
+      if (
+        saved &&
+        saved.curriculum.entryYear === info.entryYear &&
+        info.departments.some((d) => d.id === saved.curriculum.department)
+      ) {
+        setAccount(withImported(base, saved));
+        setStep("upload");
+      } else {
+        setAccount(base);
+        setStep("self");
+      }
+      return;
+    }
     if (!parsed.supported || (!curriculum && !parsed.choices.length)) {
       setBlocked(
         `${email} の学籍番号から、対応しているカリキュラムを判定できませんでした。現在の対応範囲は ${registry.map((x) => x.label).join("、")} です。別年度・別学科のルールへは切り替えません。`,
@@ -109,6 +153,19 @@ export default function App() {
     setDeptOpen(false);
     setStep("upload");
   };
+  // The student's imported rules become the account's curriculum (参考).
+  const withImported = (a: Account, v: SelfImported): Account => {
+    registerSelfImported(v.curriculum, v.master);
+    const label =
+      a.selfImport?.departments.find((d) => d.id === v.curriculum.department)
+        ?.label ?? "";
+    return {
+      ...a,
+      curriculum: v.curriculum,
+      department: `${a.faculty} ${label}`,
+      selfImported: true,
+    };
+  };
   const signOut = () => {
     setDeptOpen(false);
     setAccount(null);
@@ -124,7 +181,7 @@ export default function App() {
   };
   const evaluate = (c: Curriculum, gs: Grade[]) => {
     try {
-      return evaluateOutlook(c, gs, { master: courseMaster });
+      return evaluateOutlook(c, gs, { master: masterFor(c) });
     } catch {
       throw new Error(
         "ルールデータの検証に失敗しました。判定せず、管理者へ確認してください。",
@@ -144,8 +201,28 @@ export default function App() {
       onClose={onClose}
     />
   );
+  if (step === "self" && account?.selfImport) {
+    const info = account.selfImport;
+    return (
+      <SelfImportScreen
+        email={account.email}
+        facultyId={info.facultyId}
+        facultyLabel={info.facultyLabel}
+        entryYear={info.entryYear}
+        departments={info.departments}
+        transferred={account.transferred}
+        onLogout={signOut}
+        onDone={(v) => {
+          saveSelfCurriculum(account.student, v);
+          setAccount(withImported(account, v));
+          setResult(null);
+          setStep("upload");
+        }}
+      />
+    );
+  }
   // The dialog opens over the login screen, which stays as it was behind it.
-  if (step === "login" || step === "department" || !account)
+  if (step === "login" || step === "department" || step === "self" || !account)
     return (
       <LoginScreen
         onLogin={onLogin}
@@ -198,6 +275,9 @@ export default function App() {
           department={account.department}
           entryYear={account.entryYear}
           onChangeDepartment={selfChosen ? () => setDeptOpen(true) : undefined}
+          onRedoImport={
+            account.selfImported ? () => setStep("self") : undefined
+          }
           transferred={account.transferred}
           onLogout={signOut}
           onJudge={judge}
@@ -235,6 +315,7 @@ export default function App() {
       department={
         selfChosen ? `${account.department}（本人が選択）` : account.department
       }
+      selfImported={!!account.selfImported}
       pdfName={pdfName}
       judgedAt={judgedAt}
       unverifiedId={!pdfIds.length}

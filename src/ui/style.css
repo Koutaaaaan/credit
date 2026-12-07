@@ -1699,3 +1699,165 @@ label.master-info {
     font-size: 26px;
   }
 }
+
+/* ---------- 便覧からの取り込み（未対応の入学年度） ---------- */
+.self-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  max-width: 760px;
+}
+.self-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.self-step h2,
+.self-import h1 {
+  margin: 0;
+}
+.self-step h2 {
+  font: var(--text-h3-font);
+  letter-spacing: var(--ls-heading);
+  color: var(--text-strong);
+}
+.self-step h2 .num {
+  color: var(--teal-600);
+  margin-right: 6px;
+}
+.self-step a {
+  color: var(--teal-700);
+}
+.self-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+.self-import > .alert,
+.self-import [role="alert"],
+.self-import [role="status"] {
+  margin-bottom: var(--space-4);
+}
+.self-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: start;
+}
+.rule-list {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  background: var(--paper-50);
+  padding: var(--space-2) var(--space-5);
+}
+.rule-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 88px 88px 48px;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) 0;
+  border-bottom: var(--divider-dotted);
+}
+.rule-row:last-child {
+  border-bottom: none;
+}
+.rule-head {
+  font-size: 13px;
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-ui);
+  color: var(--text-muted);
+}
+.rule-name {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rule-name strong {
+  font-size: 15px;
+  color: var(--text-strong);
+}
+.rule-name small {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.self-import .rule-row input {
+  height: 40px;
+  padding: 0 10px;
+  text-align: right;
+  font-family: var(--font-num);
+}
+.rule-flag {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.rule-remove {
+  border: 0;
+  background: none;
+  padding: 4px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.rule-add {
+  margin: var(--space-4) 0;
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--paper-50);
+}
+.rule-add summary {
+  cursor: pointer;
+  font-weight: var(--fw-bold);
+  color: var(--teal-700);
+}
+.rule-add[open] summary {
+  margin-bottom: var(--space-4);
+}
+.rule-add .grade-fields {
+  margin-bottom: var(--space-4);
+}
+.self-submit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+.self-image {
+  position: sticky;
+  top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.self-image-frame {
+  max-height: calc(100vh - 96px);
+  overflow: auto;
+  border-radius: var(--radius-lg);
+  background: var(--paper-0);
+  box-shadow: inset 0 0 0 1px var(--border-default);
+}
+.self-image img {
+  display: block;
+  width: 100%;
+}
+.self-image.zoom img {
+  width: 200%;
+}
+@media (max-width: 960px) {
+  .self-grid {
+    grid-template-columns: 1fr;
+  }
+  .self-image {
+    position: static;
+    order: -1;
+  }
+  .self-summary {
+    flex-direction: column;
+  }
+}

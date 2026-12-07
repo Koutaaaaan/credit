@@ -25,6 +25,8 @@ import {
   TriangleAlert,
   Upload,
   X,
+  ZoomIn,
+  ZoomOut,
   type LucideIcon,
 } from "lucide-react";
 
@@ -46,6 +48,8 @@ const ICONS = {
   "triangle-alert": TriangleAlert,
   upload: Upload,
   x: X,
+  "zoom-in": ZoomIn,
+  "zoom-out": ZoomOut,
 } satisfies Record<string, LucideIcon>;
 export type IconName = keyof typeof ICONS;
 export function Icon({
@@ -902,10 +906,13 @@ export function FileDropzone({
   onFile,
   error,
   description,
+  label = "成績PDF",
 }: {
   onFile: (f: File) => void;
   error?: string;
   description: string;
+  // What the file is (成績PDF, 便覧PDF): the heading and the input's name.
+  label?: string;
 }) {
   const [drag, setDrag] = useState(false);
   const ref = useRef<HTMLInputElement>(null);
@@ -963,7 +970,7 @@ export function FileDropzone({
             color: "var(--text-strong)",
           }}
         >
-          {drag ? "はなしてアップロード" : "成績PDFをここにドロップ"}
+          {drag ? "はなしてアップロード" : `${label}をここにドロップ`}
         </div>
         <div
           role={error ? "alert" : undefined}
@@ -988,7 +995,7 @@ export function FileDropzone({
         ref={ref}
         type="file"
         accept="application/pdf,.pdf"
-        aria-label="成績PDF"
+        aria-label={label}
         hidden
         onChange={(e) => {
           take(e.target.files);

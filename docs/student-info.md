@@ -49,7 +49,7 @@ const label = getStudentLabel(student);
 | `thesis-entry`         | 卒業論文着手 | 登録済み           |
 | `progression`          | 進級         | 未登録のためエラー |
 
-戻り値は `src/data/kogakuin-2024.json` の独立したコピーに、`assessment` と `selectedRules` を追加したオブジェクト。
+戻り値は `src/data/information/2024/cs.json` の独立したコピーに、`assessment` と `selectedRules` を追加したオブジェクト。
 
 - `selectedRules`：指定した判定種別の条件。`expression` に単位数・対象区分・必修科目などがある。
 - `rules`：既存エンジンとの互換性のため、全判定種別の条件を保持する。

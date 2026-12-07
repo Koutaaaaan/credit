@@ -1,4 +1,5 @@
 {
+  "totalRuleId": "kogakuin-2024-information-cs-v1-total",
   "id": "kogakuin-2024-information-cs-v1",
   "university": "kogakuin",
   "faculty": "information",
@@ -13,14 +14,23 @@
   "releaseStatus": "verified",
   "source": {
     "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-    "pages": [2, 3, 4],
+    "pages": [
+      2,
+      3,
+      4
+    ],
     "checkedAt": "2026-10-16",
     "status": "verified",
     "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
   },
+  "sectionLabels": {
+    "III-A": "専門 A",
+    "III-B": "専門 B",
+    "III-C": "専門 C"
+  },
   "courses": [
     {
-      "id": "kgu-cs-2-001",
+      "id": "kgu-cs-001",
       "officialCode": null,
       "name": "情報ロジカルライティングⅠ",
       "aliases": [],
@@ -29,14 +39,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-002",
+      "id": "kgu-cs-002",
       "officialCode": null,
       "name": "工学院大スタディーズ",
       "aliases": [],
@@ -45,14 +57,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-003",
+      "id": "kgu-cs-003",
       "officialCode": null,
       "name": "情報ロジカルライティングⅡ",
       "aliases": [],
@@ -61,14 +75,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-004",
+      "id": "kgu-cs-004",
       "officialCode": null,
       "name": "海外総合文化B",
       "aliases": [],
@@ -77,14 +93,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-005",
+      "id": "kgu-cs-005",
       "officialCode": null,
       "name": "美術A",
       "aliases": [],
@@ -93,14 +111,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-006",
+      "id": "kgu-cs-006",
       "officialCode": null,
       "name": "スポーツ・身体文化論",
       "aliases": [],
@@ -109,14 +129,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-007",
+      "id": "kgu-cs-007",
       "officialCode": null,
       "name": "スポーツ科学",
       "aliases": [],
@@ -125,14 +147,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-008",
+      "id": "kgu-cs-008",
       "officialCode": null,
       "name": "科学論A",
       "aliases": [],
@@ -141,14 +165,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-009",
+      "id": "kgu-cs-009",
       "officialCode": null,
       "name": "科学論B",
       "aliases": [],
@@ -157,14 +183,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-010",
+      "id": "kgu-cs-010",
       "officialCode": null,
       "name": "環境経済学",
       "aliases": [],
@@ -173,14 +201,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-011",
+      "id": "kgu-cs-011",
       "officialCode": null,
       "name": "技術者を志す私たちの総合文化プロジェクト",
       "aliases": [],
@@ -189,14 +219,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-012",
+      "id": "kgu-cs-012",
       "officialCode": null,
       "name": "教育学A",
       "aliases": [],
@@ -205,14 +237,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-013",
+      "id": "kgu-cs-013",
       "officialCode": null,
       "name": "教育学B",
       "aliases": [],
@@ -221,14 +255,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-014",
+      "id": "kgu-cs-014",
       "officialCode": null,
       "name": "経営学A",
       "aliases": [],
@@ -237,14 +273,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-015",
+      "id": "kgu-cs-015",
       "officialCode": null,
       "name": "経営学B",
       "aliases": [],
@@ -253,14 +291,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-016",
+      "id": "kgu-cs-016",
       "officialCode": null,
       "name": "経済学A",
       "aliases": [],
@@ -269,14 +309,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-017",
+      "id": "kgu-cs-017",
       "officialCode": null,
       "name": "経済学B",
       "aliases": [],
@@ -285,14 +327,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-018",
+      "id": "kgu-cs-018",
       "officialCode": null,
       "name": "芸術学A",
       "aliases": [],
@@ -301,14 +345,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-019",
+      "id": "kgu-cs-019",
       "officialCode": null,
       "name": "芸術学B",
       "aliases": [],
@@ -317,14 +363,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-020",
+      "id": "kgu-cs-020",
       "officialCode": null,
       "name": "現代文化論A",
       "aliases": [],
@@ -333,14 +381,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-021",
+      "id": "kgu-cs-021",
       "officialCode": null,
       "name": "現代文化論B",
       "aliases": [],
@@ -349,14 +399,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-022",
+      "id": "kgu-cs-022",
       "officialCode": null,
       "name": "国際関係論A",
       "aliases": [],
@@ -365,14 +417,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-023",
+      "id": "kgu-cs-023",
       "officialCode": null,
       "name": "国際関係論B",
       "aliases": [],
@@ -381,14 +435,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-024",
+      "id": "kgu-cs-024",
       "officialCode": null,
       "name": "社会学A",
       "aliases": [],
@@ -397,14 +453,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-025",
+      "id": "kgu-cs-025",
       "officialCode": null,
       "name": "社会学B",
       "aliases": [],
@@ -413,14 +471,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-026",
+      "id": "kgu-cs-026",
       "officialCode": null,
       "name": "社会思想A",
       "aliases": [],
@@ -429,14 +489,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-027",
+      "id": "kgu-cs-027",
       "officialCode": null,
       "name": "社会思想B",
       "aliases": [],
@@ -445,14 +507,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-028",
+      "id": "kgu-cs-028",
       "officialCode": null,
       "name": "宗教学A",
       "aliases": [],
@@ -461,14 +525,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-029",
+      "id": "kgu-cs-029",
       "officialCode": null,
       "name": "宗教学B",
       "aliases": [],
@@ -477,14 +543,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-030",
+      "id": "kgu-cs-030",
       "officialCode": null,
       "name": "心理学A",
       "aliases": [],
@@ -493,14 +561,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-031",
+      "id": "kgu-cs-031",
       "officialCode": null,
       "name": "心理学B",
       "aliases": [],
@@ -509,14 +579,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-032",
+      "id": "kgu-cs-032",
       "officialCode": null,
       "name": "身体健康学",
       "aliases": [],
@@ -525,14 +597,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-033",
+      "id": "kgu-cs-033",
       "officialCode": null,
       "name": "政治学A",
       "aliases": [],
@@ -541,14 +615,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-034",
+      "id": "kgu-cs-034",
       "officialCode": null,
       "name": "政治学B",
       "aliases": [],
@@ -557,14 +633,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-035",
+      "id": "kgu-cs-035",
       "officialCode": null,
       "name": "哲学A",
       "aliases": [],
@@ -573,14 +651,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-036",
+      "id": "kgu-cs-036",
       "officialCode": null,
       "name": "哲学B",
       "aliases": [],
@@ -589,14 +669,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-037",
+      "id": "kgu-cs-037",
       "officialCode": null,
       "name": "日本国憲法",
       "aliases": [],
@@ -605,14 +687,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-038",
+      "id": "kgu-cs-038",
       "officialCode": null,
       "name": "文学A",
       "aliases": [],
@@ -621,14 +705,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-039",
+      "id": "kgu-cs-039",
       "officialCode": null,
       "name": "文学B",
       "aliases": [],
@@ -637,14 +723,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-040",
+      "id": "kgu-cs-040",
       "officialCode": null,
       "name": "法学A(日本国憲法1単位を含む)",
       "aliases": [],
@@ -653,14 +741,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-041",
+      "id": "kgu-cs-041",
       "officialCode": null,
       "name": "法学B(日本国憲法1単位を含む)",
       "aliases": [],
@@ -669,14 +759,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-042",
+      "id": "kgu-cs-042",
       "officialCode": null,
       "name": "倫理学A",
       "aliases": [],
@@ -685,14 +777,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-043",
+      "id": "kgu-cs-043",
       "officialCode": null,
       "name": "倫理学B",
       "aliases": [],
@@ -701,14 +795,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-044",
+      "id": "kgu-cs-044",
       "officialCode": null,
       "name": "歴史学A",
       "aliases": [],
@@ -717,14 +813,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-045",
+      "id": "kgu-cs-045",
       "officialCode": null,
       "name": "歴史学B",
       "aliases": [],
@@ -733,14 +831,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-046",
+      "id": "kgu-cs-046",
       "officialCode": null,
       "name": "論理学A",
       "aliases": [],
@@ -749,14 +849,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-047",
+      "id": "kgu-cs-047",
       "officialCode": null,
       "name": "論理学B",
       "aliases": [],
@@ -765,14 +867,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-048",
+      "id": "kgu-cs-048",
       "officialCode": null,
       "name": "海外総合文化A",
       "aliases": [],
@@ -781,14 +885,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-049",
+      "id": "kgu-cs-049",
       "officialCode": null,
       "name": "美術B",
       "aliases": [],
@@ -797,110 +903,136 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-050",
+      "id": "kgu-cs-050",
       "officialCode": null,
       "name": "Basic Communication I",
-      "aliases": ["Basic Com.I"],
+      "aliases": [
+        "Basic Com.I"
+      ],
       "university": "kogakuin",
       "faculty": "information",
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-051",
+      "id": "kgu-cs-051",
       "officialCode": null,
       "name": "Basic English I",
-      "aliases": ["Basic Eng.I"],
+      "aliases": [
+        "Basic Eng.I"
+      ],
       "university": "kogakuin",
       "faculty": "information",
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-052",
+      "id": "kgu-cs-052",
       "officialCode": null,
       "name": "Basic Communication II",
-      "aliases": ["Basic Com.II"],
+      "aliases": [
+        "Basic Com.II"
+      ],
       "university": "kogakuin",
       "faculty": "information",
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-053",
+      "id": "kgu-cs-053",
       "officialCode": null,
       "name": "Basic English II",
-      "aliases": ["Basic Eng.II"],
+      "aliases": [
+        "Basic Eng.II"
+      ],
       "university": "kogakuin",
       "faculty": "information",
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-054",
+      "id": "kgu-cs-054",
       "officialCode": null,
       "name": "Basic Academic English I",
-      "aliases": ["Ba.Acad.Eng I"],
+      "aliases": [
+        "Ba.Acad.Eng I"
+      ],
       "university": "kogakuin",
       "faculty": "information",
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-055",
+      "id": "kgu-cs-055",
       "officialCode": null,
       "name": "Basic Academic English II",
-      "aliases": ["Ba.Acad.Eng II"],
+      "aliases": [
+        "Ba.Acad.Eng II"
+      ],
       "university": "kogakuin",
       "faculty": "information",
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-056",
+      "id": "kgu-cs-056",
       "officialCode": null,
       "name": "English for Intercultural Communication A",
       "aliases": [],
@@ -909,14 +1041,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-057",
+      "id": "kgu-cs-057",
       "officialCode": null,
       "name": "English for Global Communication A",
       "aliases": [],
@@ -925,14 +1059,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-058",
+      "id": "kgu-cs-058",
       "officialCode": null,
       "name": "English for Global Communication B",
       "aliases": [],
@@ -941,14 +1077,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-059",
+      "id": "kgu-cs-059",
       "officialCode": null,
       "name": "Introduction to English for Global Communication I",
       "aliases": [],
@@ -957,14 +1095,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-060",
+      "id": "kgu-cs-060",
       "officialCode": null,
       "name": "Introduction to English for Global CommunicationⅡ",
       "aliases": [],
@@ -973,14 +1113,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-061",
+      "id": "kgu-cs-061",
       "officialCode": null,
       "name": "English for Intercultural Communication B",
       "aliases": [],
@@ -989,14 +1131,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-062",
+      "id": "kgu-cs-062",
       "officialCode": null,
       "name": "Intensive English Course",
       "aliases": [],
@@ -1005,14 +1149,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-063",
+      "id": "kgu-cs-063",
       "officialCode": null,
       "name": "日本語中級Ⅰ",
       "aliases": [],
@@ -1021,14 +1167,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-064",
+      "id": "kgu-cs-064",
       "officialCode": null,
       "name": "ドイツ語初級",
       "aliases": [],
@@ -1037,14 +1185,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-065",
+      "id": "kgu-cs-065",
       "officialCode": null,
       "name": "フランス語初級",
       "aliases": [],
@@ -1053,14 +1203,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-066",
+      "id": "kgu-cs-066",
       "officialCode": null,
       "name": "ロシア語初級",
       "aliases": [],
@@ -1069,14 +1221,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-067",
+      "id": "kgu-cs-067",
       "officialCode": null,
       "name": "中国語初級",
       "aliases": [],
@@ -1085,14 +1239,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-068",
+      "id": "kgu-cs-068",
       "officialCode": null,
       "name": "中国語中級",
       "aliases": [],
@@ -1101,14 +1257,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-069",
+      "id": "kgu-cs-069",
       "officialCode": null,
       "name": "日本語中級Ⅱ",
       "aliases": [],
@@ -1117,14 +1275,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-070",
+      "id": "kgu-cs-070",
       "officialCode": null,
       "name": "中国語集中講座A",
       "aliases": [],
@@ -1133,14 +1293,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-071",
+      "id": "kgu-cs-071",
       "officialCode": null,
       "name": "中国語集中講座B",
       "aliases": [],
@@ -1149,14 +1311,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-072",
+      "id": "kgu-cs-072",
       "officialCode": null,
       "name": "身体･運動科学演習Ⅰ",
       "aliases": [],
@@ -1165,14 +1329,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-073",
+      "id": "kgu-cs-073",
       "officialCode": null,
       "name": "身体･運動科学演習Ⅱ",
       "aliases": [],
@@ -1181,14 +1347,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-074",
+      "id": "kgu-cs-074",
       "officialCode": null,
       "name": "生涯スポーツ1",
       "aliases": [],
@@ -1197,14 +1365,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-075",
+      "id": "kgu-cs-075",
       "officialCode": null,
       "name": "生涯スポーツ2",
       "aliases": [],
@@ -1213,14 +1383,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-076",
+      "id": "kgu-cs-076",
       "officialCode": null,
       "name": "生涯スポーツ3",
       "aliases": [],
@@ -1229,14 +1401,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-077",
+      "id": "kgu-cs-077",
       "officialCode": null,
       "name": "インターンシップA",
       "aliases": [],
@@ -1245,14 +1419,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-078",
+      "id": "kgu-cs-078",
       "officialCode": null,
       "name": "インターンシップB",
       "aliases": [],
@@ -1261,14 +1437,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-079",
+      "id": "kgu-cs-079",
       "officialCode": null,
       "name": "キャリアデザイン",
       "aliases": [],
@@ -1277,14 +1455,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-080",
+      "id": "kgu-cs-080",
       "officialCode": null,
       "name": "教育者のための遊びの指導法",
       "aliases": [],
@@ -1293,14 +1473,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-081",
+      "id": "kgu-cs-081",
       "officialCode": null,
       "name": "事業運営の基礎知識",
       "aliases": [],
@@ -1309,14 +1491,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-082",
+      "id": "kgu-cs-082",
       "officialCode": null,
       "name": "中国の社会と文化",
       "aliases": [],
@@ -1325,14 +1509,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-083",
+      "id": "kgu-cs-083",
       "officialCode": null,
       "name": "日本経済分析入門",
       "aliases": [],
@@ -1341,14 +1527,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-2-084",
+      "id": "kgu-cs-084",
       "officialCode": null,
       "name": "医薬工協働（PBL）",
       "aliases": [],
@@ -1357,14 +1545,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2],
+        "pages": [
+          2
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-085",
+      "id": "kgu-cs-085",
       "officialCode": null,
       "name": "情報処理入門",
       "aliases": [],
@@ -1373,14 +1563,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-086",
+      "id": "kgu-cs-086",
       "officialCode": null,
       "name": "線形代数学及び演習Ⅰ",
       "aliases": [],
@@ -1389,14 +1581,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-087",
+      "id": "kgu-cs-087",
       "officialCode": null,
       "name": "微分及び演習",
       "aliases": [],
@@ -1405,14 +1599,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-088",
+      "id": "kgu-cs-088",
       "officialCode": null,
       "name": "積分及び演習",
       "aliases": [],
@@ -1421,14 +1617,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-089",
+      "id": "kgu-cs-089",
       "officialCode": null,
       "name": "線形代数学及び演習Ⅱ",
       "aliases": [],
@@ -1437,14 +1635,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-090",
+      "id": "kgu-cs-090",
       "officialCode": null,
       "name": "化学及び演習Ⅰ",
       "aliases": [],
@@ -1453,14 +1653,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-091",
+      "id": "kgu-cs-091",
       "officialCode": null,
       "name": "物理学及び演習Ⅰ",
       "aliases": [],
@@ -1469,14 +1671,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-092",
+      "id": "kgu-cs-092",
       "officialCode": null,
       "name": "化学及び演習Ⅱ",
       "aliases": [],
@@ -1485,14 +1689,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-093",
+      "id": "kgu-cs-093",
       "officialCode": null,
       "name": "物理学及び演習Ⅱ",
       "aliases": [],
@@ -1501,14 +1707,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-094",
+      "id": "kgu-cs-094",
       "officialCode": null,
       "name": "線形代数学及び演習Ⅲ",
       "aliases": [],
@@ -1517,14 +1725,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-095",
+      "id": "kgu-cs-095",
       "officialCode": null,
       "name": "偏微分及び演習",
       "aliases": [],
@@ -1533,14 +1743,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-096",
+      "id": "kgu-cs-096",
       "officialCode": null,
       "name": "物理学実験",
       "aliases": [],
@@ -1549,14 +1761,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-097",
+      "id": "kgu-cs-097",
       "officialCode": null,
       "name": "物理学及び演習ⅢC",
       "aliases": [],
@@ -1565,14 +1779,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-098",
+      "id": "kgu-cs-098",
       "officialCode": null,
       "name": "物理学及び演習ⅢD",
       "aliases": [],
@@ -1581,14 +1797,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-099",
+      "id": "kgu-cs-099",
       "officialCode": null,
       "name": "重積分及び演習",
       "aliases": [],
@@ -1597,14 +1815,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-100",
+      "id": "kgu-cs-100",
       "officialCode": null,
       "name": "線形代数学及び演習Ⅳ",
       "aliases": [],
@@ -1613,14 +1833,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-101",
+      "id": "kgu-cs-101",
       "officialCode": null,
       "name": "生物学基礎論",
       "aliases": [],
@@ -1629,14 +1851,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-102",
+      "id": "kgu-cs-102",
       "officialCode": null,
       "name": "情報学基礎論Ⅰ",
       "aliases": [],
@@ -1645,14 +1869,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-103",
+      "id": "kgu-cs-103",
       "officialCode": null,
       "name": "プログラミングおよび演習1",
       "aliases": [],
@@ -1661,14 +1887,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-104",
+      "id": "kgu-cs-104",
       "officialCode": null,
       "name": "情報数学および演習1",
       "aliases": [],
@@ -1677,14 +1905,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-105",
+      "id": "kgu-cs-105",
       "officialCode": null,
       "name": "プログラミングおよび演習2",
       "aliases": [],
@@ -1693,14 +1923,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-106",
+      "id": "kgu-cs-106",
       "officialCode": null,
       "name": "情報数学および演習2",
       "aliases": [],
@@ -1709,14 +1941,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-107",
+      "id": "kgu-cs-107",
       "officialCode": null,
       "name": "情報学基礎論Ⅱ",
       "aliases": [],
@@ -1725,14 +1959,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-108",
+      "id": "kgu-cs-108",
       "officialCode": null,
       "name": "論理回路",
       "aliases": [],
@@ -1741,14 +1977,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-109",
+      "id": "kgu-cs-109",
       "officialCode": null,
       "name": "プログラミングおよび演習3",
       "aliases": [],
@@ -1757,14 +1995,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-110",
+      "id": "kgu-cs-110",
       "officialCode": null,
       "name": "プログラミングおよび演習4",
       "aliases": [],
@@ -1773,14 +2013,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-111",
+      "id": "kgu-cs-111",
       "officialCode": null,
       "name": "情報数学および演習3",
       "aliases": [],
@@ -1789,14 +2031,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-112",
+      "id": "kgu-cs-112",
       "officialCode": null,
       "name": "情報数学および演習4",
       "aliases": [],
@@ -1805,14 +2049,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-113",
+      "id": "kgu-cs-113",
       "officialCode": null,
       "name": "確率･統計Ⅰ",
       "aliases": [],
@@ -1821,14 +2067,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-114",
+      "id": "kgu-cs-114",
       "officialCode": null,
       "name": "電気回路理論Ⅰ",
       "aliases": [],
@@ -1837,14 +2085,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-115",
+      "id": "kgu-cs-115",
       "officialCode": null,
       "name": "電気回路理論演習Ⅰ",
       "aliases": [],
@@ -1853,14 +2103,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-116",
+      "id": "kgu-cs-116",
       "officialCode": null,
       "name": "情報学実験",
       "aliases": [],
@@ -1869,14 +2121,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-117",
+      "id": "kgu-cs-117",
       "officialCode": null,
       "name": "コンピュータ科学序論",
       "aliases": [],
@@ -1885,14 +2139,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-118",
+      "id": "kgu-cs-118",
       "officialCode": null,
       "name": "コンピュータ科学実験",
       "aliases": [],
@@ -1901,14 +2157,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-119",
+      "id": "kgu-cs-119",
       "officialCode": null,
       "name": "コンピュータアーキテクチャ",
       "aliases": [],
@@ -1917,14 +2175,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-120",
+      "id": "kgu-cs-120",
       "officialCode": null,
       "name": "データ構造とアルゴリズム及び演習",
       "aliases": [],
@@ -1933,14 +2193,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-121",
+      "id": "kgu-cs-121",
       "officialCode": null,
       "name": "情報学特別講義",
       "aliases": [],
@@ -1949,14 +2211,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-122",
+      "id": "kgu-cs-122",
       "officialCode": null,
       "name": "計算幾何学",
       "aliases": [],
@@ -1965,14 +2229,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-123",
+      "id": "kgu-cs-123",
       "officialCode": null,
       "name": "統計解析学",
       "aliases": [],
@@ -1981,14 +2247,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-124",
+      "id": "kgu-cs-124",
       "officialCode": null,
       "name": "情報技術者英語",
       "aliases": [],
@@ -1997,14 +2265,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-125",
+      "id": "kgu-cs-125",
       "officialCode": null,
       "name": "情報理論",
       "aliases": [],
@@ -2013,14 +2283,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-126",
+      "id": "kgu-cs-126",
       "officialCode": null,
       "name": "離散数学",
       "aliases": [],
@@ -2029,14 +2301,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-127",
+      "id": "kgu-cs-127",
       "officialCode": null,
       "name": "情報学先端技術",
       "aliases": [],
@@ -2045,14 +2319,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-128",
+      "id": "kgu-cs-128",
       "officialCode": null,
       "name": "情報社会と情報倫理",
       "aliases": [],
@@ -2061,14 +2337,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-129",
+      "id": "kgu-cs-129",
       "officialCode": null,
       "name": "微分方程式",
       "aliases": [],
@@ -2077,14 +2355,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-130",
+      "id": "kgu-cs-130",
       "officialCode": null,
       "name": "英語文献講読",
       "aliases": [],
@@ -2093,14 +2373,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-131",
+      "id": "kgu-cs-131",
       "officialCode": null,
       "name": "音響工学基礎",
       "aliases": [],
@@ -2109,14 +2391,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-132",
+      "id": "kgu-cs-132",
       "officialCode": null,
       "name": "信号処理概論",
       "aliases": [],
@@ -2125,14 +2409,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-133",
+      "id": "kgu-cs-133",
       "officialCode": null,
       "name": "信号処理演習",
       "aliases": [],
@@ -2141,14 +2427,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-134",
+      "id": "kgu-cs-134",
       "officialCode": null,
       "name": "画像工学基礎",
       "aliases": [],
@@ -2157,14 +2445,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-135",
+      "id": "kgu-cs-135",
       "officialCode": null,
       "name": "計算数理",
       "aliases": [],
@@ -2173,14 +2463,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-136",
+      "id": "kgu-cs-136",
       "officialCode": null,
       "name": "機械学習",
       "aliases": [],
@@ -2189,14 +2481,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-137",
+      "id": "kgu-cs-137",
       "officialCode": null,
       "name": "応用音響処理",
       "aliases": [],
@@ -2205,14 +2499,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-138",
+      "id": "kgu-cs-138",
       "officialCode": null,
       "name": "応用画像処理",
       "aliases": [],
@@ -2221,14 +2517,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-139",
+      "id": "kgu-cs-139",
       "officialCode": null,
       "name": "最適化論",
       "aliases": [],
@@ -2237,14 +2535,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-140",
+      "id": "kgu-cs-140",
       "officialCode": null,
       "name": "組み込みシステム",
       "aliases": [],
@@ -2253,14 +2553,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-141",
+      "id": "kgu-cs-141",
       "officialCode": null,
       "name": "組み込みシステム演習(PBL)",
       "aliases": [],
@@ -2269,14 +2571,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-142",
+      "id": "kgu-cs-142",
       "officialCode": null,
       "name": "インターフェース論",
       "aliases": [],
@@ -2285,14 +2589,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-143",
+      "id": "kgu-cs-143",
       "officialCode": null,
       "name": "オブジェクト指向プログラミング",
       "aliases": [],
@@ -2301,14 +2607,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-144",
+      "id": "kgu-cs-144",
       "officialCode": null,
       "name": "基本ソフトウェア論",
       "aliases": [],
@@ -2317,14 +2625,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-145",
+      "id": "kgu-cs-145",
       "officialCode": null,
       "name": "数値計算法概論",
       "aliases": [],
@@ -2333,14 +2643,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-146",
+      "id": "kgu-cs-146",
       "officialCode": null,
       "name": "オブジェクト指向プログラミング演習(PBL)",
       "aliases": [],
@@ -2349,14 +2661,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-147",
+      "id": "kgu-cs-147",
       "officialCode": null,
       "name": "ソフトウェア工学Ⅰ",
       "aliases": [],
@@ -2365,14 +2679,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-148",
+      "id": "kgu-cs-148",
       "officialCode": null,
       "name": "並列･分散システム",
       "aliases": [],
@@ -2381,14 +2697,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-149",
+      "id": "kgu-cs-149",
       "officialCode": null,
       "name": "ソフトウェア工学Ⅱ",
       "aliases": [],
@@ -2397,14 +2715,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-150",
+      "id": "kgu-cs-150",
       "officialCode": null,
       "name": "Webシステム演習(PBL)",
       "aliases": [],
@@ -2413,14 +2733,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-151",
+      "id": "kgu-cs-151",
       "officialCode": null,
       "name": "セキュリティ概論",
       "aliases": [],
@@ -2429,14 +2751,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-152",
+      "id": "kgu-cs-152",
       "officialCode": null,
       "name": "サイバーセキュリティ1",
       "aliases": [],
@@ -2445,14 +2769,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-153",
+      "id": "kgu-cs-153",
       "officialCode": null,
       "name": "情報ネットワーク論",
       "aliases": [],
@@ -2461,14 +2787,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-154",
+      "id": "kgu-cs-154",
       "officialCode": null,
       "name": "サイバーセキュリティ2",
       "aliases": [],
@@ -2477,14 +2805,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-155",
+      "id": "kgu-cs-155",
       "officialCode": null,
       "name": "企業経営と情報セキュリティ",
       "aliases": [],
@@ -2493,14 +2823,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-156",
+      "id": "kgu-cs-156",
       "officialCode": null,
       "name": "サイバーセキュリティ演習1",
       "aliases": [],
@@ -2509,14 +2841,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-157",
+      "id": "kgu-cs-157",
       "officialCode": null,
       "name": "サイバーセキュリティ演習2",
       "aliases": [],
@@ -2525,14 +2859,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-158",
+      "id": "kgu-cs-158",
       "officialCode": null,
       "name": "知的財産",
       "aliases": [],
@@ -2541,14 +2877,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-159",
+      "id": "kgu-cs-159",
       "officialCode": null,
       "name": "コンピュータ科学セミナーⅠ(PBL)",
       "aliases": [],
@@ -2557,14 +2895,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-160",
+      "id": "kgu-cs-160",
       "officialCode": null,
       "name": "コンピュータ科学セミナーⅡ(PBL)",
       "aliases": [],
@@ -2573,14 +2913,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-161",
+      "id": "kgu-cs-161",
       "officialCode": null,
       "name": "学外研修",
       "aliases": [],
@@ -2589,14 +2931,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-162",
+      "id": "kgu-cs-162",
       "officialCode": null,
       "name": "卒業論文(PBL)",
       "aliases": [],
@@ -2605,14 +2949,16 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
       }
     },
     {
-      "id": "kgu-cs-3-163",
+      "id": "kgu-cs-163",
       "officialCode": null,
       "name": "情報と職業",
       "aliases": [],
@@ -2621,7 +2967,9 @@
       "department": "cs",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [3],
+        "pages": [
+          3
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -2630,7 +2978,7 @@
   ],
   "placements": [
     {
-      "courseId": "kgu-cs-2-001",
+      "courseId": "kgu-cs-001",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2638,7 +2986,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-002",
+      "courseId": "kgu-cs-002",
       "credits": "1",
       "section": "I-a",
       "kind": "selective",
@@ -2646,7 +2994,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-003",
+      "courseId": "kgu-cs-003",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2654,7 +3002,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-004",
+      "courseId": "kgu-cs-004",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2662,7 +3010,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-005",
+      "courseId": "kgu-cs-005",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2670,7 +3018,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-006",
+      "courseId": "kgu-cs-006",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2678,7 +3026,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-007",
+      "courseId": "kgu-cs-007",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2686,7 +3034,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-008",
+      "courseId": "kgu-cs-008",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2694,7 +3042,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-009",
+      "courseId": "kgu-cs-009",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2702,7 +3050,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-010",
+      "courseId": "kgu-cs-010",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2710,7 +3058,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-011",
+      "courseId": "kgu-cs-011",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2718,7 +3066,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-012",
+      "courseId": "kgu-cs-012",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2726,7 +3074,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-013",
+      "courseId": "kgu-cs-013",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2734,7 +3082,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-014",
+      "courseId": "kgu-cs-014",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2742,7 +3090,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-015",
+      "courseId": "kgu-cs-015",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2750,7 +3098,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-016",
+      "courseId": "kgu-cs-016",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2758,7 +3106,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-017",
+      "courseId": "kgu-cs-017",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2766,7 +3114,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-018",
+      "courseId": "kgu-cs-018",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2774,7 +3122,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-019",
+      "courseId": "kgu-cs-019",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2782,7 +3130,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-020",
+      "courseId": "kgu-cs-020",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2790,7 +3138,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-021",
+      "courseId": "kgu-cs-021",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2798,7 +3146,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-022",
+      "courseId": "kgu-cs-022",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2806,7 +3154,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-023",
+      "courseId": "kgu-cs-023",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2814,7 +3162,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-024",
+      "courseId": "kgu-cs-024",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2822,7 +3170,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-025",
+      "courseId": "kgu-cs-025",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2830,7 +3178,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-026",
+      "courseId": "kgu-cs-026",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2838,7 +3186,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-027",
+      "courseId": "kgu-cs-027",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2846,7 +3194,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-028",
+      "courseId": "kgu-cs-028",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2854,7 +3202,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-029",
+      "courseId": "kgu-cs-029",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2862,7 +3210,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-030",
+      "courseId": "kgu-cs-030",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2870,7 +3218,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-031",
+      "courseId": "kgu-cs-031",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2878,7 +3226,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-032",
+      "courseId": "kgu-cs-032",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2886,7 +3234,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-033",
+      "courseId": "kgu-cs-033",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2894,7 +3242,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-034",
+      "courseId": "kgu-cs-034",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2902,7 +3250,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-035",
+      "courseId": "kgu-cs-035",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2910,7 +3258,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-036",
+      "courseId": "kgu-cs-036",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2918,7 +3266,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-037",
+      "courseId": "kgu-cs-037",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2926,7 +3274,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-038",
+      "courseId": "kgu-cs-038",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2934,7 +3282,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-039",
+      "courseId": "kgu-cs-039",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2942,7 +3290,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-040",
+      "courseId": "kgu-cs-040",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2950,7 +3298,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-041",
+      "courseId": "kgu-cs-041",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2958,7 +3306,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-042",
+      "courseId": "kgu-cs-042",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2966,7 +3314,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-043",
+      "courseId": "kgu-cs-043",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2974,7 +3322,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-044",
+      "courseId": "kgu-cs-044",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2982,7 +3330,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-045",
+      "courseId": "kgu-cs-045",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2990,7 +3338,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-046",
+      "courseId": "kgu-cs-046",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -2998,7 +3346,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-047",
+      "courseId": "kgu-cs-047",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -3006,7 +3354,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-048",
+      "courseId": "kgu-cs-048",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -3014,7 +3362,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-049",
+      "courseId": "kgu-cs-049",
       "credits": "2",
       "section": "I-a",
       "kind": "selective",
@@ -3022,15 +3370,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-050",
-      "credits": "1",
-      "section": "I-b",
-      "kind": "required",
-      "eligible": true,
-      "external": false
-    },
-    {
-      "courseId": "kgu-cs-2-051",
+      "courseId": "kgu-cs-050",
       "credits": "1",
       "section": "I-b",
       "kind": "required",
@@ -3038,7 +3378,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-052",
+      "courseId": "kgu-cs-051",
       "credits": "1",
       "section": "I-b",
       "kind": "required",
@@ -3046,7 +3386,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-053",
+      "courseId": "kgu-cs-052",
       "credits": "1",
       "section": "I-b",
       "kind": "required",
@@ -3054,7 +3394,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-054",
+      "courseId": "kgu-cs-053",
       "credits": "1",
       "section": "I-b",
       "kind": "required",
@@ -3062,7 +3402,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-055",
+      "courseId": "kgu-cs-054",
       "credits": "1",
       "section": "I-b",
       "kind": "required",
@@ -3070,7 +3410,15 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-056",
+      "courseId": "kgu-cs-055",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-cs-056",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3078,7 +3426,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-057",
+      "courseId": "kgu-cs-057",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3086,7 +3434,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-058",
+      "courseId": "kgu-cs-058",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3094,7 +3442,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-059",
+      "courseId": "kgu-cs-059",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3102,7 +3450,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-060",
+      "courseId": "kgu-cs-060",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3110,7 +3458,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-061",
+      "courseId": "kgu-cs-061",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3118,7 +3466,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-062",
+      "courseId": "kgu-cs-062",
       "credits": "2",
       "section": "I-b",
       "kind": "selective",
@@ -3126,7 +3474,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-063",
+      "courseId": "kgu-cs-063",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3134,7 +3482,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-064",
+      "courseId": "kgu-cs-064",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3142,7 +3490,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-065",
+      "courseId": "kgu-cs-065",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3150,7 +3498,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-066",
+      "courseId": "kgu-cs-066",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3158,7 +3506,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-067",
+      "courseId": "kgu-cs-067",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3166,7 +3514,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-068",
+      "courseId": "kgu-cs-068",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3174,7 +3522,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-069",
+      "courseId": "kgu-cs-069",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3182,7 +3530,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-070",
+      "courseId": "kgu-cs-070",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3190,7 +3538,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-071",
+      "courseId": "kgu-cs-071",
       "credits": "1",
       "section": "I-b",
       "kind": "selective",
@@ -3198,7 +3546,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-072",
+      "courseId": "kgu-cs-072",
       "credits": "1",
       "section": "I-c",
       "kind": "required",
@@ -3206,7 +3554,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-073",
+      "courseId": "kgu-cs-073",
       "credits": "1",
       "section": "I-c",
       "kind": "required",
@@ -3214,7 +3562,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-074",
+      "courseId": "kgu-cs-074",
       "credits": "1",
       "section": "I-c",
       "kind": "elective",
@@ -3222,7 +3570,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-075",
+      "courseId": "kgu-cs-075",
       "credits": "1",
       "section": "I-c",
       "kind": "elective",
@@ -3230,7 +3578,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-076",
+      "courseId": "kgu-cs-076",
       "credits": "1",
       "section": "I-c",
       "kind": "elective",
@@ -3238,7 +3586,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-077",
+      "courseId": "kgu-cs-077",
       "credits": "1",
       "section": "I-d",
       "kind": "elective",
@@ -3246,7 +3594,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-078",
+      "courseId": "kgu-cs-078",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3254,7 +3602,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-079",
+      "courseId": "kgu-cs-079",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3262,7 +3610,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-080",
+      "courseId": "kgu-cs-080",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3270,7 +3618,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-081",
+      "courseId": "kgu-cs-081",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3278,7 +3626,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-082",
+      "courseId": "kgu-cs-082",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3286,7 +3634,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-083",
+      "courseId": "kgu-cs-083",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3294,7 +3642,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-2-084",
+      "courseId": "kgu-cs-084",
       "credits": "2",
       "section": "I-d",
       "kind": "elective",
@@ -3302,7 +3650,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-085",
+      "courseId": "kgu-cs-085",
       "credits": "2",
       "section": "II-a",
       "kind": "required",
@@ -3310,7 +3658,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-086",
+      "courseId": "kgu-cs-086",
       "credits": "1.5",
       "section": "II-a",
       "kind": "required",
@@ -3318,7 +3666,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-087",
+      "courseId": "kgu-cs-087",
       "credits": "1.5",
       "section": "II-a",
       "kind": "required",
@@ -3326,7 +3674,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-088",
+      "courseId": "kgu-cs-088",
       "credits": "1.5",
       "section": "II-a",
       "kind": "required",
@@ -3334,7 +3682,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-089",
+      "courseId": "kgu-cs-089",
       "credits": "1.5",
       "section": "II-a",
       "kind": "required",
@@ -3342,7 +3690,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-090",
+      "courseId": "kgu-cs-090",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3350,7 +3698,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-091",
+      "courseId": "kgu-cs-091",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3358,7 +3706,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-092",
+      "courseId": "kgu-cs-092",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3366,7 +3714,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-093",
+      "courseId": "kgu-cs-093",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3374,7 +3722,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-094",
+      "courseId": "kgu-cs-094",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3382,7 +3730,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-095",
+      "courseId": "kgu-cs-095",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3390,7 +3738,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-096",
+      "courseId": "kgu-cs-096",
       "credits": "1",
       "section": "II-a",
       "kind": "elective",
@@ -3398,7 +3746,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-097",
+      "courseId": "kgu-cs-097",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3406,7 +3754,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-098",
+      "courseId": "kgu-cs-098",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3414,7 +3762,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-099",
+      "courseId": "kgu-cs-099",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3422,7 +3770,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-100",
+      "courseId": "kgu-cs-100",
       "credits": "1.5",
       "section": "II-a",
       "kind": "elective",
@@ -3430,7 +3778,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-101",
+      "courseId": "kgu-cs-101",
       "credits": "2",
       "section": "II-a",
       "kind": "elective",
@@ -3438,7 +3786,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-102",
+      "courseId": "kgu-cs-102",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3446,7 +3794,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-103",
+      "courseId": "kgu-cs-103",
       "credits": "1.5",
       "section": "II-b",
       "kind": "required",
@@ -3454,7 +3802,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-104",
+      "courseId": "kgu-cs-104",
       "credits": "1.5",
       "section": "II-b",
       "kind": "required",
@@ -3462,7 +3810,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-105",
+      "courseId": "kgu-cs-105",
       "credits": "1.5",
       "section": "II-b",
       "kind": "required",
@@ -3470,7 +3818,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-106",
+      "courseId": "kgu-cs-106",
       "credits": "1.5",
       "section": "II-b",
       "kind": "required",
@@ -3478,7 +3826,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-107",
+      "courseId": "kgu-cs-107",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3486,7 +3834,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-108",
+      "courseId": "kgu-cs-108",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3494,7 +3842,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-109",
+      "courseId": "kgu-cs-109",
       "credits": "1.5",
       "section": "II-b",
       "kind": "required",
@@ -3502,7 +3850,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-110",
+      "courseId": "kgu-cs-110",
       "credits": "1.5",
       "section": "II-b",
       "kind": "required",
@@ -3510,7 +3858,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-111",
+      "courseId": "kgu-cs-111",
       "credits": "1.5",
       "section": "II-b",
       "kind": "elective",
@@ -3518,7 +3866,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-112",
+      "courseId": "kgu-cs-112",
       "credits": "1.5",
       "section": "II-b",
       "kind": "elective",
@@ -3526,7 +3874,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-113",
+      "courseId": "kgu-cs-113",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3534,7 +3882,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-114",
+      "courseId": "kgu-cs-114",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3542,7 +3890,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-115",
+      "courseId": "kgu-cs-115",
       "credits": "1",
       "section": "II-b",
       "kind": "required",
@@ -3550,7 +3898,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-116",
+      "courseId": "kgu-cs-116",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3558,7 +3906,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-117",
+      "courseId": "kgu-cs-117",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3566,7 +3914,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-118",
+      "courseId": "kgu-cs-118",
       "credits": "2",
       "section": "II-b",
       "kind": "required",
@@ -3574,7 +3922,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-119",
+      "courseId": "kgu-cs-119",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3582,7 +3930,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-120",
+      "courseId": "kgu-cs-120",
       "credits": "3",
       "section": "II-b",
       "kind": "elective",
@@ -3590,7 +3938,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-121",
+      "courseId": "kgu-cs-121",
       "credits": "1",
       "section": "II-b",
       "kind": "elective",
@@ -3598,7 +3946,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-122",
+      "courseId": "kgu-cs-122",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3606,7 +3954,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-123",
+      "courseId": "kgu-cs-123",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3614,7 +3962,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-124",
+      "courseId": "kgu-cs-124",
       "credits": "1",
       "section": "II-b",
       "kind": "required",
@@ -3622,7 +3970,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-125",
+      "courseId": "kgu-cs-125",
       "credits": "2",
       "section": "II-b",
       "kind": "selective",
@@ -3630,7 +3978,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-126",
+      "courseId": "kgu-cs-126",
       "credits": "2",
       "section": "II-b",
       "kind": "selective",
@@ -3638,7 +3986,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-127",
+      "courseId": "kgu-cs-127",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3646,7 +3994,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-128",
+      "courseId": "kgu-cs-128",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3654,7 +4002,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-129",
+      "courseId": "kgu-cs-129",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3662,7 +4010,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-130",
+      "courseId": "kgu-cs-130",
       "credits": "2",
       "section": "II-b",
       "kind": "elective",
@@ -3670,7 +4018,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-131",
+      "courseId": "kgu-cs-131",
       "credits": "2",
       "section": "III-A",
       "kind": "selective",
@@ -3678,7 +4026,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-132",
+      "courseId": "kgu-cs-132",
       "credits": "2",
       "section": "III-A",
       "kind": "selective",
@@ -3686,7 +4034,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-133",
+      "courseId": "kgu-cs-133",
       "credits": "1",
       "section": "III-A",
       "kind": "elective",
@@ -3694,7 +4042,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-134",
+      "courseId": "kgu-cs-134",
       "credits": "2",
       "section": "III-A",
       "kind": "selective",
@@ -3702,7 +4050,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-135",
+      "courseId": "kgu-cs-135",
       "credits": "2",
       "section": "III-A",
       "kind": "selective",
@@ -3710,7 +4058,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-136",
+      "courseId": "kgu-cs-136",
       "credits": "2",
       "section": "III-A",
       "kind": "selective",
@@ -3718,7 +4066,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-137",
+      "courseId": "kgu-cs-137",
       "credits": "2",
       "section": "III-A",
       "kind": "elective",
@@ -3726,7 +4074,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-138",
+      "courseId": "kgu-cs-138",
       "credits": "2",
       "section": "III-A",
       "kind": "elective",
@@ -3734,7 +4082,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-139",
+      "courseId": "kgu-cs-139",
       "credits": "2",
       "section": "III-A",
       "kind": "elective",
@@ -3742,7 +4090,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-140",
+      "courseId": "kgu-cs-140",
       "credits": "2",
       "section": "III-A",
       "kind": "elective",
@@ -3750,7 +4098,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-141",
+      "courseId": "kgu-cs-141",
       "credits": "1",
       "section": "III-A",
       "kind": "elective",
@@ -3758,7 +4106,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-142",
+      "courseId": "kgu-cs-142",
       "credits": "2",
       "section": "III-B",
       "kind": "selective",
@@ -3766,7 +4114,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-143",
+      "courseId": "kgu-cs-143",
       "credits": "2",
       "section": "III-B",
       "kind": "selective",
@@ -3774,7 +4122,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-144",
+      "courseId": "kgu-cs-144",
       "credits": "2",
       "section": "III-B",
       "kind": "selective",
@@ -3782,7 +4130,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-145",
+      "courseId": "kgu-cs-145",
       "credits": "2",
       "section": "III-B",
       "kind": "selective",
@@ -3790,7 +4138,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-146",
+      "courseId": "kgu-cs-146",
       "credits": "1",
       "section": "III-B",
       "kind": "elective",
@@ -3798,7 +4146,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-147",
+      "courseId": "kgu-cs-147",
       "credits": "2",
       "section": "III-B",
       "kind": "selective",
@@ -3806,7 +4154,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-148",
+      "courseId": "kgu-cs-148",
       "credits": "2",
       "section": "III-B",
       "kind": "selective",
@@ -3814,7 +4162,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-149",
+      "courseId": "kgu-cs-149",
       "credits": "2",
       "section": "III-B",
       "kind": "elective",
@@ -3822,7 +4170,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-150",
+      "courseId": "kgu-cs-150",
       "credits": "1",
       "section": "III-B",
       "kind": "elective",
@@ -3830,7 +4178,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-151",
+      "courseId": "kgu-cs-151",
       "credits": "2",
       "section": "III-C",
       "kind": "selective",
@@ -3838,7 +4186,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-152",
+      "courseId": "kgu-cs-152",
       "credits": "2",
       "section": "III-C",
       "kind": "selective",
@@ -3846,7 +4194,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-153",
+      "courseId": "kgu-cs-153",
       "credits": "2",
       "section": "III-C",
       "kind": "selective",
@@ -3854,7 +4202,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-154",
+      "courseId": "kgu-cs-154",
       "credits": "2",
       "section": "III-C",
       "kind": "selective",
@@ -3862,7 +4210,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-155",
+      "courseId": "kgu-cs-155",
       "credits": "2",
       "section": "III-C",
       "kind": "selective",
@@ -3870,7 +4218,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-156",
+      "courseId": "kgu-cs-156",
       "credits": "1",
       "section": "III-C",
       "kind": "elective",
@@ -3878,7 +4226,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-157",
+      "courseId": "kgu-cs-157",
       "credits": "1",
       "section": "III-C",
       "kind": "elective",
@@ -3886,7 +4234,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-158",
+      "courseId": "kgu-cs-158",
       "credits": "2",
       "section": "III-C",
       "kind": "elective",
@@ -3894,7 +4242,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-159",
+      "courseId": "kgu-cs-159",
       "credits": "1",
       "section": "III-common",
       "kind": "required",
@@ -3902,7 +4250,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-160",
+      "courseId": "kgu-cs-160",
       "credits": "1",
       "section": "III-common",
       "kind": "required",
@@ -3910,7 +4258,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-161",
+      "courseId": "kgu-cs-161",
       "credits": "2",
       "section": "III-common",
       "kind": "elective",
@@ -3918,7 +4266,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-162",
+      "courseId": "kgu-cs-162",
       "credits": "8",
       "section": "thesis",
       "kind": "required",
@@ -3926,7 +4274,7 @@
       "external": false
     },
     {
-      "courseId": "kgu-cs-3-163",
+      "courseId": "kgu-cs-163",
       "credits": "2",
       "section": "excluded",
       "kind": "excluded",
@@ -3944,7 +4292,9 @@
       },
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -3961,7 +4311,9 @@
       "label": "算入対象の合計単位",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -3981,7 +4333,9 @@
       "label": "総合文化科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -3990,7 +4344,9 @@
         "type": "credits",
         "minimum": "14",
         "selector": {
-          "sections": ["I-a"]
+          "sections": [
+            "I-a"
+          ]
         }
       }
     },
@@ -4003,7 +4359,9 @@
       "label": "外国語科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4012,7 +4370,9 @@
         "type": "credits",
         "minimum": "8",
         "selector": {
-          "sections": ["I-b"]
+          "sections": [
+            "I-b"
+          ]
         }
       }
     },
@@ -4025,7 +4385,9 @@
       "label": "外国語科目の必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4034,8 +4396,12 @@
         "type": "credits",
         "minimum": "6",
         "selector": {
-          "sections": ["I-b"],
-          "kinds": ["required"]
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4048,7 +4414,9 @@
       "label": "保健体育科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4057,7 +4425,9 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["I-c"]
+          "sections": [
+            "I-c"
+          ]
         }
       }
     },
@@ -4070,7 +4440,9 @@
       "label": "共通基礎科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4079,7 +4451,9 @@
         "type": "credits",
         "minimum": "12",
         "selector": {
-          "sections": ["II-a"]
+          "sections": [
+            "II-a"
+          ]
         }
       }
     },
@@ -4092,7 +4466,9 @@
       "label": "共通基礎科目の必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4101,8 +4477,12 @@
         "type": "credits",
         "minimum": "8",
         "selector": {
-          "sections": ["II-a"],
-          "kinds": ["required"]
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4115,7 +4495,9 @@
       "label": "卒業論文",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4124,7 +4506,9 @@
         "type": "credits",
         "minimum": "8",
         "selector": {
-          "sections": ["thesis"]
+          "sections": [
+            "thesis"
+          ]
         }
       }
     },
@@ -4137,7 +4521,9 @@
       "label": "専門基礎＋専門（卒論除く）",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4166,7 +4552,9 @@
       "label": "専門基礎＋専門の必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4175,8 +4563,16 @@
         "type": "credits",
         "minimum": "29",
         "selector": {
-          "sections": ["II-b", "III-A", "III-B", "III-C", "III-common"],
-          "kinds": ["required"]
+          "sections": [
+            "II-b",
+            "III-A",
+            "III-B",
+            "III-C",
+            "III-common"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4189,7 +4585,9 @@
       "label": "専門基礎＋専門の選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4198,8 +4596,16 @@
         "type": "credits",
         "minimum": "12",
         "selector": {
-          "sections": ["II-b", "III-A", "III-B", "III-C", "III-common"],
-          "kinds": ["selective"]
+          "sections": [
+            "II-b",
+            "III-A",
+            "III-B",
+            "III-C",
+            "III-common"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4212,7 +4618,9 @@
       "label": "III-A 選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4221,8 +4629,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["III-A"],
-          "kinds": ["selective"]
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4235,7 +4647,9 @@
       "label": "III-B 選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4244,8 +4658,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["III-B"],
-          "kinds": ["selective"]
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4258,7 +4676,9 @@
       "label": "III-C 選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4267,8 +4687,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["III-C"],
-          "kinds": ["selective"]
+          "sections": [
+            "III-C"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4281,7 +4705,11 @@
       "label": "必修科目すべて",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [2, 3, 4],
+        "pages": [
+          2,
+          3,
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4289,38 +4717,38 @@
       "expression": {
         "type": "allCourses",
         "courseIds": [
-          "kgu-cs-2-050",
-          "kgu-cs-2-051",
-          "kgu-cs-2-052",
-          "kgu-cs-2-053",
-          "kgu-cs-2-054",
-          "kgu-cs-2-055",
-          "kgu-cs-2-072",
-          "kgu-cs-2-073",
-          "kgu-cs-3-085",
-          "kgu-cs-3-086",
-          "kgu-cs-3-087",
-          "kgu-cs-3-088",
-          "kgu-cs-3-089",
-          "kgu-cs-3-102",
-          "kgu-cs-3-103",
-          "kgu-cs-3-104",
-          "kgu-cs-3-105",
-          "kgu-cs-3-106",
-          "kgu-cs-3-107",
-          "kgu-cs-3-108",
-          "kgu-cs-3-109",
-          "kgu-cs-3-110",
-          "kgu-cs-3-113",
-          "kgu-cs-3-114",
-          "kgu-cs-3-115",
-          "kgu-cs-3-116",
-          "kgu-cs-3-117",
-          "kgu-cs-3-118",
-          "kgu-cs-3-124",
-          "kgu-cs-3-159",
-          "kgu-cs-3-160",
-          "kgu-cs-3-162"
+          "kgu-cs-050",
+          "kgu-cs-051",
+          "kgu-cs-052",
+          "kgu-cs-053",
+          "kgu-cs-054",
+          "kgu-cs-055",
+          "kgu-cs-072",
+          "kgu-cs-073",
+          "kgu-cs-085",
+          "kgu-cs-086",
+          "kgu-cs-087",
+          "kgu-cs-088",
+          "kgu-cs-089",
+          "kgu-cs-102",
+          "kgu-cs-103",
+          "kgu-cs-104",
+          "kgu-cs-105",
+          "kgu-cs-106",
+          "kgu-cs-107",
+          "kgu-cs-108",
+          "kgu-cs-109",
+          "kgu-cs-110",
+          "kgu-cs-113",
+          "kgu-cs-114",
+          "kgu-cs-115",
+          "kgu-cs-116",
+          "kgu-cs-117",
+          "kgu-cs-118",
+          "kgu-cs-124",
+          "kgu-cs-159",
+          "kgu-cs-160",
+          "kgu-cs-162"
         ]
       }
     },
@@ -4333,7 +4761,9 @@
       "label": "算入対象の合計単位",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4353,7 +4783,9 @@
       "label": "総合文化科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4362,7 +4794,9 @@
         "type": "credits",
         "minimum": "8",
         "selector": {
-          "sections": ["I-a"]
+          "sections": [
+            "I-a"
+          ]
         }
       }
     },
@@ -4375,7 +4809,9 @@
       "label": "外国語科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4384,7 +4820,9 @@
         "type": "credits",
         "minimum": "8",
         "selector": {
-          "sections": ["I-b"]
+          "sections": [
+            "I-b"
+          ]
         }
       }
     },
@@ -4397,7 +4835,9 @@
       "label": "外国語科目の必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4406,8 +4846,12 @@
         "type": "credits",
         "minimum": "6",
         "selector": {
-          "sections": ["I-b"],
-          "kinds": ["required"]
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4420,7 +4864,9 @@
       "label": "保健体育科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4429,8 +4875,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["I-c"],
-          "kinds": ["required"]
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4443,7 +4893,9 @@
       "label": "共通基礎科目",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4452,7 +4904,9 @@
         "type": "credits",
         "minimum": "12",
         "selector": {
-          "sections": ["II-a"]
+          "sections": [
+            "II-a"
+          ]
         }
       }
     },
@@ -4465,7 +4919,9 @@
       "label": "共通基礎科目の必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4474,8 +4930,12 @@
         "type": "credits",
         "minimum": "8",
         "selector": {
-          "sections": ["II-a"],
-          "kinds": ["required"]
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4488,7 +4948,9 @@
       "label": "専門基礎＋専門（卒論除く）",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4517,7 +4979,9 @@
       "label": "専門基礎＋専門の必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4526,8 +4990,16 @@
         "type": "credits",
         "minimum": "27",
         "selector": {
-          "sections": ["II-b", "III-A", "III-B", "III-C", "III-common"],
-          "kinds": ["required"]
+          "sections": [
+            "II-b",
+            "III-A",
+            "III-B",
+            "III-C",
+            "III-common"
+          ],
+          "kinds": [
+            "required"
+          ]
         }
       }
     },
@@ -4540,7 +5012,9 @@
       "label": "必修に含める実験・セミナー（注2）",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4548,10 +5022,10 @@
       "expression": {
         "type": "allCourses",
         "courseIds": [
-          "kgu-cs-3-116",
-          "kgu-cs-3-118",
-          "kgu-cs-3-159",
-          "kgu-cs-3-160"
+          "kgu-cs-116",
+          "kgu-cs-118",
+          "kgu-cs-159",
+          "kgu-cs-160"
         ]
       }
     },
@@ -4564,7 +5038,9 @@
       "label": "専門基礎＋専門の選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4573,8 +5049,16 @@
         "type": "credits",
         "minimum": "12",
         "selector": {
-          "sections": ["II-b", "III-A", "III-B", "III-C", "III-common"],
-          "kinds": ["selective"]
+          "sections": [
+            "II-b",
+            "III-A",
+            "III-B",
+            "III-C",
+            "III-common"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4587,7 +5071,9 @@
       "label": "III-A 選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4596,8 +5082,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["III-A"],
-          "kinds": ["selective"]
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4610,7 +5100,9 @@
       "label": "III-B 選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4619,8 +5111,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["III-B"],
-          "kinds": ["selective"]
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     },
@@ -4633,7 +5129,9 @@
       "label": "III-C 選択必修",
       "source": {
         "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025info2.pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "checkedAt": "2026-10-16",
         "status": "verified",
         "sha256": "07e67166639650a0b0535b7976cc27d8870f1f61e8a89b7c8c3628b0b4d67df4"
@@ -4642,8 +5140,12 @@
         "type": "credits",
         "minimum": "2",
         "selector": {
-          "sections": ["III-C"],
-          "kinds": ["selective"]
+          "sections": [
+            "III-C"
+          ],
+          "kinds": [
+            "selective"
+          ]
         }
       }
     }
@@ -4711,6 +5213,5 @@
       "name": "機械学習",
       "department": "情報科学科"
     }
-  ],
-  "totalRuleId": "kogakuin-2024-information-cs-v1-total"
+  ]
 }

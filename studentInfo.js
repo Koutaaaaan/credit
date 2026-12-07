@@ -1,4 +1,4 @@
-import curriculum from "./src/data/kogakuin-2024.json" with { type: "json" };
+import curriculum from "./src/data/information/2024/cs.json" with { type: "json" };
 
 // 要件データを追加したときは、この対応表にも表示名を登録する。
 const supportedStudents =

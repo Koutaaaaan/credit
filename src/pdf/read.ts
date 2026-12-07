@@ -8,6 +8,24 @@ import {
 } from "./normalize";
 import type { Curriculum } from "../domain/schema";
 GlobalWorkerOptions.workerSrc = worker;
+// pdf.js settings for a file chosen on this device: fonts and maps are served
+// with the app (no CDN), and a broken file stops instead of half-rendering.
+export const documentOptions = (data: Uint8Array) => ({
+  data,
+  cMapUrl: new URL(`${import.meta.env.BASE_URL}pdfjs/cmaps/`, location.href)
+    .href,
+  cMapPacked: true,
+  standardFontDataUrl: new URL(
+    `${import.meta.env.BASE_URL}pdfjs/standard_fonts/`,
+    location.href,
+  ).href,
+  wasmUrl: new URL(`${import.meta.env.BASE_URL}pdfjs/wasm/`, location.href)
+    .href,
+  useSystemFonts: false,
+  disableFontFace: true,
+  stopAtErrors: true,
+  verbosity: 0,
+});
 export async function readPdf(file: File, c: Curriculum) {
   validatePdfFile(file);
   const bytes = new Uint8Array(await file.arrayBuffer());
@@ -15,22 +33,7 @@ export async function readPdf(file: File, c: Curriculum) {
     throw new Error(
       "PDF形式を確認できません。Ku-portからPDFを出力し直してください。",
     );
-  const task = getDocument({
-    data: bytes,
-    cMapUrl: new URL(`${import.meta.env.BASE_URL}pdfjs/cmaps/`, location.href)
-      .href,
-    cMapPacked: true,
-    standardFontDataUrl: new URL(
-      `${import.meta.env.BASE_URL}pdfjs/standard_fonts/`,
-      location.href,
-    ).href,
-    wasmUrl: new URL(`${import.meta.env.BASE_URL}pdfjs/wasm/`, location.href)
-      .href,
-    useSystemFonts: false,
-    disableFontFace: true,
-    stopAtErrors: true,
-    verbosity: 0,
-  });
+  const task = getDocument(documentOptions(bytes));
   try {
     const pdf = await task.promise;
     if (pdf.numPages > 100)

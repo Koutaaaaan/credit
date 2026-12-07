@@ -1,0 +1,138 @@
+import { z } from "zod";
+import { decimal } from "../domain/schema";
+
+// The transcription file (curricula/<faculty>/<entry year>.json): everything a
+// person reads off the official handbook PDF that cannot be read automatically.
+// The course table itself (p2・p3) is read from the PDF by courseTable.ts.
+// How to fill it in: docs/adding-a-year.md.
+
+// One cell of the 進級・卒業条件表: a minimum ("71"), or a minimum whose
+// selector differs from the row's (e.g. 卒論着手 counts only 必修).
+const cellSchema = z.union([
+  decimal,
+  z
+    .object({
+      minimum: decimal,
+      sections: z.array(z.string()).optional(),
+      kinds: z.array(z.string()).optional(),
+    })
+    .strict(),
+]);
+export type RuleCell = z.infer<typeof cellSchema>;
+
+const creditsRuleSchema = z
+  .object({
+    id: z.string(),
+    type: z.literal("credits").optional(),
+    label: z.string(),
+    // Section ids (I-a, II-b, III-A, thesis, external, …). "@special" stands for
+    // 第Ⅱ群b＋第Ⅲ群 (卒論以外): II-b, every thirdGroup section and III-common.
+    sections: z.array(z.string()).optional(),
+    kinds: z.array(z.enum(["required", "selective", "elective"])).optional(),
+    areas: z.array(z.string()).optional(),
+    graduation: cellSchema.optional(),
+    thesisEntry: cellSchema.optional(),
+  })
+  .strict();
+// Every 必修 course of the curriculum (the 必修 column of p2・p3).
+const allRequiredRuleSchema = z
+  .object({
+    id: z.string(),
+    type: z.literal("allRequired"),
+    label: z.string(),
+    graduation: z.boolean().optional(),
+    thesisEntry: z.boolean().optional(),
+  })
+  .strict();
+// Named courses that must all be earned (e.g. p4 注2 の実験・セミナー).
+const coursesRuleSchema = z
+  .object({
+    id: z.string(),
+    type: z.literal("courses"),
+    label: z.string(),
+    courses: z.array(z.string()).min(1),
+    graduation: z.boolean().optional(),
+    thesisEntry: z.boolean().optional(),
+  })
+  .strict();
+const ruleSchema = z.union([
+  creditsRuleSchema,
+  allRequiredRuleSchema,
+  coursesRuleSchema,
+]);
+export type RuleSpec = z.infer<typeof ruleSchema>;
+
+const departmentSchema = z
+  .object({
+    label: z.string(),
+    pdf: z
+      .object({
+        url: z.url(),
+        // Empty until the file is first imported; the importer prints the hash.
+        sha256: z.string().regex(/^([0-9a-f]{64})?$/),
+      })
+      .strict(),
+    checkedAt: z.string(),
+    // A spreadsheet (CSV) of the course table to use instead of reading the
+    // PDF's table, relative to this file. For a year whose PDF table cannot be
+    // read automatically (docs/adding-a-year.md).
+    courseTableCsv: z.string().optional(),
+    // 第Ⅲ群 区分 (III-A …) and its name. In the "ruled" table (2024・2025) the
+    // 区分 cell cannot be read, so `first` names the first course of each 区分
+    // in table order. In the "columns" table (2026〜) the 区分 is read from the
+    // text (「A区分【…】」 or the name), and `first` is not needed.
+    thirdGroup: z
+      .array(
+        z
+          .object({
+            section: z.string(),
+            first: z.string().optional(),
+            label: z.string(),
+          })
+          .strict(),
+      )
+      .min(1),
+    // "ruled" table only: first course of the 第Ⅲ群 rows after the 区分
+    // (セミナー・実験など).
+    thirdGroupCommonFirst: z.string().optional(),
+    // Groups of 選択必修 courses that cut across 区分 (情報通信工学科 p4 注3).
+    crossAreas: z.array(
+      z
+        .object({
+          id: z.string(),
+          label: z.string(),
+          courses: z.array(z.string()).min(1),
+        })
+        .strict(),
+    ),
+    // p4 注1: [course name, offering department label] never counted in the 学部枠.
+    excludedSimilar: z.array(z.tuple([z.string(), z.string()])),
+    rules: z.array(ruleSchema).min(1),
+    unresolved: z.array(z.string()),
+  })
+  .strict();
+export type DepartmentSpec = z.infer<typeof departmentSchema>;
+
+export const importSpecSchema = z
+  .object({
+    $comment: z.string().optional(),
+    university: z.object({ id: z.string(), label: z.string() }).strict(),
+    faculty: z.object({ id: z.string(), label: z.string() }).strict(),
+    entryYear: z.number().int(),
+    handbookPage: z.url(),
+    courseTablePages: z.array(z.number().int().positive()).min(1),
+    rulePage: z.number().int().positive(),
+    courseTableCheckedAt: z.string(),
+    publicationYearNote: z.string(),
+    // Abbreviations Ku-port prints instead of the official course name.
+    aliases: z.record(z.string(), z.array(z.string())),
+    // 学部枠: other departments' courses counted up to this many credits.
+    facultyQuota: decimal,
+    externalConditions: z.array(z.string()),
+    departments: z.record(z.string(), departmentSchema),
+  })
+  .strict();
+export type ImportSpec = z.infer<typeof importSpecSchema>;
+
+export const parseImportSpec = (input: unknown) =>
+  importSpecSchema.parse(input);
