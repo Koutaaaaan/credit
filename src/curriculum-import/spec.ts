@@ -77,6 +77,15 @@ const departmentSchema = z
     // PDF's table, relative to this file. For a year whose PDF table cannot be
     // read automatically (docs/adding-a-year.md).
     courseTableCsv: z.string().optional(),
+    // When this department's PDF has the tables on other pages than the
+    // faculty's (2026年度版: 情報通信工学科 is one page later).
+    pages: z
+      .object({
+        courseTable: z.array(z.number().int().positive()).min(1),
+        rule: z.number().int().positive(),
+      })
+      .strict()
+      .optional(),
     // 第Ⅲ群 区分 (III-A …) and its name. In the "ruled" table (2024・2025) the
     // 区分 cell cannot be read, so `first` names the first course of each 区分
     // in table order. In the "columns" table (2026〜) the 区分 is read from the
@@ -124,6 +133,13 @@ export const importSpecSchema = z
     rulePage: z.number().int().positive(),
     courseTableCheckedAt: z.string(),
     publicationYearNote: z.string(),
+    // Set when Claude read the 進級・卒業条件表 (scripts/auto-handbook.mjs) and
+    // no person has checked it yet: the site says so with the results. A person
+    // who checks the file against the PDF removes it.
+    aiRead: z
+      .object({ model: z.string(), readAt: z.string() })
+      .strict()
+      .optional(),
     // Abbreviations Ku-port prints instead of the official course name.
     aliases: z.record(z.string(), z.array(z.string())),
     // 学部枠: other departments' courses counted up to this many credits.
@@ -133,6 +149,15 @@ export const importSpecSchema = z
   })
   .strict();
 export type ImportSpec = z.infer<typeof importSpecSchema>;
+
+// The pages of a department's curriculum table and 進級・卒業条件表.
+export function pagesOf(spec: ImportSpec, dept: string) {
+  const own = spec.departments[dept]?.pages;
+  return {
+    courseTablePages: own?.courseTable ?? spec.courseTablePages,
+    rulePage: own?.rule ?? spec.rulePage,
+  };
+}
 
 export const parseImportSpec = (input: unknown) =>
   importSpecSchema.parse(input);

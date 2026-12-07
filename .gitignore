@@ -12,3 +12,4 @@ public/pdfjs/
 test-results-production/
 
 .pdf-cache/
+.ai-read/

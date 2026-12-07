@@ -1,0 +1,39 @@
+# Reads new (or revised) handbook PDFs with Claude and puts them into the site
+# when every check passes: scripts/auto-handbook.mjs, scripts/auto-handbook-ci.sh.
+# Needs the repository secret ANTHROPIC_API_KEY (Claude Console; billed per
+# use) and, under Settings → Actions → General, "Allow GitHub Actions to create
+# and approve pull requests".
+name: Read new handbooks
+on:
+  schedule:
+    # 毎月1日 9:00（日本時間）。新しい便覧がなければAIは呼ばない（料金なし）。
+    - cron: "0 0 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+concurrency:
+  group: handbook
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Look for new handbooks
+        run: node scripts/auto-handbook.mjs --list > targets.json && cat targets.json
+      - name: Read, check and open pull requests
+        run: bash scripts/auto-handbook-ci.sh targets.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }}

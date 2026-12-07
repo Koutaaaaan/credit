@@ -59,7 +59,7 @@ const vite = await createServer({
 });
 let failed = false;
 try {
-  const { parseImportSpec } = await vite.ssrLoadModule(
+  const { parseImportSpec, pagesOf } = await vite.ssrLoadModule(
     "/src/curriculum-import/spec.ts",
   );
   const { readCourseTable } = await vite.ssrLoadModule(
@@ -126,7 +126,7 @@ try {
         data: new Uint8Array(data),
         verbosity: 0,
       }).promise;
-      for (const page of spec.courseTablePages)
+      for (const page of pagesOf(spec, dept).courseTablePages)
         try {
           pages.push({
             page,

@@ -13,6 +13,8 @@
     "prebuild": "node scripts/copy-pdf-assets.mjs",
     "import-curriculum": "node scripts/import-curriculum.mjs",
     "export-course-table": "node scripts/export-course-table.mjs",
+    "ai-read-handbook": "node scripts/ai-read-handbook.mjs",
+    "auto-handbook": "node scripts/auto-handbook.mjs",
     "test:production": "playwright test --config playwright.production.config.ts",
     "format": "prettier --write src tests scripts curricula *.ts *.json README.md docs"
   },
@@ -27,6 +29,8 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@napi-rs/canvas": "^1.0.11",
     "@playwright/test": "^1.55.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
