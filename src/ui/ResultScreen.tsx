@@ -584,6 +584,11 @@ export function ResultScreen({
                 参考判定：卒業条件はあなたが学生便覧から取り込んだもので、大学・このサイトは確認していません
               </span>
             )}
+            {!selfImported && c.automatic && (
+              <span className="meta-warn">
+                自動読み取り：この入学年度の卒業条件は学生便覧をAIが読み取ったもので、人による確認はまだです
+              </span>
+            )}
           </div>
           <div className="actions">
             <Button

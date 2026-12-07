@@ -3,6 +3,7 @@ import {
   courseMaster,
   curricula,
   parseStudentNumber,
+  registry,
 } from "../src/data/registry";
 import { evaluateCurriculum } from "../src/domain/engine";
 import {
@@ -64,19 +65,19 @@ describe("学籍番号の2文字目で学科を決める", () => {
     expect(p.curriculumId).toBe(curricula[dept as keyof typeof curricula].id);
     expect(p.departmentLabel).toBe(label);
   });
-  it("2025年度入学など未登録の年度は対象外（便覧から自分で取り込める）", () => {
-    const p = parseStudentNumber("J225001");
+  it("2027年度入学など未登録の年度は対象外（便覧から自分で取り込める）", () => {
+    const p = parseStudentNumber("J227001");
     expect(p.supported).toBe(false);
     expect(p.selfImport).toEqual({
       facultyId: "information",
       facultyLabel: "情報学部",
-      entryYear: 2025,
+      entryYear: 2027,
       departments: [{ id: "id", label: "情報デザイン学科" }],
     });
   });
   it("未登録の年度のJXは4学科から選んで取り込む", () =>
     expect(
-      parseStudentNumber("JX26001").selfImport?.departments.map((d) => d.id),
+      parseStudentNumber("JX27001").selfImport?.departments.map((d) => d.id),
     ).toEqual(["ic", "cs", "id", "is"]));
   it.each(["AX24001", "J424001", "J124241"])(
     "%s は取り込みの対象にしない（学部・学科が分からない、または対応済み）",
@@ -101,7 +102,7 @@ describe("学籍番号JX（学科未定）と転籍・編入学（学生便覧�
   });
   it("学科が決まる番号は選択肢を出さない", () =>
     expect(parseStudentNumber("J124241").choices).toEqual([]));
-  it.each(["JX25001", "AX24001", "J424001"])("%s は対象外", (id) => {
+  it.each(["JX27001", "AX24001", "J424001"])("%s は対象外", (id) => {
     const p = parseStudentNumber(id);
     expect(p.supported).toBe(false);
     expect(p.choices).toEqual([]);
@@ -269,4 +270,20 @@ describe("情報デザイン学科", () => {
     const r = evaluateCurriculum(id, gs, { master: courseMaster });
     expect(result(r, "special").earned).toBe(600);
   });
+});
+
+describe("AIが読み取った年度（2025・2026年度入学）", () => {
+  it.each([
+    ["J125001", 2025, "コンピュータ科学科"],
+    ["J026001", 2026, "情報通信工学科"],
+  ])("%s は対象で、自動読み取りの印がある", (student, year, label) => {
+    const p = parseStudentNumber(student);
+    expect(p.supported).toBe(true);
+    expect(p.departmentLabel).toBe(label);
+    const c = registry.find((x) => x.id === p.curriculumId)!;
+    expect(c.entryYear).toBe(year);
+    expect(c.automatic).toBe(true);
+  });
+  it("人が確かめた2024年度には印がない", () =>
+    expect(curricula.cs.automatic).toBeUndefined());
 });

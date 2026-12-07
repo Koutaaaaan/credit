@@ -75,10 +75,15 @@ export function findHandbookPages(pages: HandbookPage[]) {
 export function handbookTitle(text: string, departments: string[]) {
   const t = text.normalize("NFKC").replace(/\s+/g, "");
   const year = t.match(/(\d{4})年度入学生用/)?.[1];
-  return {
-    entryYear: year ? Number(year) : undefined,
-    department: departments.find((d) => t.includes(d)),
-  };
+  // The page names other departments too (学部枠 notes): the title's is the
+  // one right before 「進級・卒業条件表」.
+  const title = t.search(/進級.?卒業条件表/);
+  const before = title >= 0 ? t.slice(0, title) : t;
+  const department = departments
+    .map((d) => ({ d, at: before.lastIndexOf(d) }))
+    .filter((x) => x.at >= 0)
+    .sort((a, b) => b.at - a.at)[0]?.d;
+  return { entryYear: year ? Number(year) : undefined, department };
 }
 
 // 第Ⅲ群 区分 written in the table (2026年度版〜): 「A区分【コンピュータ応用】」.
@@ -164,6 +169,7 @@ export function draftSelfSpec(
     rulePage,
     courseTableCheckedAt: new Date().toISOString().slice(0, 10),
     publicationYearNote: "本人が便覧PDFから取り込んだもの（参考）。",
+    aiRead: undefined,
     departments: {
       [dept]: {
         ...base,

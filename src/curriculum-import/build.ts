@@ -5,7 +5,13 @@
 import type { CourseMaster } from "../domain/master";
 import type { Curriculum, Expression, Selector } from "../domain/schema";
 import type { TableRow } from "./courseTable";
-import type { DepartmentSpec, ImportSpec, RuleCell, RuleSpec } from "./spec";
+import {
+  pagesOf,
+  type DepartmentSpec,
+  type ImportSpec,
+  type RuleCell,
+  type RuleSpec,
+} from "./spec";
 
 export const nameKey = (s: string) => s.normalize("NFKC").replace(/\s+/g, "");
 
@@ -114,7 +120,7 @@ export function buildCourseMaster(
           label: d.label,
           source: {
             url: d.pdf.url,
-            pages: spec.courseTablePages,
+            pages: pagesOf(spec, dept).courseTablePages,
             checkedAt: spec.courseTableCheckedAt,
             status: "verified" as const,
             sha256: tables[dept]?.sha256 ?? d.pdf.sha256,
@@ -148,6 +154,7 @@ export function buildCurriculum(
   options: { singleDepartment?: boolean } = {},
 ) {
   const d: DepartmentSpec = spec.departments[dept];
+  const { courseTablePages, rulePage } = pagesOf(spec, dept);
   const src = master.departments[dept]?.source;
   if (!d || !src)
     throw new Error(`${dept}: 学科が書き写しファイルにありません`);
@@ -320,8 +327,8 @@ export function buildCurriculum(
           // The list of 必修 courses comes from the course table, not only p4.
           source: source(
             r.type === "allRequired"
-              ? [...spec.courseTablePages, spec.rulePage]
-              : [spec.rulePage],
+              ? [...courseTablePages, rulePage]
+              : [rulePage],
           ),
           expression: expression(r, cell),
         },
@@ -382,7 +389,8 @@ export function buildCurriculum(
     publicationYearNote: spec.publicationYearNote,
     applicability: `通常の${spec.entryYear}年度入学。編入・転学科・特例は別途確認。判定時所属が${d.label}であること。`,
     releaseStatus: "verified",
-    source: source([...spec.courseTablePages, spec.rulePage]),
+    ...(spec.aiRead ? { automatic: true } : {}),
+    source: source([...courseTablePages, rulePage]),
     sectionLabels: Object.fromEntries(
       d.thirdGroup.map((a) => [a.section, `専門 ${a.label}`]),
     ),
@@ -394,7 +402,7 @@ export function buildCurriculum(
         id: `other-department-${spec.facultyQuota}`,
         maximum: spec.facultyQuota,
         selector: { external: true },
-        source: source([spec.rulePage]),
+        source: source([rulePage]),
       },
     ],
     rules,

@@ -1,4 +1,6 @@
 import { describe, expect, it } from "vitest";
+import spec2024 from "../curricula/information/2024.json";
+import { parseImportSpec } from "../src/curriculum-import/spec";
 import {
   buildSelfCurriculum,
   draftSelfSpec,
@@ -52,6 +54,14 @@ describe("便覧PDFのページ探し", () => {
         ["情報通信工学科", "コンピュータ科学科"],
       ),
     ).toEqual({ entryYear: 2026, department: "コンピュータ科学科" }));
+  // The page also names other departments (学部枠の注記), after the title.
+  it("ページにほかの学科名があっても、見出しの学科を取る", () =>
+    expect(
+      handbookTitle(
+        "【学則別表第5の12】情報学部情報デザイン学科進級・卒業条件表(2026年度入学生用)注1 コンピュータ科学科・情報通信工学科の科目",
+        ["情報通信工学科", "コンピュータ科学科", "情報デザイン学科"],
+      ),
+    ).toEqual({ entryYear: 2026, department: "情報デザイン学科" }));
 });
 
 describe("便覧から取り込んだ条件で判定する（参考）", () => {
@@ -59,15 +69,16 @@ describe("便覧から取り込んだ条件で判定する（参考）", () => {
   const table = readCourseTableCsv(
     exportCourseTableCsv(masterFor(curricula.cs), curricula.cs),
   );
-  const template = templateSpec("information", "cs")!;
+  // The drafts start from the 2024 file, whose table this is.
+  const template = parseImportSpec(spec2024);
 
   it("取り込みのもとは同じ学科の最新の年度", () =>
-    expect(template.entryYear).toBe(2024));
+    expect(templateSpec("information", "cs")!.entryYear).toBe(2026));
 
   it("前の年度の数字から始め、表と合えば警告なしで作れる", () => {
-    const { spec, notes } = draftSelfSpec(template, "cs", 2026, table, 4);
+    const { spec, notes } = draftSelfSpec(template, "cs", 2027, table, 4);
     expect(notes).toEqual([]);
-    expect(spec.entryYear).toBe(2026);
+    expect(spec.entryYear).toBe(2027);
     expect(spec.departments.cs.thirdGroup.map((a) => a.section)).toEqual([
       "III-A",
       "III-B",
@@ -77,7 +88,7 @@ describe("便覧から取り込んだ条件で判定する（参考）", () => {
     expect(built.warnings).toEqual([]);
     const c = built.curriculum;
     // Never mistaken for official data, and rule ids follow the curriculum id.
-    expect(c.id).toBe("self-kogakuin-2026-information-cs-v1");
+    expect(c.id).toBe("self-kogakuin-2027-information-cs-v1");
     expect(c.label).toContain("参考");
     expect(c.rules.every((r) => r.id.startsWith(`${c.id}-`))).toBe(true);
     expect(c.totalRuleId).toBe(`${c.id}-total`);
@@ -92,7 +103,7 @@ describe("便覧から取り込んだ条件で判定する（参考）", () => {
       ...p,
       rows: p.rows.filter((r) => r.name !== "コンピュータ科学実験"),
     }));
-    const { spec, notes } = draftSelfSpec(template, "cs", 2026, fewer, 4);
+    const { spec, notes } = draftSelfSpec(template, "cs", 2027, fewer, 4);
     expect(notes).toEqual([
       "「必修に含める実験・セミナー（注2）」の条件（表にない科目・区分を含むため）",
     ]);
@@ -102,7 +113,7 @@ describe("便覧から取り込んだ条件で判定する（参考）", () => {
   });
 
   it("必修の数字が表と合わなければ警告する", () => {
-    const { spec } = draftSelfSpec(template, "cs", 2026, table, 4);
+    const { spec } = draftSelfSpec(template, "cs", 2027, table, 4);
     const r = spec.departments.cs.rules.find(
       (x) => x.id === "mandatory-special",
     )!;
@@ -115,7 +126,7 @@ describe("便覧から取り込んだ条件で判定する（参考）", () => {
   });
 
   it("取り込んだ条件はこのブラウザに保存し、次回も使える", () => {
-    const { spec } = draftSelfSpec(template, "cs", 2026, table, 4);
+    const { spec } = draftSelfSpec(template, "cs", 2027, table, 4);
     const built = buildSelfCurriculum(spec, "cs", { sha256: "", pages: table });
     const store = new Map<string, string>();
     const storage = {
