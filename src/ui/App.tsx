@@ -153,6 +153,13 @@ export default function App() {
     setDeptOpen(false);
     setStep("upload");
   };
+  // npm run dev only: any student number, without Google. The PDF's student
+  // number is not checked, so one PDF can be tried under every pattern.
+  const [demo, setDemo] = useState(false);
+  const onDemoLogin = (email: string) => {
+    setDemo(true);
+    onLogin(email);
+  };
   // The student's imported rules become the account's curriculum (参考).
   const withImported = (a: Account, v: SelfImported): Account => {
     registerSelfImported(v.curriculum, v.master);
@@ -176,6 +183,7 @@ export default function App() {
     setPdfName("");
     setResult(null);
     setToast("");
+    setDemo(false);
     setStep("login");
     void logout();
   };
@@ -226,6 +234,7 @@ export default function App() {
     return (
       <LoginScreen
         onLogin={onLogin}
+        onDemoLogin={import.meta.env.DEV ? onDemoLogin : undefined}
         blocked={blocked || undefined}
         onLogout={signOut}
         overlay={
@@ -245,7 +254,10 @@ export default function App() {
     if (!c) throw new Error("学科を選んでから判定してください。");
     const { readPdf } = await import("../pdf/read");
     const parsed = await readPdf(file, c);
-    if (identityIssue(account.student, parsed.identifiers))
+    if (
+      !(import.meta.env.DEV && demo) &&
+      identityIssue(account.student, parsed.identifiers)
+    )
       throw new Error(
         `PDF内の学籍番号が、ログイン中のアカウント（${account.student}）と一致しません。ご自身の成績PDFを選んでください。`,
       );

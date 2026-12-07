@@ -1861,3 +1861,44 @@ label.master-info {
     flex-direction: column;
   }
 }
+/* npm run dev only (DemoLogin). */
+.demo-login {
+  border: 2px dashed var(--border-strong);
+  border-radius: 12px;
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.demo-login p {
+  margin: 0;
+}
+.demo-presets {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.demo-presets button {
+  text-align: left;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  background: var(--surface-raised);
+  cursor: pointer;
+  font: inherit;
+}
+.demo-presets button:hover {
+  background: var(--surface-card);
+}
+.demo-free {
+  display: flex;
+  gap: 8px;
+}
+.demo-free input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  font: inherit;
+}

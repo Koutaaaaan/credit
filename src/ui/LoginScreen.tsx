@@ -15,6 +15,7 @@ import {
   StatusBadge,
   useEntered,
 } from "./ds";
+import { DemoLogin } from "./DemoLogin";
 
 // What the student can do about each kind of sign-in failure.
 export const loginFailureMessages: Record<
@@ -45,8 +46,11 @@ export function LoginScreen({
   blocked,
   onLogout,
   overlay,
+  onDemoLogin,
 }: {
   onLogin: (email: string) => void;
+  // npm run dev only: sign in as any student number, without Google.
+  onDemoLogin?: (email: string) => void;
   // Set after a sign-in whose student number is outside the supported range.
   blocked?: string;
   onLogout: () => void;
@@ -132,6 +136,9 @@ export function LoginScreen({
                   </Alert>
                 )}
               </>
+            )}
+            {import.meta.env.DEV && onDemoLogin && !blocked && (
+              <DemoLogin onLogin={onDemoLogin} />
             )}
             <p className="muted">
               このサービスを利用するには、工学院のGmailアドレス（@g.kogakuin.jp）でのログインが必要です。
