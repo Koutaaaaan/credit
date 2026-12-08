@@ -137,9 +137,7 @@ export function LoginScreen({
                 )}
               </>
             )}
-            {import.meta.env.DEV && onDemoLogin && !blocked && (
-              <DemoLogin onLogin={onDemoLogin} />
-            )}
+            {onDemoLogin && !blocked && <DemoLogin onLogin={onDemoLogin} />}
             <p className="muted">
               このサービスを利用するには、工学院のGmailアドレス（@g.kogakuin.jp）でのログインが必要です。
             </p>

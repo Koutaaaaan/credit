@@ -1861,7 +1861,55 @@ label.master-info {
     flex-direction: column;
   }
 }
-/* npm run dev only (DemoLogin). */
+/* 開発者モード (DemoLogin): npm run dev, or ?dev in the URL. */
+body.dev-mode::after {
+  content: "開発者モード（学籍番号の照合なし）";
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 1000;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--text-body);
+  color: var(--surface-raised);
+  font-size: 12px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.demo-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px;
+}
+.demo-pick label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.demo-pick select {
+  padding: 8px 10px;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  background: var(--surface-raised);
+  font: inherit;
+  font-weight: 400;
+}
+.demo-login details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.demo-login summary {
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+.demo-login details .demo-presets {
+  margin-bottom: 8px;
+}
 .demo-login {
   border: 2px dashed var(--border-strong);
   border-radius: 12px;
