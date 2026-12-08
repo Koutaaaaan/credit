@@ -26,6 +26,8 @@ export interface TableRow {
   credits: string;
   group: string;
   section: string;
+  // 科目種類 ("columns" layout), e.g. a コース name under 専門科目Ⅱ.
+  type?: string;
   // "csv": typed into a spreadsheet by a person (csv.ts).
   layout: "ruled" | "columns" | "csv";
 }
@@ -160,7 +162,7 @@ async function readRuledTable(
       !!a.name === !a.credits
     ) {
       for (const k of Object.keys(a) as (keyof TableRow)[])
-        if (k !== "layout") a[k] ||= b[k];
+        if (k !== "layout" && k !== "type") a[k] ||= b[k];
       rows.splice(i + 1, 1);
     }
   }
@@ -204,14 +206,48 @@ function readColumnTable(items: Item[]): TableRow[] {
     const y = Math.round(i.y / 3) * 3;
     (byY.get(y) ?? byY.set(y, []).get(y)!).push(i);
   }
+  // 「その他」 rows (教職 courses) carry a note 「…「卒業に必要な単位数」に算入
+  // することはできない。」 over several lines. That makes the rows tall, and the
+  // block's 群 cell, centred in it, can sit below its first row (工学部 2026).
+  // So a row the note runs beside belongs to 「その他」, whatever the carry says.
+  const notes: { top: number; bottom: number; text: string }[] = [];
+  const creditsX = at.get("単位数")!;
+  for (const i of items
+    .filter(
+      (i) =>
+        i.y < headerY - 2 && i.x > creditsX && !/^[\d.\s]*(教職)?$/.test(i.s),
+    )
+    .sort((a, b) => b.y - a.y)) {
+    const last = notes.at(-1);
+    if (last && last.bottom - i.y < 6) {
+      last.bottom = i.y;
+      last.text += i.s;
+    } else notes.push({ top: i.y, bottom: i.y, text: i.s });
+  }
+  const outside = notes.filter((n) =>
+    n.text.replace(/\s/g, "").includes("算入することはできない"),
+  );
+  const isOutside = (y: number) =>
+    outside.some((n) => y <= n.top + 2 && y >= n.bottom - 2);
+
   const carry: Record<string, string> = {};
   const rows: TableRow[] = [];
-  for (const [, row] of [...byY].sort((a, b) => b[0] - a[0])) {
+  for (const [y, row] of [...byY].sort((a, b) => b[0] - a[0])) {
     const cell: Record<string, string> = {};
     for (const i of row.sort((a, b) => a.x - b.x)) {
       const k = columnOf(i);
       cell[k] = (cell[k] ?? "") + i.s;
     }
+    // Two columns can come as one text (工学部 2026): 「1 必修」 (配当学年 and
+    // 選必種別), and 「2 教職」 or a bare 「2」 under 教職 (単位数, whose header
+    // is narrow next to 教職).
+    const yearKind = cell["選必種別"]?.match(/^(\d+)\s+(\S+)$/);
+    if (yearKind && !cell["配当学年"]) {
+      cell["配当学年"] = yearKind[1];
+      cell["選必種別"] = yearKind[2];
+    }
+    const teaching = cell["教職"]?.match(/^(\d+(?:\.\d)?)(?:\s*教職)?$/);
+    if (teaching && !cell["単位数"]) cell["単位数"] = teaching[1];
     // A row without a course (e.g. the 「その他」 block's note) still opens a
     // block, so carried values are updated from every row.
     let reset = false;
@@ -222,6 +258,7 @@ function readColumnTable(items: Item[]): TableRow[] {
       } else if (reset) carry[k] = "";
     const credits = cell["単位数"] ?? "";
     if (!cell["科目名"] || !NUMBER.test(credits)) continue;
+    const out = isOutside(y);
     rows.push({
       name: cell["科目名"],
       kind: carry["選必種別"] ?? "",
@@ -229,8 +266,9 @@ function readColumnTable(items: Item[]): TableRow[] {
       year: carry["配当学年"] ?? "",
       term: carry["履修期"] ?? "",
       credits,
-      group: carry["群"] ?? "",
-      section: carry["科目区分"] ?? "",
+      group: out ? "その他" : (carry["群"] ?? ""),
+      section: out ? "" : (carry["科目区分"] ?? ""),
+      ...(carry["科目種類"] && !out ? { type: carry["科目種類"] } : {}),
       layout: "columns",
     });
   }

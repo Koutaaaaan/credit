@@ -76,6 +76,9 @@ const thirdGroupSchema = z
     // once per コース).
     first: z.string().optional(),
     label: z.string(),
+    // "columns" table (2026〜) where the name alone does not tell the 区分
+    // (工学部): the table's 科目区分, or 「科目区分／科目種類」, of its rows.
+    match: z.array(z.string()).min(1).optional(),
     // The other コース's own courses (a department with tracks). A course also
     // in this コース is the same course; the rest count as 選択 of 第Ⅲ群.
     otherTrack: z.boolean().optional(),
@@ -113,6 +116,9 @@ const departmentSchema = z
     // "ruled" table only: first course of the 第Ⅲ群 rows after the 区分
     // (セミナー・実験など).
     thirdGroupCommonFirst: z.string().optional(),
+    // With `match`: the 科目区分 (or 「科目区分／科目種類」) of the 第Ⅲ群 rows
+    // after the 区分 (卒論・実験など).
+    thirdGroupCommon: z.array(z.string()).optional(),
     // Groups of 選択必修 courses that cut across 区分 (情報通信工学科 p4 注3).
     crossAreas: z.array(
       z
@@ -140,6 +146,7 @@ const departmentSchema = z
             rulePage: z.number().int().positive().optional(),
             thirdGroup: z.array(thirdGroupSchema).min(1).optional(),
             thirdGroupCommonFirst: z.string().optional(),
+            thirdGroupCommon: z.array(z.string()).optional(),
             rules: z.array(ruleSchema),
             unresolved: z.array(z.string()),
           })

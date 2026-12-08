@@ -28,6 +28,9 @@ export const courseMasterSchema = z.object({
       group: z.enum(["I", "II-a", "II-b", "III", "other"]),
       // 第Ⅰ群 a)〜d) (I-a … I-d), read from the table's 区分 column.
       section: z.string().optional(),
+      // 第Ⅲ群 of a department with コース ("columns" table): the table's
+      // 「科目区分／科目種類」, read per コース (thirdGroup.match).
+      sectionText: z.string().optional(),
       kind: z.string(),
       year: z.string(),
       term: z.string(),

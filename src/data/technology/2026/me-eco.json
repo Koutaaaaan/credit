@@ -1,0 +1,5458 @@
+{
+  "totalRuleId": "kogakuin-2026-technology-me-eco-v1-total",
+  "id": "kogakuin-2026-technology-me-eco-v1",
+  "university": "kogakuin",
+  "faculty": "technology",
+  "department": "me",
+  "entryYear": 2026,
+  "label": "工学院大学・2026年度入学・工学部機械工学科 エコエネルギーコース",
+  "version": "1.0.0",
+  "publicationYear": null,
+  "revisionYear": null,
+  "publicationYearNote": "便覧PDFを Claude Code が読み取ったもの（2026-12-08）。人による確認はまだ。",
+  "applicability": "通常の2026年度入学。編入・転学科・特例は別途確認。判定時所属が機械工学科 エコエネルギーコースであること。",
+  "releaseStatus": "verified",
+  "automatic": true,
+  "track": {
+    "id": "eco",
+    "label": "エコエネルギーコース"
+  },
+  "source": {
+    "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+    "pages": [
+      13,
+      14,
+      11
+    ],
+    "checkedAt": "2026-12-08",
+    "status": "verified",
+    "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+  },
+  "sectionLabels": {
+    "III-A": "専門 専門科目Ⅰ",
+    "III-B": "専門 エコエネルギーコース",
+    "III-X": "メカノデザインコースの科目"
+  },
+  "courses": [
+    {
+      "id": "kgu-me-001",
+      "officialCode": null,
+      "name": "Basic Communication I",
+      "aliases": [
+        "Basic Com.I"
+      ],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-002",
+      "officialCode": null,
+      "name": "Basic English I",
+      "aliases": [
+        "Basic Eng.I"
+      ],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-003",
+      "officialCode": null,
+      "name": "身体･運動科学演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-004",
+      "officialCode": null,
+      "name": "情報処理入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-005",
+      "officialCode": null,
+      "name": "機械工学基礎Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-006",
+      "officialCode": null,
+      "name": "微分積分及び演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-007",
+      "officialCode": null,
+      "name": "物理学及び演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-008",
+      "officialCode": null,
+      "name": "線形代数及び演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-009",
+      "officialCode": null,
+      "name": "微分積分及び演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-010",
+      "officialCode": null,
+      "name": "物理学及び演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-011",
+      "officialCode": null,
+      "name": "線形代数及び演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-012",
+      "officialCode": null,
+      "name": "機械実習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-013",
+      "officialCode": null,
+      "name": "Basic Communication II",
+      "aliases": [
+        "Basic Com.II"
+      ],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-014",
+      "officialCode": null,
+      "name": "Basic English II",
+      "aliases": [
+        "Basic Eng.II"
+      ],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-015",
+      "officialCode": null,
+      "name": "身体･運動科学演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-016",
+      "officialCode": null,
+      "name": "情報処理演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-017",
+      "officialCode": null,
+      "name": "工業力学及演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-018",
+      "officialCode": null,
+      "name": "機械工学基礎Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-019",
+      "officialCode": null,
+      "name": "微分積分及び演習Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-020",
+      "officialCode": null,
+      "name": "微分積分及び演習Ⅳ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-021",
+      "officialCode": null,
+      "name": "物理学及び演習ⅢA",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-022",
+      "officialCode": null,
+      "name": "物理学及び演習ⅢC",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-023",
+      "officialCode": null,
+      "name": "ロジカル・ライティング I",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-024",
+      "officialCode": null,
+      "name": "工学院大スタディーズ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-025",
+      "officialCode": null,
+      "name": "English for Global Communication A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-026",
+      "officialCode": null,
+      "name": "English for Global Communication B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-027",
+      "officialCode": null,
+      "name": "Introduction to English for Global Communication A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-028",
+      "officialCode": null,
+      "name": "Introduction to English for Global Communication B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-029",
+      "officialCode": null,
+      "name": "ことばの科学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-030",
+      "officialCode": null,
+      "name": "Exploration into Cultural Diversity A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-031",
+      "officialCode": null,
+      "name": "Exploration into Cultural Diversity B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-032",
+      "officialCode": null,
+      "name": "Intensive English Course",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-033",
+      "officialCode": null,
+      "name": "ロジカル・ライティング II",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-034",
+      "officialCode": null,
+      "name": "加工工学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-035",
+      "officialCode": null,
+      "name": "機械製図法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-036",
+      "officialCode": null,
+      "name": "化学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-037",
+      "officialCode": null,
+      "name": "物理学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-038",
+      "officialCode": null,
+      "name": "生物学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-039",
+      "officialCode": null,
+      "name": "インターンシップA",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-040",
+      "officialCode": null,
+      "name": "インターンシップB",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-041",
+      "officialCode": null,
+      "name": "工学技術概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-042",
+      "officialCode": null,
+      "name": "線形代数続論Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-043",
+      "officialCode": null,
+      "name": "線形代数続論Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-044",
+      "officialCode": null,
+      "name": "Basic Academic English I",
+      "aliases": [
+        "Ba.Acad.Eng I"
+      ],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-045",
+      "officialCode": null,
+      "name": "工業数学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-046",
+      "officialCode": null,
+      "name": "材料力学及演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-047",
+      "officialCode": null,
+      "name": "流れ学Ⅰ及演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-048",
+      "officialCode": null,
+      "name": "機械実験及演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-049",
+      "officialCode": null,
+      "name": "機械製図A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-050",
+      "officialCode": null,
+      "name": "機械製図B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-051",
+      "officialCode": null,
+      "name": "Basic Academic English II",
+      "aliases": [
+        "Ba.Acad.Eng II"
+      ],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-052",
+      "officialCode": null,
+      "name": "工業熱力学Ⅰ及演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-053",
+      "officialCode": null,
+      "name": "美術A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-054",
+      "officialCode": null,
+      "name": "材料基礎工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-055",
+      "officialCode": null,
+      "name": "基礎化学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-056",
+      "officialCode": null,
+      "name": "基礎化学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-057",
+      "officialCode": null,
+      "name": "スポーツ科学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-058",
+      "officialCode": null,
+      "name": "科学論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-059",
+      "officialCode": null,
+      "name": "科学論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-060",
+      "officialCode": null,
+      "name": "環境経済学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-061",
+      "officialCode": null,
+      "name": "教育学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-062",
+      "officialCode": null,
+      "name": "教育学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-063",
+      "officialCode": null,
+      "name": "経営学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-064",
+      "officialCode": null,
+      "name": "経営学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-065",
+      "officialCode": null,
+      "name": "経済学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-066",
+      "officialCode": null,
+      "name": "経済学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-067",
+      "officialCode": null,
+      "name": "芸術学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-068",
+      "officialCode": null,
+      "name": "芸術学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-069",
+      "officialCode": null,
+      "name": "現代文化論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-070",
+      "officialCode": null,
+      "name": "現代文化論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-071",
+      "officialCode": null,
+      "name": "国際関係論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-072",
+      "officialCode": null,
+      "name": "国際関係論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-073",
+      "officialCode": null,
+      "name": "社会学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-074",
+      "officialCode": null,
+      "name": "社会学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-075",
+      "officialCode": null,
+      "name": "社会思想A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-076",
+      "officialCode": null,
+      "name": "社会思想B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-077",
+      "officialCode": null,
+      "name": "宗教学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-078",
+      "officialCode": null,
+      "name": "宗教学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-079",
+      "officialCode": null,
+      "name": "心理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-080",
+      "officialCode": null,
+      "name": "心理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-081",
+      "officialCode": null,
+      "name": "身体健康学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-082",
+      "officialCode": null,
+      "name": "政治学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-083",
+      "officialCode": null,
+      "name": "政治学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-084",
+      "officialCode": null,
+      "name": "哲学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-085",
+      "officialCode": null,
+      "name": "哲学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-086",
+      "officialCode": null,
+      "name": "日本国憲法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-087",
+      "officialCode": null,
+      "name": "文学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-088",
+      "officialCode": null,
+      "name": "文学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-089",
+      "officialCode": null,
+      "name": "法学A(日本国憲法1単位を含む)",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-090",
+      "officialCode": null,
+      "name": "法学B(日本国憲法1単位を含む)",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-091",
+      "officialCode": null,
+      "name": "倫理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-092",
+      "officialCode": null,
+      "name": "倫理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-093",
+      "officialCode": null,
+      "name": "歴史学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-094",
+      "officialCode": null,
+      "name": "歴史学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-095",
+      "officialCode": null,
+      "name": "論理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-096",
+      "officialCode": null,
+      "name": "論理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-097",
+      "officialCode": null,
+      "name": "スポーツ・身体文化論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-098",
+      "officialCode": null,
+      "name": "技術者を志す私たちの総合文化プロジェクト",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-099",
+      "officialCode": null,
+      "name": "中国の言語と文化",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-100",
+      "officialCode": null,
+      "name": "ドイツの言語と文化",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-101",
+      "officialCode": null,
+      "name": "フランスの言語と文化",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-102",
+      "officialCode": null,
+      "name": "ことばの科学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-103",
+      "officialCode": null,
+      "name": "美術B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-104",
+      "officialCode": null,
+      "name": "機械設計学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-105",
+      "officialCode": null,
+      "name": "機構学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-106",
+      "officialCode": null,
+      "name": "金属材料工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-107",
+      "officialCode": null,
+      "name": "材料力学及演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-108",
+      "officialCode": null,
+      "name": "化学物質論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-109",
+      "officialCode": null,
+      "name": "化学現象論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-110",
+      "officialCode": null,
+      "name": "プログラミング演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-111",
+      "officialCode": null,
+      "name": "機械製作法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-112",
+      "officialCode": null,
+      "name": "計測工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-113",
+      "officialCode": null,
+      "name": "生涯スポーツ1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-114",
+      "officialCode": null,
+      "name": "生涯スポーツ2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-115",
+      "officialCode": null,
+      "name": "機械加工演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-116",
+      "officialCode": null,
+      "name": "キャリアデザイン",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-117",
+      "officialCode": null,
+      "name": "材料加工",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-118",
+      "officialCode": null,
+      "name": "生物育成",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-119",
+      "officialCode": null,
+      "name": "工業数学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-120",
+      "officialCode": null,
+      "name": "機械工学設計総合演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-121",
+      "officialCode": null,
+      "name": "機械工学設計総合演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-122",
+      "officialCode": null,
+      "name": "技術者の倫理",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-123",
+      "officialCode": null,
+      "name": "機械工学セミナー",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-124",
+      "officialCode": null,
+      "name": "機械工学セミナー",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-125",
+      "officialCode": null,
+      "name": "機械力学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-126",
+      "officialCode": null,
+      "name": "工業熱力学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-127",
+      "officialCode": null,
+      "name": "伝熱工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-128",
+      "officialCode": null,
+      "name": "内燃機関",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-129",
+      "officialCode": null,
+      "name": "流れ学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-130",
+      "officialCode": null,
+      "name": "CAD機械製図設計",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-131",
+      "officialCode": null,
+      "name": "機械力学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-132",
+      "officialCode": null,
+      "name": "高分子材料工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-133",
+      "officialCode": null,
+      "name": "数値材料力学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-134",
+      "officialCode": null,
+      "name": "塑性加工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-135",
+      "officialCode": null,
+      "name": "バイオメカニクス",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-136",
+      "officialCode": null,
+      "name": "リサイクルシステム工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-137",
+      "officialCode": null,
+      "name": "生命科学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-138",
+      "officialCode": null,
+      "name": "統計学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-139",
+      "officialCode": null,
+      "name": "エンジンシステム",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-140",
+      "officialCode": null,
+      "name": "熱流体機械",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-141",
+      "officialCode": null,
+      "name": "燃焼工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-142",
+      "officialCode": null,
+      "name": "流れ学Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-143",
+      "officialCode": null,
+      "name": "CAD/CAM演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-144",
+      "officialCode": null,
+      "name": "機械機能設計学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-145",
+      "officialCode": null,
+      "name": "材料強度学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-146",
+      "officialCode": null,
+      "name": "精密加工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-147",
+      "officialCode": null,
+      "name": "環境制御工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-148",
+      "officialCode": null,
+      "name": "機械振動学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-149",
+      "officialCode": null,
+      "name": "知的財産権法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-150",
+      "officialCode": null,
+      "name": "原子力工学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-151",
+      "officialCode": null,
+      "name": "材料試験法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-152",
+      "officialCode": null,
+      "name": "制御工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-153",
+      "officialCode": null,
+      "name": "電気工学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-154",
+      "officialCode": null,
+      "name": "複素関数論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-155",
+      "officialCode": null,
+      "name": "C++プログラミング演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-156",
+      "officialCode": null,
+      "name": "生涯スポーツ3",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-157",
+      "officialCode": null,
+      "name": "教育者のための遊びの指導法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-158",
+      "officialCode": null,
+      "name": "医薬工協働（PBL）",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-159",
+      "officialCode": null,
+      "name": "学外研修",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-160",
+      "officialCode": null,
+      "name": "数値計算法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-161",
+      "officialCode": null,
+      "name": "ロボット学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-162",
+      "officialCode": null,
+      "name": "応用プログラミング演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-163",
+      "officialCode": null,
+      "name": "応用解析学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-164",
+      "officialCode": null,
+      "name": "自動車工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-165",
+      "officialCode": null,
+      "name": "電気工学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-166",
+      "officialCode": null,
+      "name": "電気工学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-167",
+      "officialCode": null,
+      "name": "職業指導",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-168",
+      "officialCode": null,
+      "name": "卒業論文",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-169",
+      "officialCode": null,
+      "name": "システム工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-170",
+      "officialCode": null,
+      "name": "航空宇宙工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "id": "kgu-me-171",
+      "officialCode": null,
+      "name": "数値熱流体工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "technology",
+      "department": "me",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    }
+  ],
+  "placements": [
+    {
+      "courseId": "kgu-me-001",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-002",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-003",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-004",
+      "credits": "2",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-005",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-006",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-007",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-008",
+      "credits": "1.5",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-009",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-010",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-011",
+      "credits": "1.5",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-012",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-013",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-014",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-015",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-016",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-017",
+      "credits": "3",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-018",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-019",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-020",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-021",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-022",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-023",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-024",
+      "credits": "1",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-025",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-026",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-027",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-028",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-029",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-030",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-031",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-032",
+      "credits": "2",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-033",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-034",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-035",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-036",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-037",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-038",
+      "credits": "2",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-039",
+      "credits": "1",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-040",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-041",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-042",
+      "credits": "1",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-043",
+      "credits": "1",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-044",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-045",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-046",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-047",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-048",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-049",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-050",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-051",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-052",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-053",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-054",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-055",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-056",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-057",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-058",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-059",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-060",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-061",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-062",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-063",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-064",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-065",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-066",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-067",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-068",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-069",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-070",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-071",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-072",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-073",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-074",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-075",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-076",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-077",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-078",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-079",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-080",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-081",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-082",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-083",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-084",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-085",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-086",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-087",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-088",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-089",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-090",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-091",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-092",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-093",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-094",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-095",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-096",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-097",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-098",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-099",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-100",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-101",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-102",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-103",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-104",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-105",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-106",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-107",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-108",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-109",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-110",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-111",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-112",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-113",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-114",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-115",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-116",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-117",
+      "credits": "2",
+      "section": "excluded",
+      "kind": "excluded",
+      "eligible": false,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-118",
+      "credits": "2",
+      "section": "excluded",
+      "kind": "excluded",
+      "eligible": false,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-119",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-120",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-122",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-123",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-125",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-126",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-127",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-128",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-129",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-130",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-132",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-133",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-134",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-135",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-136",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-137",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-138",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-139",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-140",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-141",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-142",
+      "credits": "2",
+      "section": "III-B",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-143",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-144",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-145",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-146",
+      "credits": "2",
+      "section": "III-X",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-147",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-148",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-149",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-150",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-151",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-152",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-153",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-154",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-155",
+      "credits": "1",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-156",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-157",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-158",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-159",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-160",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-161",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-162",
+      "credits": "1",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-163",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-164",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-165",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-166",
+      "credits": "1",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-167",
+      "credits": "4",
+      "section": "excluded",
+      "kind": "excluded",
+      "eligible": false,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-168",
+      "credits": "8",
+      "section": "thesis",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-169",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-170",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-me-171",
+      "credits": "2",
+      "section": "III-common",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    }
+  ],
+  "equivalences": [
+    {
+      "from": "kgu-me-121",
+      "to": "kgu-me-120",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "from": "kgu-me-124",
+      "to": "kgu-me-123",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    },
+    {
+      "from": "kgu-me-131",
+      "to": "kgu-me-125",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          14
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      }
+    }
+  ],
+  "caps": [],
+  "rules": [
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-total",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "算入対象の合計単位",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "124",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-I-a",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "総合文化科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "14",
+        "selector": {
+          "sections": [
+            "I-a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-I-b",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "言語コミュニケーション科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "I-b"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-I-b-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "言語コミュニケーション科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-I-c-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "保健体育科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-II-a-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "共通基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "15",
+        "selector": {
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-II-a-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "共通基礎科目の選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-II-a-chemistry",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "共通基礎科目の選択必修のうち化学系（注）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "3",
+        "selector": {
+          "courseIds": [
+            "kgu-me-055",
+            "kgu-me-056",
+            "kgu-me-108",
+            "kgu-me-109",
+            "kgu-me-036"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-II-b-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専門基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-III-A-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専門科目Ⅰの必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "21",
+        "selector": {
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-III-A-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専門科目Ⅰの選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-course-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専攻コース専門科目Ⅱの必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-course-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専攻コース専門科目Ⅱの選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "12",
+        "selector": {
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-III-common-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専門科目Ⅱ（コース共通）の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "III-common"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-III-common-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "専門科目Ⅱ（コース共通）の選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "III-common"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-special",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "第Ⅲ群 専門科目の合計（卒論除く）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "53",
+        "selector": {
+          "sections": [
+            "III-A",
+            "III-B",
+            "III-X",
+            "III-common"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-thesis",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "卒業論文",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "thesis"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-mandatory",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "graduation",
+      "label": "必修科目すべて",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          13,
+          14,
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "allCourses",
+        "courseIds": [
+          "kgu-me-001",
+          "kgu-me-002",
+          "kgu-me-003",
+          "kgu-me-004",
+          "kgu-me-005",
+          "kgu-me-006",
+          "kgu-me-007",
+          "kgu-me-008",
+          "kgu-me-009",
+          "kgu-me-010",
+          "kgu-me-011",
+          "kgu-me-012",
+          "kgu-me-013",
+          "kgu-me-014",
+          "kgu-me-015",
+          "kgu-me-016",
+          "kgu-me-017",
+          "kgu-me-018",
+          "kgu-me-019",
+          "kgu-me-020",
+          "kgu-me-021",
+          "kgu-me-022",
+          "kgu-me-044",
+          "kgu-me-045",
+          "kgu-me-046",
+          "kgu-me-047",
+          "kgu-me-048",
+          "kgu-me-049",
+          "kgu-me-050",
+          "kgu-me-051",
+          "kgu-me-052",
+          "kgu-me-119",
+          "kgu-me-120",
+          "kgu-me-122",
+          "kgu-me-123",
+          "kgu-me-168"
+        ]
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-total",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "算入対象の合計単位",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "104",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-I-a",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "総合文化科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "I-a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-I-b",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "言語コミュニケーション科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "I-b"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-I-b-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "言語コミュニケーション科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-I-c-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "保健体育科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-II-a-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "共通基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "15",
+        "selector": {
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-II-a-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "共通基礎科目の選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-II-a-chemistry",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "共通基礎科目の選択必修のうち化学系（注）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "3",
+        "selector": {
+          "courseIds": [
+            "kgu-me-055",
+            "kgu-me-056",
+            "kgu-me-108",
+            "kgu-me-109",
+            "kgu-me-036"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-II-b-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "専門基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-III-A-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "専門科目Ⅰの必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "21",
+        "selector": {
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-III-A-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "専門科目Ⅰの選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-II-required",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "専門科目Ⅱ（専攻コース＋コース共通）の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "III-B",
+            "III-common"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-entry-II-selective",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "thesis-entry",
+      "label": "専門科目Ⅱ（専攻コース＋コース共通）の選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "16",
+        "selector": {
+          "sections": [
+            "III-B",
+            "III-common"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2026-technology-me-eco-v1-progress-total",
+      "curriculumId": "kogakuin-2026-technology-me-eco-v1",
+      "entryYear": 2026,
+      "department": "me",
+      "assessment": "progression",
+      "label": "算入対象の合計単位",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026tech1_re2.pdf",
+        "pages": [
+          11
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "200d9279b6c97cd6a320f6d0e240348266fb4cd6f7dd8c6d78f0a6d1e47401a9"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "62",
+        "selector": {}
+      }
+    }
+  ],
+  "externalConditions": [
+    "在学期間、学籍、編入・転学科、特例措置は成績PDFだけでは確認できません。",
+    "大学の正式な卒業判定ではありません。公式資料と教務窓口で最終確認してください。"
+  ],
+  "unresolved": [
+    "第Ⅲ群の合計53単位は、条件表の各欄の単位数（専門科目Ⅰ 25・専攻コース16・コース共通8）に「上記単位数の他に〔第Ⅲ群〕専門科目Ⅰ・Ⅱの中から4単位以上」を足したものです。",
+    "もう一方のコースの専門科目Ⅱは、同じ名前の科目（機械工学設計総合演習・機械工学セミナー・機械力学）は自分のコースの科目として、それ以外は第Ⅲ群の選択として数えています。他コースの科目が卒業の単位に入るかは条件表に書かれていません。",
+    "「他学科の「機械工学概論」に相当する科目は卒業論文着手に必要な単位数に含まれない」は、他学科の科目を数えていないため判定に影響しません。",
+    "他学科の開設科目は判定に入れていません。工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+    "工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+    "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+  ],
+  "excludedExternal": []
+}
