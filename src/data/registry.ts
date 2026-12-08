@@ -259,3 +259,32 @@ export function selectManualCurriculum(
       String(c.entryYear) === clean(year),
   );
 }
+
+// 開発者モード（DemoLogin）: every department of every entry year with data,
+// with a student number that signs in as it (出席番号001). A department with
+// コース asks for the コース after sign-in, as for a student.
+export function demoDepartments() {
+  const faculties = institution.facultyPrefixes as Record<string, Faculty>;
+  const out: {
+    facultyLabel: string;
+    entryYear: number;
+    departmentLabel: string;
+    studentNumber: string;
+  }[] = [];
+  for (const [letter, f] of Object.entries(faculties))
+    for (const [code, d] of Object.entries(f.departments)) {
+      const years = new Set(
+        registry
+          .filter((c) => c.faculty === f.id && c.department === d.id)
+          .map((c) => c.entryYear),
+      );
+      for (const y of years)
+        out.push({
+          facultyLabel: f.label,
+          entryYear: y,
+          departmentLabel: d.label,
+          studentNumber: `${letter}${code}${String(y).slice(-2)}001`,
+        });
+    }
+  return out;
+}

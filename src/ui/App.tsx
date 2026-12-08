@@ -63,6 +63,11 @@ const withDepartment = (a: Account, curriculumId: string): Account => {
   };
 };
 
+// 開発者モード (DemoLogin): `npm run dev`, or the published site with `?dev`
+// in its URL (https://…/kute-sotsugyo-check/?dev).
+const devMode =
+  import.meta.env.DEV || new URLSearchParams(location.search).has("dev");
+
 export default function App() {
   const [step, setStep] = useState<Step>("login");
   const [account, setAccount] = useState<Account | null>(null);
@@ -157,13 +162,17 @@ export default function App() {
     setDeptOpen(false);
     setStep("upload");
   };
-  // npm run dev only: any student number, without Google. The PDF's student
+  // 開発者モード only: any student number, without Google. The PDF's student
   // number is not checked, so one PDF can be tried under every pattern.
   const [demo, setDemo] = useState(false);
   const onDemoLogin = (email: string) => {
     setDemo(true);
     onLogin(email);
   };
+  // A mark on every screen, so a screenshot is not taken for a student's.
+  useEffect(() => {
+    document.body.classList.toggle("dev-mode", demo);
+  }, [demo]);
   // The student's imported rules become the account's curriculum (参考).
   const withImported = (a: Account, v: SelfImported): Account => {
     registerSelfImported(v.curriculum, v.master);
@@ -239,7 +248,7 @@ export default function App() {
     return (
       <LoginScreen
         onLogin={onLogin}
-        onDemoLogin={import.meta.env.DEV ? onDemoLogin : undefined}
+        onDemoLogin={devMode ? onDemoLogin : undefined}
         blocked={blocked || undefined}
         onLogout={signOut}
         overlay={
@@ -259,10 +268,7 @@ export default function App() {
     if (!c) throw new Error("学科を選んでから判定してください。");
     const { readPdf } = await import("../pdf/read");
     const parsed = await readPdf(file, c);
-    if (
-      !(import.meta.env.DEV && demo) &&
-      identityIssue(account.student, parsed.identifiers)
-    )
+    if (!demo && identityIssue(account.student, parsed.identifiers))
       throw new Error(
         `PDF内の学籍番号が、ログイン中のアカウント（${account.student}）と一致しません。ご自身の成績PDFを選んでください。`,
       );
