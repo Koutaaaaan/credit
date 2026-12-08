@@ -188,6 +188,8 @@ interface Course {
   name: string;
   credits: string;
   enrolled: boolean;
+  // 履修中 and failing it leaves a condition short.
+  mustPass?: boolean;
 }
 interface Row {
   key: string;
@@ -198,42 +200,22 @@ interface Row {
   note?: string;
   courses?: Course[];
 }
-const ruleDetail = (r: Rule, label = r.label): Detail =>
-  r.expression.type === "allCourses"
-    ? {
-        label,
-        value: `${r.expression.courseIds.length - (r.missingCourses?.length ?? 0)} / ${r.expression.courseIds.length} 科目`,
-        status: statusOf(r),
-        badge:
-          r.status === "met"
-            ? "達成"
-            : r.status === "review"
-              ? "要確認"
-              : lackText(r),
-      }
-    : r.metric === "courses"
-      ? {
-          label,
-          value: `${r.earned ?? 0} / ${r.required ?? 0} 科目`,
-          status: statusOf(r),
-          badge:
-            r.status === "met"
-              ? "達成"
-              : r.status === "review"
-                ? "要確認"
-                : lackText(r),
-        }
-      : {
-          label,
-          value: `${creditText(r.earned ?? 0)} / ${creditText(r.required ?? 0)} 単位`,
-          status: statusOf(r),
-          badge:
-            r.status === "met"
-              ? "達成"
-              : r.status === "review"
-                ? "要確認"
-                : lackText(r),
-        };
+// A rule's badge as the hero reads it (履修中 and the 卒論 taken as given).
+type Look = (r: Rule) => [Status, string];
+const ruleDetail = (r: Rule, look: Look, label = r.label): Detail => {
+  const [status, badge] = look(r);
+  return {
+    label,
+    value:
+      r.expression.type === "allCourses"
+        ? `${r.expression.courseIds.length - (r.missingCourses?.length ?? 0)} / ${r.expression.courseIds.length} 科目`
+        : r.metric === "courses"
+          ? `${r.earned ?? 0} / ${r.required ?? 0} 科目`
+          : `${creditText(r.earned ?? 0)} / ${creditText(r.required ?? 0)} 単位`,
+    status,
+    badge,
+  };
+};
 
 export function ResultScreen({
   c,
@@ -287,6 +269,45 @@ export function ResultScreen({
     ? projected.thesisEntry.results
     : projected.results;
   const projectedOf = (r: Rule) => projectedRules.find((x) => x.id === r.id);
+  // And once the 卒論 is passed too (graduation only: the 卒論 never counts
+  // toward its own entry).
+  const plannedRules = onThesisTab
+    ? projected.thesisEntry.results
+    : planned.results;
+  // Rows, boxes and lists read like the hero: 達成 now, 履修中で達成 once the
+  // 履修中 courses pass, the 卒論 still to come, or what is missing even then.
+  const look: Look = (r) => {
+    if (r.status === "met") return ["done", "達成"];
+    if (r.status === "review") return ["review", "要確認"];
+    const p = plannedRules.find((x) => x.id === r.id) ?? r;
+    if (p.status === "review") return ["review", "要確認"];
+    if (p.status !== "met") return ["short", lackText(p)];
+    if (projectedOf(r)?.status === "met") return ["near", "履修中で達成"];
+    return [
+      "none",
+      suffix(c, r) === "thesis"
+        ? `${thesisShort}を取る前提`
+        : `${thesisShort}で達成`,
+    ];
+  };
+  // 履修中 credits a rule gains (0 for 科目数 or 必修 lists).
+  const gainOf = (r: Rule) =>
+    r.metric === "courses" || r.expression.type !== "credits"
+      ? 0
+      : (projectedOf(r)?.earned ?? 0) - (r.earned ?? 0);
+  // Course ids being taken this term, and the 卒論 assumed.
+  const enrolledIds = new Set(
+    projected.counted.filter((x) => x.enrolled).map((x) => x.placement.courseId),
+  );
+  const assumedIds = new Set(
+    planned.counted.filter((x) => x.assumed).map((x) => x.placement.courseId),
+  );
+  // 履修中 courses that cannot be failed (落とせない).
+  const mustPassIds = new Set(
+    result.dropping.courses
+      .filter((x) => x.mustPass)
+      .map((x) => x.courseId),
+  );
   const bySuffix = (s: string) => rules.find((r) => suffix(c, r) === s);
   const gradTotal = result.results.find(isTotal);
   const thesisTotal = result.thesisEntry.results.find(isTotal);
@@ -308,32 +329,36 @@ export function ResultScreen({
   const catShort = shorts.reduce((a, x) => a + x.short, 0);
   const free = Math.max(0, need - catShort);
   const isShort = need > 0;
-  // How many 履修中 credits may be dropped with every condition still met:
-  // the least margin of the conditions they count toward (worst case).
-  let slack = nowU;
-  for (const r of planned.results) {
-    if (r.expression.type !== "credits") continue;
-    const gain =
-      (projected.results.find((x) => x.id === r.id)?.earned ?? 0) -
-      (result.results.find((x) => x.id === r.id)?.earned ?? 0);
-    if (gain > 0)
-      slack = Math.min(slack, Math.max(0, (r.earned ?? 0) - (r.required ?? 0)));
-  }
-  const requiredNow = projected.counted.some(
-    (x) =>
-      x.enrolled &&
-      planned.results.some(
-        (r) =>
-          r.expression.type === "allCourses" &&
-          r.expression.courseIds.includes(x.placement.courseId),
-      ),
-  );
+  // Which 履修中 courses may be failed: those whose failing alone leaves a
+  // condition short (卒業, or 卒論着手) cannot; the others, up to the least
+  // margin of the conditions they count toward.
+  const mustPass = result.dropping.courses.filter((x) => x.mustPass);
+  const canDrop = result.dropping.courses.filter((x) => !x.mustPass);
+  const canDropU = canDrop.reduce((a, x) => a + x.credits, 0);
+  const allowance = result.dropping.allowance;
+  const dropText = (() => {
+    if (!canDrop.length)
+      return `履修中の${creditText(nowU)}単位は、1単位も落とせません。1科目でも落とすと不足になります。`;
+    const head = mustPass.length
+      ? `落とせない科目：${mustPass.map((x) => x.name).join("、")}。ほかの科目は、`
+      : "履修中の科目は、";
+    return (
+      head +
+      (allowance >= canDropU
+        ? "すべて落としても条件を満たします。"
+        : allowance >= Math.min(...canDrop.map((x) => x.credits))
+          ? `合わせて${creditText(allowance)}単位までなら落としても条件を満たします。`
+          : "1科目までなら落としても条件を満たします。")
+    );
+  })();
   // 卒論着手: shortfall now and once the 履修中 courses are passed.
   const entryGap = combinedShortfall(c, result.thesisEntry.results);
   const entryGapNow = combinedShortfall(c, projected.thesisEntry.results);
 
   const sectionCredits = (sections: string[]) =>
     creditText(result.creditsFor({ sections }));
+  const pendingCredits = (sections: string[]) =>
+    projected.creditsFor({ sections }) - result.creditsFor({ sections });
   // 第Ⅲ群 sections other than the thesis (区分 names differ by department).
   const thirdSections = [
     ...new Set(
@@ -361,6 +386,7 @@ export function ResultScreen({
         name: x.name,
         credits: `${creditText(units(x.placement.credits))}単位`,
         enrolled: x.enrolled,
+        mustPass: x.enrolled && mustPassIds.has(x.placement.courseId),
       }))
       .sort((a, b) => Number(b.enrolled) - Number(a.enrolled));
   };
@@ -393,7 +419,7 @@ export function ResultScreen({
       details.push({ label: "履修中", value: `${creditText(gain)} 単位` });
     for (const x of subs) {
       const sub = take(x);
-      if (sub) details.push(ruleDetail(sub));
+      if (sub) details.push(ruleDetail(sub, look));
     }
     const nowNote =
       gain > 0 && rule.status !== "met"
@@ -427,7 +453,11 @@ export function ResultScreen({
           name: "キャリア支援科目",
           noReq: {
             earned: sectionCredits(["I-d"]),
-            text: "区分ごとの必要単位はありません。取得した単位は総取得単位に含まれます。",
+            text:
+              "区分ごとの必要単位はありません。取得した単位は総取得単位に含まれます。" +
+              (pendingCredits(["I-d"]) > 0
+                ? `履修中：${creditText(pendingCredits(["I-d"]))}単位。`
+                : ""),
             badge: "条件なし",
           },
           details: [],
@@ -608,7 +638,11 @@ export function ResultScreen({
   // The bar: passed, 履修中, still missing, then the 卒論 assumed.
   const scale = Math.max(goal, earnedU + nowU + need + thesisU, 1);
   const at = (u: number) => `${(u / scale) * 100}%`;
-  const noteTone = isShort ? "short" : nowU > 0 && slack === 0 ? "tight" : "ok";
+  const noteTone = isShort
+    ? "short"
+    : nowU > 0 && (mustPass.length || !canDrop.length)
+      ? "tight"
+      : "ok";
   const barNote = isShort
     ? nowU > 0
       ? `履修中の${t(nowU)}単位をすべて取得しても、卒業条件まであと${t(need)}単位足りません。`
@@ -617,9 +651,7 @@ export function ResultScreen({
       ? thesisU > 0
         ? `${thesisName}（${t(thesisU)}単位）を取得すれば、卒業条件を満たします。`
         : "取得済みの単位で、卒業条件を満たしています。"
-      : slack === 0
-        ? `履修中の${t(nowU)}単位は、1単位も落とせません。1科目でも落とすと不足になります。`
-        : `履修中の科目のうち、${requiredNow ? "必修科目を除いて" : ""}${t(slack)}単位までは落としても卒業条件を満たします。`;
+      : dropText;
 
   // 卒論着手 pill: 達成 / 履修中で届く (あと少し) / 不足.
   const entryState: Status =
@@ -713,10 +745,14 @@ export function ResultScreen({
         ...(nowU > 0
           ? [
               [
-                `履修中の${t(nowU)}単位を取り切る`,
-                slack === 0
+                mustPass.length && canDrop.length
+                  ? "落とせない科目を取り切る"
+                  : `履修中の${t(nowU)}単位を取り切る`,
+                !canDrop.length
                   ? "1科目でも落とすと不足になります。出席と課題の提出を優先してください。"
-                  : `余裕は${t(slack)}単位です。${requiredNow ? "必修科目は落とせません。" : ""}`,
+                  : mustPass.length
+                    ? `${mustPass.map((x) => x.name).join("、")}は、1科目でも落とすと不足になります。出席と課題の提出を優先してください。`
+                    : dropText,
               ] as [string, string],
             ]
           : []),
@@ -1074,8 +1110,9 @@ export function ResultScreen({
                             name={r.name}
                             earned={amount(r.rule, r.rule.earned ?? 0)}
                             required={amount(r.rule, r.rule.required ?? 0)}
-                            status={statusOf(r.rule)}
-                            lack={lackText(r.rule)}
+                            status={look(r.rule)[0]}
+                            lack={look(r.rule)[1]}
+                            pending={num(gainOf(r.rule))}
                             open={!!open[r.key]}
                             onClick={() => toggle(r.key)}
                           />
@@ -1159,13 +1196,7 @@ export function ResultScreen({
                     unit="単位"
                     size="md"
                   />
-                  <StatusBadge status={statusOf(r)}>
-                    {r.status === "met"
-                      ? "達成"
-                      : r.status === "review"
-                        ? "要確認"
-                        : lackText(r)}
-                  </StatusBadge>
+                  <StatusBadge status={look(r)[0]}>{look(r)[1]}</StatusBadge>
                 </div>
               ))}
             </div>
@@ -1173,12 +1204,8 @@ export function ResultScreen({
               <div className="course-list" key={r.id}>
                 <div className="row-between wrap">
                   <strong>{r.label}</strong>
-                  <StatusBadge status={statusOf(r)}>
-                    {r.status === "met"
-                      ? "すべて修得"
-                      : r.status === "review"
-                        ? "要確認"
-                        : lackText(r)}
+                  <StatusBadge status={look(r)[0]}>
+                    {r.status === "met" ? "すべて修得" : look(r)[1]}
                   </StatusBadge>
                 </div>
                 {!!r.missingCourses?.length && (
@@ -1186,7 +1213,20 @@ export function ResultScreen({
                     {r.status === "review"
                       ? "修得を確認できない必修科目"
                       : "未修得の必修科目"}
-                    ：{r.missingCourses.map(courseName).join("、")}
+                    ：
+                    {r.missingCourses
+                      .map(
+                        (id) =>
+                          courseName(id) +
+                          (enrolledIds.has(id)
+                            ? mustPassIds.has(id)
+                              ? "（履修中・落とせない）"
+                              : "（履修中）"
+                            : assumedIds.has(id)
+                              ? "（これから履修）"
+                              : ""),
+                      )
+                      .join("、")}
                   </p>
                 )}
               </div>
@@ -1396,9 +1436,16 @@ function CourseChips({
       </div>
       <div className="chips">
         {shown.map((x) => (
-          <div className={"chip" + (x.enrolled ? " now" : "")} key={x.id}>
+          <div
+            className={
+              "chip" + (x.enrolled ? " now" : "") + (x.mustPass ? " must" : "")
+            }
+            key={x.id}
+          >
             <span className="chip-name">
-              {x.enrolled && <small>履修中</small>}
+              {x.enrolled && (
+                <small>{x.mustPass ? "履修中・落とせない" : "履修中"}</small>
+              )}
               <span>{x.name}</span>
             </span>
             <span className="chip-credits">{x.credits}</span>

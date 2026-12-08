@@ -85,3 +85,59 @@ describe("区分ごとの不足", () => {
     ).toBe(0);
   });
 });
+
+describe("履修中の科目を落とせるか", () => {
+  const ia = official.placements.filter(
+    (p) => p.section === "I-a" && p.eligible,
+  );
+  const dropOf = (o: ReturnType<typeof evaluateOutlook>, id: string) =>
+    o.dropping.courses.find((x) => x.courseId === id);
+  it("履修中の必修科目は落とせない", () => {
+    const gs = set(all(), required.courseId, "enrolled");
+    const o = evaluateOutlook(official, gs);
+    expect(dropOf(o, required.courseId)?.mustPass).toBe(true);
+  });
+  it("余裕のある区分の科目は落とせる。合わせて落とせる単位も出す", () => {
+    let gs = set(all(), ia[0].courseId, "enrolled");
+    gs = set(gs, ia[1].courseId, "enrolled");
+    const o = evaluateOutlook(official, gs);
+    expect(dropOf(o, ia[0].courseId)?.mustPass).toBe(false);
+    expect(dropOf(o, ia[1].courseId)?.mustPass).toBe(false);
+    expect(o.dropping.allowance).toBe(
+      credits(ia[0].courseId) + credits(ia[1].courseId),
+    );
+  });
+  it("ぎりぎりの区分の科目だけを落とせないとし、ほかは落とせる", () => {
+    if (special.expression.type !== "credits") throw new Error();
+    const inSpecial = (id: string) =>
+      official.placements.some(
+        (p) =>
+          p.courseId === id &&
+          p.kind === "elective" &&
+          special.expression.type === "credits" &&
+          special.expression.selector.sections!.includes(p.section),
+      );
+    const electives = all()
+      .map((g) => g.courseId)
+      .filter(inSpecial);
+    const e = electives[0];
+    let gs = set(set(all(), e, "enrolled"), ia[0].courseId, "enrolled");
+    // Drop other 専門 electives until the 専門 margin is below e's credits.
+    for (const id of electives.slice(1)) {
+      const r = evaluateOutlook(official, gs).planned.results.find(
+        (x) => x.id === special.id,
+      )!;
+      if (r.earned! - r.required! < credits(e)) break;
+      gs = gs.filter((g) => g.courseId !== id);
+    }
+    const o = evaluateOutlook(official, gs);
+    expect(dropOf(o, e)?.mustPass).toBe(true);
+    expect(dropOf(o, ia[0].courseId)?.mustPass).toBe(false);
+    expect(o.dropping.allowance).toBe(credits(ia[0].courseId));
+  });
+  it("履修中の卒論は落とせない", () => {
+    const gs = set(all(), thesis.courseId, "enrolled");
+    const o = evaluateOutlook(official, gs);
+    expect(dropOf(o, thesis.courseId)?.mustPass).toBe(true);
+  });
+});

@@ -499,6 +499,7 @@ export function ProgressBar({
   marker,
   animate = true,
   label,
+  pending,
 }: {
   value: number;
   max: number;
@@ -507,6 +508,8 @@ export function ProgressBar({
   marker?: number;
   animate?: boolean;
   label?: string;
+  // 履修中: drawn after the value in the 履修中 color (as in the hero bar).
+  pending?: number;
 }) {
   const [shown, setShown] = useState(animate ? 0 : value);
   useEffect(() => {
@@ -518,6 +521,10 @@ export function ProgressBar({
     return () => cancelAnimationFrame(t);
   }, [value, animate]);
   const pct = Math.max(0, Math.min(100, (shown / (max || 1)) * 100));
+  const pendingPct = Math.max(
+    0,
+    Math.min(100 - pct, ((pending ?? 0) / (max || 1)) * 100),
+  );
   return (
     <div
       role="progressbar"
@@ -544,6 +551,23 @@ export function ProgressBar({
             : "none",
         }}
       />
+      {pendingPct > 0 && (
+        <div
+          title="履修中"
+          style={{
+            position: "absolute",
+            top: 0,
+            bottom: 0,
+            left: pct + "%",
+            width: pendingPct + "%",
+            borderRadius: "inherit",
+            background: FILL.near,
+            transition: animate
+              ? "left var(--dur-progress) var(--ease-out)"
+              : "none",
+          }}
+        />
+      )}
       {marker != null && (
         <div
           title="必要ライン"
@@ -642,6 +666,7 @@ export function RequirementRow({
   unit = "単位",
   status,
   lack,
+  pending,
   open,
   onClick,
 }: {
@@ -652,7 +677,10 @@ export function RequirementRow({
   required: ReactNode;
   unit?: string;
   status: Status;
+  // Badge text; by default 達成 / 要確認 from the status.
   lack?: string;
+  // 履修中 credits, drawn after the earned part of the bar.
+  pending?: number;
   open?: boolean;
   onClick?: () => void;
 }) {
@@ -683,7 +711,8 @@ export function RequirementRow({
           <ProgressBar
             value={ratio[0]}
             max={ratio[1]}
-            tone={status}
+            tone={status === "near" && pending ? "teal" : status}
+            pending={pending}
             size="sm"
             label={name}
           />
@@ -698,7 +727,8 @@ export function RequirementRow({
       </span>
       <span className="req-badge">
         <StatusBadge status={status}>
-          {status === "done" ? "達成" : status === "review" ? "要確認" : lack}
+          {lack ??
+            (status === "done" ? "達成" : status === "review" ? "要確認" : "")}
         </StatusBadge>
       </span>
       {onClick ? (
