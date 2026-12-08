@@ -46,7 +46,8 @@ export function findHandbookPages(pages: HandbookPage[]) {
   const tablePages: number[] = [];
   const ruleCandidates: { page: number; titled: boolean }[] = [];
   for (const p of pages) {
-    const cells = new Set(p.items.map((i) => i.str.trim()));
+    // 「科 目 名」: some PDFs space every character (環境化学科 2026).
+    const cells = new Set(p.items.map((i) => i.str.replace(/\s+/g, "")));
     const text = p.items
       .map((i) => i.str)
       .join("")
@@ -68,7 +69,10 @@ export function findHandbookPages(pages: HandbookPage[]) {
   const rulePage = (
     ruleCandidates.find((c) => c.titled) ?? ruleCandidates.at(-1)
   )?.page;
-  return { tablePages, rulePage };
+  // Every titled one: a department with コース can have one per コース
+  // (機械システム工学科 基礎工学コース・総合工学コース).
+  const rulePages = ruleCandidates.filter((c) => c.titled).map((c) => c.page);
+  return { tablePages, rulePage, rulePages };
 }
 
 // 「…コンピュータ科学科進級・卒業条件表(2026年度入学生用)」: whose rules these are.

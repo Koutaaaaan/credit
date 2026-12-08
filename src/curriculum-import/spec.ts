@@ -8,6 +8,9 @@ import { decimal } from "../domain/schema";
 
 // One cell of the 進級・卒業条件表: a minimum ("71"), or a minimum whose
 // selector differs from the row's (e.g. 卒論着手 counts only 必修).
+// sumOf: a minimum that is not printed as such but added up from numbers that
+// are (専門科目Ⅰ 必修13＋選択必修9 → 22): the parts, so a check can find each
+// on the page (aiRead.ts numbersNotOnPage).
 const cellSchema = z.union([
   decimal,
   z
@@ -15,6 +18,7 @@ const cellSchema = z.union([
       minimum: decimal,
       sections: z.array(z.string()).optional(),
       kinds: z.array(z.string()).optional(),
+      sumOf: z.array(decimal).min(2).optional(),
     })
     .strict(),
 ]);
@@ -113,6 +117,10 @@ const departmentSchema = z
     // PDF's table, relative to this file. For a year whose PDF table cannot be
     // read automatically (docs/adding-a-year.md).
     courseTableCsv: z.string().optional(),
+    // The course table as rows in the reader's own form (tableJson.ts),
+    // relative to this file: written when Claude copied a table that the
+    // program could not read (scripts/ai-read-table.mjs).
+    courseTableJson: z.string().optional(),
     // When this department's PDF has the tables on other pages than the
     // faculty's (2026年度版: 情報通信工学科 is one page later).
     pages: z
@@ -232,7 +240,10 @@ export const importSpecSchema = z
     // （建築学部 b）自然科学系 → I-e、c）外国語 → I-b …）。省略時は a〜d → I-a〜I-d。
     // groupNames: 画面に出す群の名前（{"I": "A群", "II": "B群", "III": "B群"}）。
     firstGroupSections: z
-      .record(z.string().regex(/^[a-e]$/), z.enum(["I-a", "I-b", "I-c", "I-d", "I-e"]))
+      .record(
+        z.string().regex(/^[a-e]$/),
+        z.enum(["I-a", "I-b", "I-c", "I-d", "I-e"]),
+      )
       .optional(),
     groupNames: z
       .object({ I: z.string(), II: z.string(), III: z.string() })

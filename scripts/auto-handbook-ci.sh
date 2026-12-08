@@ -8,6 +8,11 @@
 # A year is not read again while its pull request exists (open or closed) or
 # its issue is open, so a failure is not paid for every month: close the issue
 # (or delete the branch) to try again.
+#
+# Notifying a person: every pull request and issue is assigned to the
+# repository's owner (GitHub sends them a notification and an e-mail) and
+# labelled 「人の確認待ち」. A year merged without a person also gets an issue
+# that stays open until someone has compared it with the handbook.
 set -uo pipefail
 targets="$1"
 pick() { node -e 'const t=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log(eval(process.argv[2]))' "$targets" "$1"; }
@@ -19,12 +24,20 @@ if [ -z "${ANTHROPIC_API_KEY:-}" ]; then
 fi
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+owner="${GITHUB_REPOSITORY_OWNER:-}"
+label="人の確認待ち"
+gh label create "$label" --color FBCA04   --description "AIが読み取った便覧のデータ。人が便覧と見比べたら閉じる" --force >/dev/null 2>&1 || true
+# Assigned to the owner when possible (an organization cannot be assigned).
+assign() { [ -n "$owner" ] && echo "--assignee=$owner"; }
 
 issue() { # title, body file
   local n
   n=$(gh issue list --state open --search "\"$1\" in:title" --json number --jq '.[0].number // empty')
   if [ -n "$n" ]; then gh issue comment "$n" --body-file "$2"
-  else gh issue create --title "$1" --body-file "$2"; fi
+  else
+    gh issue create --title "$1" --body-file "$2" --label "$label" $(assign) ||
+      gh issue create --title "$1" --body-file "$2"
+  fi
 }
 
 merged=0
@@ -70,10 +83,14 @@ for i in $(seq 0 $((count - 1))); do
   git commit -q -m "学生便覧を自動で読み取り：$faculty $year年度入学" \
     -m "scripts/auto-handbook.mjs（.github/workflows/handbook.yml）による。判定：$status"
   git push -q origin "$branch"
-  if url=$(gh pr create --base main --head "$branch" --title "$title" --body-file "$body"); then
+  if url=$(gh pr create --base main --head "$branch" --title "$title" --body-file "$body" --label "$label" $(assign)) ||
+    url=$(gh pr create --base main --head "$branch" --title "$title" --body-file "$body"); then
     echo "$url"
     if [ "$status" = merge ] && gh pr merge "$url" --squash --delete-branch; then
       merged=1
+      # Merged without a person: an issue stays open until one checks it.
+      { echo "自動で反映しました：$url"; echo; cat "$body"; } >check.md
+      issue "人の確認：$(pick "t[$i].label")" check.md
     fi
   else
     { echo; echo "プルリクエストを作れませんでした（Settings → Actions → General の「Allow GitHub Actions to create and approve pull requests」が必要です）。"

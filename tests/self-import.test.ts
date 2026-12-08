@@ -38,15 +38,24 @@ describe("便覧PDFのページ探し", () => {
     expect(findHandbookPages(pages)).toEqual({
       tablePages: [11, 12],
       rulePage: 9,
+      rulePages: [9],
     });
   });
+  it("コースごとの条件表（見出しのあるページ）をすべて返す・見出しの字の間の空白は無視", () =>
+    expect(
+      findHandbookPages([
+        page(10, "【学則別表第５の７a】", "進級・卒業条件表(2026年度入学生用)"),
+        page(12, "【学則別表第５の７b】", "進級・卒業条件表(2026年度入学生用)"),
+        page(16, "配当学年", "群", "科目区分", "科 目 名", "単位数"),
+      ]),
+    ).toMatchObject({ tablePages: [16], rulePage: 10, rulePages: [10, 12] }));
   it("2024・2025年度版の形（見出し「授業科目」）も見つける", () =>
     expect(
       findHandbookPages([
         page(2, "授業科目", "単位数"),
         page(4, "学科進級・卒業条件表", "(202", "4", "年度入学生用", ")"),
       ]),
-    ).toEqual({ tablePages: [2], rulePage: 4 }));
+    ).toMatchObject({ tablePages: [2], rulePage: 4 }));
   it("見出しから入学年度と学科を読む", () =>
     expect(
       handbookTitle(

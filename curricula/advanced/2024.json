@@ -1021,8 +1021,24 @@
             "III-B",
             "III-C"
           ],
-          "graduation": "44",
-          "thesisEntry": "44"
+          "graduation": {
+            "minimum": "44",
+            "sumOf": [
+              "2",
+              "2",
+              "12",
+              "28"
+            ]
+          },
+          "thesisEntry": {
+            "minimum": "44",
+            "sumOf": [
+              "2",
+              "2",
+              "12",
+              "28"
+            ]
+          }
         },
         {
           "id": "III-AB-required",

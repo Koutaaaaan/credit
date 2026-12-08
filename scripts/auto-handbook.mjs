@@ -182,7 +182,7 @@ async function discover(faculty, known) {
           items: (await (await pdf.getPage(n)).getTextContent()).items,
         });
       await task.destroy();
-      const { tablePages, rulePage } = findHandbookPages(pages);
+      const { tablePages, rulePage, rulePages } = findHandbookPages(pages);
       if (!rulePage) continue; // 各学科共通 and other booklets
       const title = handbookTitle(
         pages[rulePage - 1].items.map((i) => i.str).join(""),
@@ -198,6 +198,7 @@ async function discover(faculty, known) {
         handbookPage: page,
         courseTablePages: tablePages,
         rulePage,
+        rulePages,
       });
     }
   }
@@ -294,6 +295,14 @@ async function read(target, known) {
       "",
       ...details,
       "",
+      ...(status === "fail"
+        ? []
+        : [
+            "### 人が確認すること",
+            "- [ ] 上の違い（特に注記の読み方）が便覧どおりか見比べた。違えば `curricula/` の書き写しファイルを直して取り込み直す（`docs/adding-a-year.md`）",
+            "- [ ] 便覧どおりなら、書き写しファイルの `aiRead` を消して取り込み直す（サイトの「AIが読み取った・人の確認前」の表示が消える）",
+            "",
+          ]),
       "---",
       "`.github/workflows/handbook.yml`（`scripts/auto-handbook.mjs`）が自動で作りました。",
     ].join("\n");
@@ -316,17 +325,24 @@ async function read(target, known) {
       ? undefined
       : { courseTable: byDept[k].courseTablePages, rule: byDept[k].rulePage };
 
-  // A department with コース (tracks) has a rule table per コース, which the
-  // reading does not handle yet: stop before any API call.
-  const withTracks = known
-    .flatMap((x) => Object.values(x.departments))
-    .filter((d) => d.tracks)
-    .map((d) => d.label);
-  if (withTracks.length)
-    return decide(
-      "fail",
-      `コースごとに条件表がある学科（${[...new Set(withTracks)].join("・")}）は、AIの自動読み取りにまだ対応していません。Claude Code に「${label}の便覧を読んで」と頼んでください（docs/adding-a-year.md）。`,
-    );
+  // A コース with its own 進級・卒業条件表 page (機械システム工学科 総合コース):
+  // the department's other titled rule pages, in order.
+  const trackPages = (k, tracks) => {
+    if (!tracks) return { tracks };
+    const extra = byDept[k].rulePages.filter((p) => p !== byDept[k].rulePage);
+    const own = tracks.filter((t) => t.rulePage);
+    if (extra.length !== own.length)
+      return {
+        tracks,
+        problem: `${byDept[k].label ?? k}：コースの進級・卒業条件表が${own.length}ページあるはずが、${extra.length}ページ見つかりました`,
+      };
+    let i = 0;
+    return {
+      tracks: tracks.map((t) =>
+        t.rulePage ? { ...t, rulePage: extra[i++] } : t,
+      ),
+    };
+  };
 
   // The file Claude's readings go into.
   let draft;
@@ -354,7 +370,9 @@ async function read(target, known) {
             pdf: { url: byDept[k].url, sha256: byDept[k].sha256 },
             checkedAt: today,
             courseTableCsv: undefined,
+            courseTableJson: undefined,
             pages: ownPages(k, common),
+            tracks: trackPages(k, d.tracks).tracks,
           },
         ]),
       ),
@@ -367,22 +385,84 @@ async function read(target, known) {
         url: byDept[k].url,
         sha256: byDept[k].sha256,
       };
-      // A revised PDF may have moved its tables.
+      // A revised PDF may have moved its tables, and is read again.
       draft.departments[k].pages = ownPages(k, spec);
+      draft.departments[k].tracks = trackPages(
+        k,
+        draft.departments[k].tracks,
+      ).tracks;
+      delete draft.departments[k].courseTableJson;
     }
   }
+  const pageProblems = Object.entries(draft.departments).flatMap(([k, d]) =>
+    byDept[k] ? (trackPages(k, d.tracks).problem ?? []) : [],
+  );
   const original = existsSync(specPath) ? await readFile(specPath) : null;
   await writeFile(specPath, JSON.stringify(draft, null, 2) + "\n");
+  const departments = isNew ? Object.keys(draft.departments) : target.changed;
+  // Course tables Claude copies (ai-read-table.mjs) are new files next to
+  // the transcription file.
+  const tableFiles = departments.map((k) =>
+    join(root, "curricula", faculty, `${entryYear}-${k}-table.json`),
+  );
   const restore = async () => {
     if (original) await writeFile(specPath, original);
     else await rm(specPath, { force: true });
+    for (const f of tableFiles) await rm(f, { force: true });
   };
+  if (pageProblems.length) {
+    await restore();
+    return decide("fail", pageProblems.join("／"));
+  }
 
-  // Claude reads each department.
+  // The course tables: read by the program, or (when it cannot) copied by
+  // Claude and checked. Copying writes the transcription file's
+  // `courseTableJson`, so the draft is read back afterwards.
   const readDir = join(root, ".ai-read", `${faculty}-${entryYear}`);
-  const departments = isNew ? Object.keys(draft.departments) : target.changed;
-  const results = {};
   let usage = { input: 0, output: 0 };
+  const copied = [];
+  for (const k of departments) {
+    log(`■ ${label} ${draft.departments[k].label} の科目の表`);
+    await rm(join(readDir, `${k}-table-result.json`), { force: true });
+    const r = run("ai-read-table.mjs", [
+      specPath,
+      k,
+      "--pdf",
+      pdfDir,
+      "--runs",
+      runs,
+      "--model",
+      model,
+      ...(promptOnly ? ["--prompt-only"] : []),
+      ...(answers ? ["--reuse"] : []),
+    ]);
+    log(r.out);
+    const file = join(readDir, `${k}-table-result.json`);
+    const t = existsSync(file)
+      ? JSON.parse(await readFile(file, "utf8"))
+      : undefined;
+    if (t?.tokens) {
+      usage.input += t.tokens.input;
+      usage.output += t.tokens.output;
+    }
+    if (promptOnly) continue;
+    if (!t?.ok) {
+      await restore();
+      const why =
+        t?.problems?.join("／") ??
+        r.out.match(/中止しました: (.+)/)?.[1] ??
+        "原因不明";
+      return decide(
+        "fail",
+        `${draft.departments[k].label}の科目の表を読めませんでした：${why}`,
+      );
+    }
+    if (t.needed) copied.push({ k, ...t });
+  }
+  draft = JSON.parse(await readFile(specPath, "utf8"));
+
+  // Claude reads each department's 進級・卒業条件表.
+  const results = {};
   for (const k of departments) {
     log(`■ ${label} ${draft.departments[k].label} を読みます`);
     await rm(join(readDir, `${k}-result.json`), { force: true });
@@ -453,6 +533,16 @@ async function read(target, known) {
     ...rows,
     "",
   ];
+  if (copied.length)
+    details.push(
+      "### 科目の表をAIが書き写した学科",
+      "プログラムで表を読めなかったため、AIが表を2回書き写し、一致することと、全部の行が判定データにできることを確かめました。確認のときは、表の科目・単位数も便覧と見比べてください。",
+      ...copied.map(
+        (t) =>
+          `- ${t.label}：${t.rows}行（\`curricula/${faculty}/${entryYear}-${t.k}-table.json\`）。読めなかった理由：${t.why ?? "不明"}`,
+      ),
+      "",
+    );
   for (const k of departments) {
     const r = results[k];
     if (r.problems.length)
