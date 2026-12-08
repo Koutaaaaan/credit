@@ -80,6 +80,9 @@ try {
   const { exportCourseTableCsv, readCourseTableCsv } = await vite.ssrLoadModule(
     "/src/curriculum-import/csv.ts",
   );
+  const { readCourseTableJson } = await vite.ssrLoadModule(
+    "/src/curriculum-import/tableJson.ts",
+  );
 
   const spec = parseImportSpec(
     JSON.parse(await readFile(resolve(specPath), "utf8")),
@@ -114,7 +117,16 @@ try {
       );
     // 2. The course table is read from the PDF, or from the CSV a person made.
     let pages = [];
-    if (d.courseTableCsv) {
+    if (d.courseTableJson) {
+      // Copied by Claude when the program could not read the PDF's table
+      // (scripts/ai-read-table.mjs).
+      const json = resolve(dirname(resolve(specPath)), d.courseTableJson);
+      try {
+        pages = readCourseTableJson(await readFile(json, "utf8"));
+      } catch (e) {
+        throw new Error(`${d.label}: ${json}: ${e.message}`);
+      }
+    } else if (d.courseTableCsv) {
       const csv = resolve(dirname(resolve(specPath)), d.courseTableCsv);
       try {
         pages = readCourseTableCsv(await readFile(csv, "utf8"));
@@ -141,7 +153,7 @@ try {
     tables[dept] = { sha256, pages };
     const n = pages.reduce((a, p) => a + p.rows.length, 0);
     console.log(
-      `  ${d.label}: 科目の表 ${n}行${d.courseTableCsv ? `（CSV: ${d.courseTableCsv}）` : ""}`,
+      `  ${d.label}: 科目の表 ${n}行${d.courseTableJson ? `（AIが書き写した表: ${d.courseTableJson}）` : d.courseTableCsv ? `（CSV: ${d.courseTableCsv}）` : ""}`,
     );
   }
   if (newHashes.length)

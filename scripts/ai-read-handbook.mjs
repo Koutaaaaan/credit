@@ -93,6 +93,9 @@ try {
   );
   const { validateCurriculum } = await load("/src/domain/validate.ts");
   const ai = await load("/src/curriculum-import/aiRead.ts");
+  const { readCourseTableJson } = await load(
+    "/src/curriculum-import/tableJson.ts",
+  );
 
   const spec = parseImportSpec(
     JSON.parse(await readFile(resolve(specPath), "utf8")),
@@ -168,15 +171,38 @@ try {
       standardFontDataUrl: `${assets}standard_fonts/`,
     }).promise;
     docs[k] = pdf;
-    const pages = [];
-    for (const page of pagesOf(spec, k).courseTablePages)
-      pages.push({
-        page,
-        rows: await readCourseTable(await pdf.getPage(page), OPS),
-      });
+    let pages = [];
+    // A table Claude copied (scripts/ai-read-table.mjs) when the program
+    // could not read the PDF's.
+    if (d.courseTableJson)
+      pages = readCourseTableJson(
+        await readFile(
+          resolve(dirname(resolve(specPath)), d.courseTableJson),
+          "utf8",
+        ),
+      );
+    else
+      for (const page of pagesOf(spec, k).courseTablePages)
+        pages.push({
+          page,
+          rows: await readCourseTable(await pdf.getPage(page), OPS),
+        });
     tables[k] = { sha256, pages };
   }
-  const { master, problems } = buildCourseMaster(spec, tables);
+  // The course master as a transcription sees it. A 第Ⅲ群 区分 the file does
+  // not know yet (a new year whose table changed form) is not a problem here:
+  // the 区分 are what Claude reads, and an answer is built with its own
+  // (`masterOf(s, label)` then counts that department's).
+  const masterOf = (s, label) => {
+    const { master, problems } = buildCourseMaster(s, tables);
+    const bad = problems.filter(
+      (p) =>
+        !/thirdGroup にありません/.test(p) ||
+        (label !== undefined && p.startsWith(`${label} p`)),
+    );
+    return { master, bad };
+  };
+  const { master, bad: problems } = masterOf(spec);
   if (problems.length)
     throw new Error(
       `科目の表を読み取れない行があります:\n${problems.join("\n")}`,
@@ -214,9 +240,29 @@ try {
       .join("\n");
   };
   const { courseTablePages, rulePage } = pagesOf(spec, dept);
-  const imagePages = [...courseTablePages, rulePage];
+  // A コース with its own 進級・卒業条件表 page (機械システム工学科 総合コース).
+  const rulePages = [
+    ...new Set([
+      rulePage,
+      ...(target.tracks ?? []).flatMap((t) => (t.rulePage ? [t.rulePage] : [])),
+    ]),
+  ];
+  const tablePages = tables[dept].pages.map((p) => p.page);
+  const imagePages = [
+    ...(tablePages.every((p) => p > 0) ? tablePages : courseTablePages),
+    ...rulePages,
+  ];
   const images = await Promise.all(imagePages.map(render));
-  const rulePageText = await pageText(rulePage);
+  const rulePageText = (await Promise.all(rulePages.map(pageText))).join("\n");
+  // Numbers are looked for on the course table pages too: a 備考 there can
+  // hold a condition (「10単位以上の修得を要する」), and a sum's parts are often
+  // the table's 単位数.
+  const numberText = [
+    rulePageText,
+    ...(await Promise.all(
+      imagePages.filter((p) => !rulePages.includes(p)).map(pageText),
+    )),
+  ].join("\n");
   const courses = tables[dept].pages.flatMap((p) =>
     p.rows.map((r) => ({
       name: r.name,
@@ -224,13 +270,27 @@ try {
       section: r.section,
       kind: r.kind,
       credits: r.credits,
+      ...(r.type ? { type: r.type } : {}),
     })),
   );
+  // 第Ⅰ群・第Ⅱ群の区分 id, in words (建築学部: A群 a）〜e）).
+  const sectionGuide = spec.firstGroupSections
+    ? `${Object.entries(spec.firstGroupSections)
+        .map(
+          ([letter, id]) =>
+            `${id}（${spec.groupNames?.I ?? "第Ⅰ群"} ${letter}））`,
+        )
+        .join("、")}。そのほかの群の区分は例と同じ id（II-b など）`
+    : undefined;
+  const layout = tables[dept].pages[0]?.rows[0]?.layout;
   const prompt = ai.buildPrompt({
     facultyLabel: spec.faculty.label,
     departmentLabel: target.label,
     entryYear: spec.entryYear,
     rulePageText,
+    rulePages: rulePages.length,
+    sectionGuide,
+    layout: layout === "columns" ? "columns" : "ruled",
     courses,
     example: {
       label: example.label,
@@ -331,13 +391,20 @@ try {
     // Which PDF, its pages and the date come from the file, never the answer
     // (an answer written by hand may start from another year's department).
     results = results.map((d) => {
-      const { pages, ...rest } = ai.fixSimilarNames(d, master);
+      const { pages, courseTableCsv, courseTableJson, ...rest } =
+        ai.fixSimilarNames(d, master);
       return {
         ...rest,
         label: target.label,
         pdf: target.pdf,
         checkedAt: target.checkedAt,
         ...(target.pages ? { pages: target.pages } : {}),
+        ...(target.courseTableCsv
+          ? { courseTableCsv: target.courseTableCsv }
+          : {}),
+        ...(target.courseTableJson
+          ? { courseTableJson: target.courseTableJson }
+          : {}),
       };
     });
     for (const [i, d] of results.entries())
@@ -349,33 +416,56 @@ try {
 
     // 4. Checks.
     const problemsFound = [];
+    // One curriculum per コース (or one for the department).
     const build = (d) => {
       const s = parseImportSpec({
         ...spec,
         departments: { ...spec.departments, [dept]: d },
       });
-      const { curriculum, warnings } = buildCurriculum(s, dept, master);
-      return { curriculum: validateCurriculum(curriculum), warnings };
+      const own = masterOf(s, d.label);
+      if (own.bad.length) throw new Error(own.bad.slice(0, 5).join("／"));
+      return (d.tracks?.map((t) => t.id) ?? [undefined]).map((track) => {
+        const { curriculum, warnings } = buildCurriculum(s, dept, own.master, {
+          track,
+        });
+        return {
+          track: track ?? "",
+          curriculum: validateCurriculum(curriculum),
+          warnings,
+        };
+      });
     };
     const built = results.map((d, i) => {
       const name = `${i + 1}回目`;
-      const stray = ai.numbersNotOnPage(d, rulePageText);
+      const stray = ai.numbersNotOnPage(d, numberText);
       if (stray.length)
         problemsFound.push(`${name}：ページにない数字 ${stray.join("、")}`);
       try {
-        const { curriculum, warnings } = build(d);
-        for (const w of warnings) problemsFound.push(`${name}：${w}`);
-        return curriculum;
+        const variants = build(d);
+        for (const v of variants)
+          for (const w of v.warnings) problemsFound.push(`${name}：${w}`);
+        return variants;
       } catch (e) {
         problemsFound.push(`${name}：判定データにできません（${e.message}）`);
         return undefined;
       }
     });
-    // Compare what the rules count; how they are written may differ.
-    const compare = (i, j, a, b, names) =>
-      a && b
-        ? ai.compareCurricula(a, b, names)
-        : ai.compareDepartments(i, j, names);
+    // Compare what the rules count, コース by コース; how they are written may
+    // differ. When one does not build (or the コース differ), the files.
+    const compare = (i, j, a, b, names) => {
+      const same =
+        a && b && a.map((v) => v.track).join() === b.map((v) => v.track).join();
+      if (!same) return ai.compareDepartments(i, j, names);
+      return a.flatMap((v, k) =>
+        ai
+          .compareCurricula(v.curriculum, b[k].curriculum, names)
+          .map((line) =>
+            v.track
+              ? `${i.tracks.find((t) => t.id === v.track).label}：${line}`
+              : line,
+          ),
+      );
+    };
     for (let i = 1; i < results.length; i++)
       for (const line of compare(results[0], results[i], built[0], built[i], [
         "1回目",
@@ -383,11 +473,19 @@ try {
       ]))
         problemsFound.push(`読み取りが一致しない：${line}`);
     // 学部枠 is kept from the previous year's file: its number must be on the page.
-    if (!ai.pageNumbers(rulePageText).has(String(Number(spec.facultyQuota))))
+    if (
+      spec.facultyQuota !== undefined &&
+      !ai.pageNumbers(rulePageText).has(String(Number(spec.facultyQuota)))
+    )
       problemsFound.push(
         `学部枠の上限 ${spec.facultyQuota}単位 がページにありません（前の年度から変わったかもしれません）`,
       );
-    const unresolved = results[0].unresolved;
+    const unresolved = [
+      ...results[0].unresolved,
+      ...(results[0].tracks ?? []).flatMap((t) =>
+        t.unresolved.map((u) => `${t.label}：${u}`),
+      ),
+    ];
     if (unresolved.length)
       console.log(
         `\n■ Claudeが「この形では表せない」とした条件:\n${unresolved.map((u) => `  - ${u}`).join("\n")}`,
@@ -412,7 +510,7 @@ try {
     // How it compares with the transcription a person made (if any).
     let transcribed;
     try {
-      transcribed = build(target).curriculum;
+      transcribed = build(target);
     } catch {
       transcribed = undefined;
     }

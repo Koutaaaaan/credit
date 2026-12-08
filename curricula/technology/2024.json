@@ -280,7 +280,15 @@
             "III-X",
             "III-common"
           ],
-          "graduation": "53"
+          "graduation": {
+            "minimum": "53",
+            "sumOf": [
+              "25",
+              "16",
+              "8",
+              "4"
+            ]
+          }
         },
         {
           "id": "thesis",
@@ -673,8 +681,24 @@
                 "III-E",
                 "III-F"
               ],
-              "graduation": "55",
-              "thesisEntry": "53"
+              "graduation": {
+                "minimum": "55",
+                "sumOf": [
+                  "12",
+                  "15",
+                  "9",
+                  "6",
+                  "9",
+                  "4"
+                ]
+              },
+              "thesisEntry": {
+                "minimum": "53",
+                "sumOf": [
+                  "49",
+                  "4"
+                ]
+              }
             }
           ],
           "unresolved": [
@@ -813,8 +837,22 @@
                 "III-B",
                 "III-C"
               ],
-              "graduation": "55",
-              "thesisEntry": "53"
+              "graduation": {
+                "minimum": "55",
+                "sumOf": [
+                  "9",
+                  "22",
+                  "20",
+                  "4"
+                ]
+              },
+              "thesisEntry": {
+                "minimum": "53",
+                "sumOf": [
+                  "49",
+                  "4"
+                ]
+              }
             }
           ],
           "unresolved": [
