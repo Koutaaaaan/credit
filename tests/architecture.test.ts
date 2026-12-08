@@ -6,7 +6,9 @@ import { identityIssue } from "../src/pdf/normalize";
 import { groupLabel, shortCategories } from "../src/ui/ResultScreen";
 import { syntheticGrades } from "./synthetic-grades";
 
-const arch = registry.filter((c) => c.faculty === "architecture");
+const arch = registry.filter(
+  (c) => c.faculty === "architecture" && c.entryYear === 2024,
+);
 const of = (key: string) =>
   arch.find((c) => c.id === `kogakuin-2024-architecture-${key}-v1`)!;
 
@@ -141,4 +143,88 @@ describe("建築学部（2024年度入学）", () => {
   });
   it("卒業研究着手条件（卒業論文の代わりの名前）", () =>
     expect(of("design").thesisEntryName).toBe("卒業研究"));
+});
+
+describe("建築学部（2025・2026年度入学）", () => {
+  const later = registry.filter(
+    (c) => c.faculty === "architecture" && c.entryYear !== 2024,
+  );
+  const at = (year: number, key: string) =>
+    later.find((c) => c.id === `kogakuin-${year}-architecture-${key}-v1`)!;
+  it("学籍番号の年度（DB26・DX25）で、その年度の判定データを選ぶ", () => {
+    expect(parseStudentNumber("DB26001").curriculumId).toBe(
+      "kogakuin-2026-architecture-arch-v1",
+    );
+    expect(
+      parseStudentNumber("DX25001").choices.map((x) => x.curriculumId),
+    ).toEqual([
+      "kogakuin-2025-architecture-urban-v1",
+      "kogakuin-2025-architecture-arch-v1",
+      "kogakuin-2025-architecture-design-v1",
+    ]);
+  });
+  it.each([2025, 2026])("%i年度：3学科の判定データ", (year) =>
+    expect(
+      later
+        .filter((c) => c.entryYear === year)
+        .map((c) => c.department)
+        .sort(),
+    ).toEqual(["arch", "design", "urban"]),
+  );
+  it.each(later.map((c) => [`${c.entryYear} ${c.label}`, c] as const))(
+    "%s：全科目を修得した架空の学生は卒業・卒業研究着手・3年次の条件を満たす",
+    (_, c) => {
+      const r = run(c, syntheticGrades(c));
+      expect(r.results.filter((x) => x.status !== "met")).toEqual([]);
+      expect(r.thesisEntry.results.filter((x) => x.status !== "met")).toEqual(
+        [],
+      );
+      expect(r.progression.status).toBe("met");
+    },
+  );
+  it("B群（卒業研究以外）74単位に、他学科の3・4年次配当の選択科目を16単位まで含める", () => {
+    const c = at(2025, "urban");
+    const names = masterFor(c)
+      .courses.filter(
+        (x) =>
+          x.department === "arch" &&
+          x.group === "III" &&
+          x.kind === "選択" &&
+          ["3", "4"].includes(x.year) &&
+          !c.courses.some((y) => y.department === "urban" && y.name === x.name),
+      )
+      .map((x) => x.name);
+    const r = run(
+      c,
+      names.map((x) => other(c, x, "arch")),
+    );
+    expect(r.issues).toEqual([]);
+    expect(result(r.results, "B-total").earned).toBe(1600);
+  });
+  it("外国語（言語コミュニケーション）科目の選択必修2単位", () => {
+    const c = at(2025, "arch");
+    const required = own(c, ["Basic Communication I", "Basic English I"]);
+    expect(result(run(c, required).results, "I-b-selective").status).not.toBe(
+      "met",
+    );
+    const more = own(c, ["ドイツ語初級", "フランス語初級"]);
+    expect(
+      result(run(c, [...required, ...more]).results, "I-b-selective").status,
+    ).toBe("met");
+    const c26 = at(2026, "arch");
+    expect(
+      result(
+        run(c26, own(c26, ["ことばの科学A", "ことばの科学B"])).results,
+        "I-b-selective",
+      ).status,
+    ).toBe("met");
+  });
+  it("2026年度：総合文化科目の1年次指定選択必修は美術・言語と文化など（注1）", () => {
+    const c = at(2026, "design");
+    const r = run(c, own(c, ["美術A", "中国の言語と文化"]));
+    expect(result(r.results, "I-a-first").status).toBe("met");
+    expect(
+      shortCategories(c, run(c, []).results).map((x) => `${x.group} ${x.name}`),
+    ).toContain("A群 言語コミュニケーション科目");
+  });
 });
