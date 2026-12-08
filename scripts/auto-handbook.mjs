@@ -316,6 +316,18 @@ async function read(target, known) {
       ? undefined
       : { courseTable: byDept[k].courseTablePages, rule: byDept[k].rulePage };
 
+  // A department with コース (tracks) has a rule table per コース, which the
+  // reading does not handle yet: stop before any API call.
+  const withTracks = known
+    .flatMap((x) => Object.values(x.departments))
+    .filter((d) => d.tracks)
+    .map((d) => d.label);
+  if (withTracks.length)
+    return decide(
+      "fail",
+      `コースごとに条件表がある学科（${[...new Set(withTracks)].join("・")}）は、AIの自動読み取りにまだ対応していません。Claude Code に「${label}の便覧を読んで」と頼んでください（docs/adding-a-year.md）。`,
+    );
+
   // The file Claude's readings go into.
   let draft;
   const isNew = target.kind === "new";

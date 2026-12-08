@@ -139,8 +139,35 @@ const KIND: Record<string, Curriculum["placements"][number]["kind"]> = {
   選択: "elective",
 };
 
-export const curriculumId = (spec: ImportSpec, dept: string) =>
-  `${spec.university.id}-${spec.entryYear}-${spec.faculty.id}-${dept}-v1`;
+export const curriculumId = (spec: ImportSpec, dept: string, track?: string) =>
+  `${spec.university.id}-${spec.entryYear}-${spec.faculty.id}-${dept}${track ? `-${track}` : ""}-v1`;
+
+// The department as one コース sees it (spec.ts `tracks`), or as it is.
+function departmentFor(base: DepartmentSpec, track?: string) {
+  if (!base.tracks) {
+    if (track) throw new Error(`${base.label}: コースはありません`);
+    return { d: base, label: base.label, rulePage: undefined, info: undefined };
+  }
+  const t = base.tracks.find((x) => x.id === track);
+  if (!t)
+    throw new Error(
+      `${base.label}: コース（${base.tracks.map((x) => x.id).join("・")}）を指定してください`,
+    );
+  const d: DepartmentSpec = {
+    ...base,
+    thirdGroup: t.thirdGroup ?? base.thirdGroup,
+    thirdGroupCommonFirst:
+      t.thirdGroupCommonFirst ?? base.thirdGroupCommonFirst,
+    rules: [...base.rules, ...t.rules],
+    unresolved: [...base.unresolved, ...t.unresolved],
+  };
+  return {
+    d,
+    label: `${base.label} ${t.label}`,
+    rulePage: t.rulePage,
+    info: { id: t.id, label: t.label },
+  };
+}
 
 // Builds one department's curriculum. Throws when the transcription does not
 // fit the table (a course name that is not there, 区分 out of order, …);
@@ -151,15 +178,17 @@ export function buildCurriculum(
   master: CourseMaster,
   // Only this department's table is at hand (a student's own handbook PDF),
   // so other departments' courses named in p4 注1 cannot be checked.
-  options: { singleDepartment?: boolean } = {},
+  options: { singleDepartment?: boolean; track?: string } = {},
 ) {
-  const d: DepartmentSpec = spec.departments[dept];
-  const { courseTablePages, rulePage } = pagesOf(spec, dept);
+  const base = spec.departments[dept];
   const src = master.departments[dept]?.source;
-  if (!d || !src)
+  if (!base || !src)
     throw new Error(`${dept}: 学科が書き写しファイルにありません`);
+  const { d, label, ...track } = departmentFor(base, options.track);
+  const { courseTablePages, ...pages } = pagesOf(spec, dept);
+  const rulePage = track.rulePage ?? pages.rulePage;
   const fail = (message: string): never => {
-    throw new Error(`${d.label}: ${message}`);
+    throw new Error(`${label}: ${message}`);
   };
   const warnings: string[] = [];
   const source = (pages: number[]) => ({
@@ -169,12 +198,21 @@ export function buildCurriculum(
     status: "verified" as const,
     sha256: src.sha256,
   });
-  const id = curriculumId(spec, dept);
+  const id = curriculumId(spec, dept, options.track);
   const rows = master.courses.filter((x) => x.department === dept);
-  const byName = (name: string) => {
+  // "名前#2" is the second row of that name.
+  const byName = (ref: string) => {
+    const [name, nth] = ref.split("#");
     const hit = rows.filter((x) => nameKey(x.name) === nameKey(name));
+    if (nth) {
+      const x = hit[Number(nth) - 1];
+      if (!x) fail(`「${name}」の${nth}件目が科目の表にありません`);
+      return x;
+    }
     if (hit.length !== 1)
-      fail(`「${name}」が科目の表で${hit.length}件見つかりました（1件のはず）`);
+      fail(
+        `「${name}」が科目の表で${hit.length}件見つかりました（1件のはず。2件目は「${name}#2」）`,
+      );
     return hit[0];
   };
 
@@ -182,7 +220,7 @@ export function buildCurriculum(
   // or split by the first course of each 区分 in table order ("ruled" layout).
   const third = rows.filter((x) => x.group === "III");
   const isThesis = (x: (typeof rows)[number]) =>
-    nameKey(x.name) === nameKey("卒業論文(PBL)");
+    /^卒業論文(\(PBL\))?$/.test(nameKey(x.name));
   const fromText = third.some((x) => x.section);
   const starts = fromText
     ? []
@@ -195,26 +233,29 @@ export function buildCurriculum(
             ),
           ),
         })),
-        {
-          section: "III-common",
-          at: third.indexOf(
-            byName(
-              d.thirdGroupCommonFirst ??
-                fail("thirdGroupCommonFirst がありません"),
-            ),
-          ),
-        },
+        ...(d.thirdGroupCommonFirst
+          ? [
+              {
+                section: "III-common",
+                at: third.indexOf(byName(d.thirdGroupCommonFirst)),
+              },
+            ]
+          : []),
       ];
   if (
     !fromText &&
     (starts[0].at !== 0 || starts.some((s, i) => i && s.at <= starts[i - 1].at))
   )
     fail("第Ⅲ群の区分の最初の科目が、表の順番と合いません");
+  // The other コース's rows (otherTrack), its 卒業論文 included.
+  const otherTrack = new Set(
+    d.thirdGroup.filter((a) => a.otherTrack).map((a) => a.section),
+  );
   const thirdSection = (x: (typeof rows)[number]) => {
-    if (isThesis(x)) return "thesis";
-    if (fromText) return x.section || "III-common";
+    if (fromText) return isThesis(x) ? "thesis" : x.section || "III-common";
     const i = third.indexOf(x);
-    return starts.filter((s) => s.at <= i).at(-1)!.section;
+    const s = starts.filter((s) => s.at <= i).at(-1)!.section;
+    return !otherTrack.has(s) && isThesis(x) ? "thesis" : s;
   };
 
   const areaOf = new Map<string, string>();
@@ -238,7 +279,7 @@ export function buildCurriculum(
     department: dept,
     source: source([x.page]),
   }));
-  const placements = rows.map((x) => {
+  const all = rows.map((x) => {
     const section =
       x.group === "I"
         ? (x.section ?? "")
@@ -261,6 +302,24 @@ export function buildCurriculum(
       ...(areaOf.has(x.id) ? { area: areaOf.get(x.id) } : {}),
     };
   });
+  // The other コース's rows: a course this コース also has is the same course
+  // (a grade read as that row counts as this コース's); the rest are 選択.
+  const equivalences: Curriculum["equivalences"] = [];
+  const placements = all.flatMap((p, i) => {
+    if (!otherTrack.has(p.section)) return [p];
+    const twin = rows.findIndex(
+      (y, j) =>
+        !otherTrack.has(all[j].section) &&
+        nameKey(y.name) === nameKey(rows[i].name),
+    );
+    if (twin < 0) return [{ ...p, kind: "elective" as const }];
+    equivalences.push({
+      from: p.courseId,
+      to: rows[twin].id,
+      source: source([rows[i].page]),
+    });
+    return [];
+  });
 
   const special = ["II-b", ...d.thirdGroup.map((a) => a.section), "III-common"];
   const known = new Set([
@@ -282,6 +341,14 @@ export function buildCurriculum(
   const sum = (ps: typeof placements) =>
     ps.reduce((a, p) => a + Math.round(Number(p.credits) * 100), 0) / 100;
 
+  // A course a rule names, as this コース places it.
+  const own = (name: string) => {
+    const x = byName(name).id;
+    const to = equivalences.find((e) => e.from === x)?.to ?? x;
+    if (!placements.some((p) => p.courseId === to))
+      fail(`「${name}」は判定に数えない科目です`);
+    return to;
+  };
   const expression = (r: RuleSpec, cell: RuleCell | boolean): Expression => {
     if (r.type === "allRequired")
       return {
@@ -293,7 +360,7 @@ export function buildCurriculum(
     if (r.type === "courses")
       return {
         type: "allCourses",
-        courseIds: r.courses.map((n) => byName(n).id),
+        courseIds: r.courses.map((n) => own(n)),
       };
     const c = typeof cell === "object" ? cell : { minimum: String(cell) };
     const sections = c.sections ?? r.sections;
@@ -302,6 +369,7 @@ export function buildCurriculum(
       ...(sections ? { sections: expand(sections) } : {}),
       ...(kinds ? { kinds } : {}),
       ...(r.areas ? { areas: r.areas } : {}),
+      ...(r.courses ? { courseIds: r.courses.map((n) => own(n)) } : {}),
     };
     for (const a of r.areas ?? [])
       if (!d.crossAreas.some((x) => x.id === a))
@@ -309,8 +377,8 @@ export function buildCurriculum(
     return { type: "credits", minimum: c.minimum, selector };
   };
   const rulesFor = (
-    assessment: "graduation" | "thesis-entry",
-    column: "graduation" | "thesisEntry",
+    assessment: "graduation" | "thesis-entry" | "progression",
+    column: "graduation" | "thesisEntry" | "progression",
     prefix: string,
   ) =>
     d.rules.flatMap((r) => {
@@ -337,6 +405,7 @@ export function buildCurriculum(
   const rules = [
     ...rulesFor("graduation", "graduation", ""),
     ...rulesFor("thesis-entry", "thesisEntry", "entry-"),
+    ...rulesFor("progression", "progression", "progress-"),
   ];
   if (!rules.some((r) => r.id === `${id}-total`))
     fail("id が total のルール（卒業に必要な合計単位）がありません");
@@ -356,7 +425,7 @@ export function buildCurriculum(
     );
     if (listed !== Number(e.minimum))
       warnings.push(
-        `${d.label}「${r.label}」：条件は${e.minimum}単位、表の必修科目の合計は${listed}単位`,
+        `${label}「${r.label}」：条件は${e.minimum}単位、表の必修科目の合計は${listed}単位`,
       );
   }
 
@@ -382,29 +451,35 @@ export function buildCurriculum(
     faculty: spec.faculty.id,
     department: dept,
     entryYear: spec.entryYear,
-    label: `${spec.university.label}・${spec.entryYear}年度入学・${spec.faculty.label}${d.label}`,
+    label: `${spec.university.label}・${spec.entryYear}年度入学・${spec.faculty.label}${label}`,
     version: "1.0.0",
     publicationYear: null,
     revisionYear: null,
     publicationYearNote: spec.publicationYearNote,
-    applicability: `通常の${spec.entryYear}年度入学。編入・転学科・特例は別途確認。判定時所属が${d.label}であること。`,
+    applicability: `通常の${spec.entryYear}年度入学。編入・転学科・特例は別途確認。判定時所属が${label}であること。`,
     releaseStatus: "verified",
     ...(spec.aiRead ? { automatic: true } : {}),
+    ...(track.info ? { track: track.info } : {}),
     source: source([...courseTablePages, rulePage]),
     sectionLabels: Object.fromEntries(
-      d.thirdGroup.map((a) => [a.section, `専門 ${a.label}`]),
+      d.thirdGroup.map((a) => [
+        a.section,
+        a.otherTrack ? a.label : `専門 ${a.label}`,
+      ]),
     ),
     courses,
     placements,
-    equivalences: [],
-    caps: [
-      {
-        id: `other-department-${spec.facultyQuota}`,
-        maximum: spec.facultyQuota,
-        selector: { external: true },
-        source: source([rulePage]),
-      },
-    ],
+    equivalences,
+    caps: spec.facultyQuota
+      ? [
+          {
+            id: `other-department-${spec.facultyQuota}`,
+            maximum: spec.facultyQuota,
+            selector: { external: true },
+            source: source([rulePage]),
+          },
+        ]
+      : [],
     rules,
     externalConditions: spec.externalConditions,
     unresolved: d.unresolved,

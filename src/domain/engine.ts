@@ -242,12 +242,18 @@ export function evaluateCurriculum(
         : "met";
   const results = evaluate("graduation");
   const thesisResults = evaluate("thesis-entry");
+  const progressionResults = evaluate("progression");
   return {
     status: overall(results),
     earned: sum({}),
     results,
     // Empty when the curriculum defines no thesis-entry rules.
     thesisEntry: { status: overall(thesisResults), results: thesisResults },
+    // 3年次科目履修条件 (工学部など). Empty when the curriculum has none.
+    progression: {
+      status: overall(progressionResults),
+      results: progressionResults,
+    },
     // Credits of the counted courses matching a selector (caps applied).
     creditsFor: sum,
     issues,

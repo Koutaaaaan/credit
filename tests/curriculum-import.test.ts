@@ -11,6 +11,7 @@ import {
 import { diffYears } from "../src/curriculum-import/diff";
 import {
   parseImportSpec,
+  variantsOf,
   type ImportSpec,
 } from "../src/curriculum-import/spec";
 import { masterFor, registry } from "../src/data/registry";
@@ -24,12 +25,13 @@ const specs = Object.entries(
   }),
 ).map(([path, json]) => [path, parseImportSpec(json)] as const);
 
-const committed = (spec: ImportSpec, dept: string) =>
+const committed = (spec: ImportSpec, dept: string, track?: string) =>
   registry.find(
     (c) =>
       c.faculty === spec.faculty.id &&
       c.entryYear === spec.entryYear &&
-      c.department === dept,
+      c.department === dept &&
+      c.track?.id === track,
   );
 
 describe("書き写しファイルと判定データ", () => {
@@ -42,12 +44,18 @@ describe("書き写しファイルと判定データ", () => {
   // The data in src/data is generated; this fails when it was edited by hand
   // or the transcription changed without re-running the import.
   for (const [path, spec] of specs)
-    for (const dept of Object.keys(spec.departments))
-      it(`${path} ${dept}: 判定データは書き写しファイルから作り直したものと一致する`, () => {
-        const c = committed(spec, dept);
+    for (const { dept, track, key } of variantsOf(spec))
+      it(`${path} ${key}: 判定データは書き写しファイルから作り直したものと一致する`, () => {
+        const c = committed(spec, dept, track);
         expect(c, "npm run import-curriculum を実行してください").toBeDefined();
-        const { curriculum } = buildCurriculum(spec, dept, masterFor(c!));
+        const { curriculum, warnings } = buildCurriculum(
+          spec,
+          dept,
+          masterFor(c!),
+          { track },
+        );
         expect(JSON.parse(JSON.stringify(curriculum))).toEqual(c);
+        if (spec.faculty.id === "technology") expect(warnings).toEqual([]);
       });
 
   it("2024年度・情報学部：必修の条件は表の必修科目の合計と合う（警告なし）", () => {

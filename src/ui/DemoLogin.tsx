@@ -8,9 +8,11 @@ const presets = [
   { number: "J124001", note: "2024年度・コンピュータ科学科（対応済み）" },
   { number: "JX24001", note: "2024年度・学科未定（学科を選ぶ画面）" },
   { number: "J124401", note: "2024年度・転籍/編入学（出席番号401以降）" },
+  { number: "C424001", note: "2024年度・電気電子工学科（工学部）" },
+  { number: "A124001", note: "2024年度・機械工学科（コースを選ぶ画面）" },
   { number: "J026001", note: "2026年度・情報通信工学科（AIが読み取り）" },
   { number: "J127001", note: "2027年度（未対応→便覧PDFから取り込み）" },
-  { number: "A124001", note: "情報学部以外（対象外）" },
+  { number: "S124001", note: "先進工学部（まだ対象外）" },
 ];
 
 export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {

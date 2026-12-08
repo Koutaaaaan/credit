@@ -9,6 +9,8 @@ export interface ExplainedRule {
   label: string;
   graduation?: string;
   thesisEntry?: string;
+  // 3年次科目履修条件.
+  progression?: string;
   // Which courses count.
   counts: string;
 }
@@ -99,13 +101,16 @@ export function explainRules(
   const rows = new Map<string, ExplainedRule>();
   const prefix = `${c.id}-`;
   for (const r of c.rules) {
-    if (r.assessment === "progression") continue;
-    const key = r.id.replace(prefix, "").replace(/^entry-/, "");
+    const key = r.id.replace(prefix, "").replace(/^(entry|progress)-/, "");
     const text = counts(c, r.expression, sectionLabel);
     const row = rows.get(key) ?? { key, label: r.label, counts: text };
     if (r.assessment === "graduation") {
       row.graduation = minimum(r.expression);
       row.counts = text;
+    } else if (r.assessment === "progression") {
+      row.progression = minimum(r.expression);
+      if (row.graduation === undefined && row.thesisEntry === undefined)
+        row.counts = text;
     } else {
       row.thesisEntry = minimum(r.expression);
       if (row.graduation === undefined) row.counts = text;

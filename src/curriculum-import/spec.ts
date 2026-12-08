@@ -30,8 +30,13 @@ const creditsRuleSchema = z
     sections: z.array(z.string()).optional(),
     kinds: z.array(z.enum(["required", "selective", "elective"])).optional(),
     areas: z.array(z.string()).optional(),
+    // Only these courses count (「化学及び演習Ⅰ…のうちから3単位以上」). A name
+    // that is in the table more than once takes "#2" for its second row.
+    courses: z.array(z.string()).min(1).optional(),
     graduation: cellSchema.optional(),
     thesisEntry: cellSchema.optional(),
+    // 「3年次科目履修条件」の列（工学部など）.
+    progression: cellSchema.optional(),
   })
   .strict();
 // Every 必修 course of the curriculum (the 必修 column of p2・p3).
@@ -42,6 +47,7 @@ const allRequiredRuleSchema = z
     label: z.string(),
     graduation: z.boolean().optional(),
     thesisEntry: z.boolean().optional(),
+    progression: z.boolean().optional(),
   })
   .strict();
 // Named courses that must all be earned (e.g. p4 注2 の実験・セミナー).
@@ -53,6 +59,7 @@ const coursesRuleSchema = z
     courses: z.array(z.string()).min(1),
     graduation: z.boolean().optional(),
     thesisEntry: z.boolean().optional(),
+    progression: z.boolean().optional(),
   })
   .strict();
 const ruleSchema = z.union([
@@ -62,6 +69,18 @@ const ruleSchema = z.union([
 ]);
 export type RuleSpec = z.infer<typeof ruleSchema>;
 
+const thirdGroupSchema = z
+  .object({
+    section: z.string(),
+    // "名前#2": the second row of that name (a table that lists a course
+    // once per コース).
+    first: z.string().optional(),
+    label: z.string(),
+    // The other コース's own courses (a department with tracks). A course also
+    // in this コース is the same course; the rest count as 選択 of 第Ⅲ群.
+    otherTrack: z.boolean().optional(),
+  })
+  .strict();
 const departmentSchema = z
   .object({
     label: z.string(),
@@ -90,17 +109,7 @@ const departmentSchema = z
     // 区分 cell cannot be read, so `first` names the first course of each 区分
     // in table order. In the "columns" table (2026〜) the 区分 is read from the
     // text (「A区分【…】」 or the name), and `first` is not needed.
-    thirdGroup: z
-      .array(
-        z
-          .object({
-            section: z.string(),
-            first: z.string().optional(),
-            label: z.string(),
-          })
-          .strict(),
-      )
-      .min(1),
+    thirdGroup: z.array(thirdGroupSchema).min(1),
     // "ruled" table only: first course of the 第Ⅲ群 rows after the 区分
     // (セミナー・実験など).
     thirdGroupCommonFirst: z.string().optional(),
@@ -116,8 +125,28 @@ const departmentSchema = z
     ),
     // p4 注1: [course name, offering department label] never counted in the 学部枠.
     excludedSimilar: z.array(z.tuple([z.string(), z.string()])),
-    rules: z.array(ruleSchema).min(1),
+    rules: z.array(ruleSchema),
     unresolved: z.array(z.string()),
+    // コース (機械工学科のエコエネルギー／メカノデザイン など): one curriculum
+    // each. A track's thirdGroup and thirdGroupCommonFirst replace the
+    // department's; its rules and unresolved are added to the department's.
+    tracks: z
+      .array(
+        z
+          .object({
+            id: z.string().regex(/^[a-z0-9]+$/),
+            label: z.string(),
+            // This コース's 進級・卒業条件表, when it has its own page.
+            rulePage: z.number().int().positive().optional(),
+            thirdGroup: z.array(thirdGroupSchema).min(1).optional(),
+            thirdGroupCommonFirst: z.string().optional(),
+            rules: z.array(ruleSchema),
+            unresolved: z.array(z.string()),
+          })
+          .strict(),
+      )
+      .min(2)
+      .optional(),
   })
   .strict();
 export type DepartmentSpec = z.infer<typeof departmentSchema>;
@@ -142,8 +171,9 @@ export const importSpecSchema = z
       .optional(),
     // Abbreviations Ku-port prints instead of the official course name.
     aliases: z.record(z.string(), z.array(z.string())),
-    // 学部枠: other departments' courses counted up to this many credits.
-    facultyQuota: decimal,
+    // 学部枠: other departments' courses counted up to this many credits. None
+    // (工学部): other departments' courses are not counted.
+    facultyQuota: decimal.optional(),
     externalConditions: z.array(z.string()),
     departments: z.record(z.string(), departmentSchema),
   })
@@ -157,6 +187,18 @@ export function pagesOf(spec: ImportSpec, dept: string) {
     courseTablePages: own?.courseTable ?? spec.courseTablePages,
     rulePage: own?.rule ?? spec.rulePage,
   };
+}
+
+// The curricula of one transcription file: one per department, or one per
+// コース of a department with tracks.
+export function variantsOf(
+  spec: ImportSpec,
+): { dept: string; track?: string; key: string }[] {
+  return Object.entries(spec.departments).flatMap(([dept, d]) =>
+    d.tracks
+      ? d.tracks.map((t) => ({ dept, track: t.id, key: `${dept}-${t.id}` }))
+      : [{ dept, key: dept }],
+  );
 }
 
 export const parseImportSpec = (input: unknown) =>

@@ -3,12 +3,14 @@ import { Button, Dialog } from "./ds";
 import type { DepartmentChoice } from "../data/registry";
 
 // JX students' department, asked once after Google sign-in (the student
-// number does not say which department they were assigned to).
+// number does not say which department they were assigned to). The same for
+// the コース of a department whose conditions differ by コース.
 export function DepartmentDialog({
   email,
   faculty,
   entryYear,
   choices,
+  kind = "department",
   initial = "",
   onDecide,
   onChangeAccount,
@@ -18,6 +20,7 @@ export function DepartmentDialog({
   faculty: string;
   entryYear: number;
   choices: DepartmentChoice[];
+  kind?: "department" | "course";
   initial?: string;
   onDecide: (curriculumId: string) => void;
   onChangeAccount: () => void;
@@ -26,10 +29,18 @@ export function DepartmentDialog({
 }) {
   const [picked, setPicked] = useState(initial);
   return (
-    <Dialog title="学科を選んでください" width={600} onClose={onClose}>
+    <Dialog
+      title={
+        kind === "course" ? "コースを選んでください" : "学科を選んでください"
+      }
+      width={600}
+      onClose={onClose}
+    >
       <div className="dept-dialog">
         <p className="dept-lead">
-          JXで入学した方は、メールアドレスから学科がわかりません。いま所属している学科を選んでください。
+          {kind === "course"
+            ? "この学科は、コースによって卒業の条件が違います。所属しているコースを選んでください。まだ決まっていない場合は、進みたいコースを選んでください（あとで変えられます）。"
+            : "JXで入学した方は、メールアドレスから学科がわかりません。いま所属している学科を選んでください。"}
         </p>
         <div className="dept-meta">
           <span>
@@ -42,7 +53,11 @@ export function DepartmentDialog({
             </b>
           </span>
         </div>
-        <div role="radiogroup" aria-label="学科" className="dept-options">
+        <div
+          role="radiogroup"
+          aria-label={kind === "course" ? "コース" : "学科"}
+          className="dept-options"
+        >
           {choices.map((x) => (
             <label
               key={x.curriculumId}

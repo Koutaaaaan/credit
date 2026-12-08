@@ -495,6 +495,35 @@ export function ResultScreen({
             : `着手条件まで、あと${t(entryGap)}単位です`;
 
   const entryLabel = entryGoal ? `（${t(entryGoal)}単位）` : "";
+
+  // 3年次科目履修条件 (工学部など): the same pill, without a tab of its own.
+  const hasProgression = result.progression.results.length > 0;
+  const progressGap = combinedShortfall(c, result.progression.results);
+  const progressGapNow = combinedShortfall(c, projected.progression.results);
+  const progressState: Status =
+    result.progression.status === "review"
+      ? "review"
+      : result.progression.status === "met"
+        ? "done"
+        : progressGapNow === 0
+          ? "near"
+          : "short";
+  const progressBadge =
+    progressState === "review"
+      ? "要確認"
+      : progressState === "done"
+        ? "達成"
+        : `あと${t(progressGap)}単位`;
+  const progressText =
+    progressState === "review"
+      ? "読み取れなかった成績があるため、確定できません"
+      : progressState === "done"
+        ? "3年次の科目を履修する条件を満たしています"
+        : progressState === "near"
+          ? `履修中の${t(nowU)}単位を取得すると、条件を満たします`
+          : nowU > 0
+            ? `履修中の${t(nowU)}単位を取得しても、あと${t(progressGapNow)}単位です`
+            : `条件まで、あと${t(progressGap)}単位です`;
   const nextSteps: [string, string][] = isShort
     ? [
         [
@@ -669,6 +698,18 @@ export function ResultScreen({
                 <a href="#requirements" onClick={showThesis}>
                   内訳を見る
                 </a>
+              </div>
+            )}
+            {hasProgression && (
+              <div className="thesis-pill">
+                <StatusBadge status={progressState} size="lg">
+                  {progressBadge}
+                </StatusBadge>
+                <span className="pill-text">
+                  <strong>3年次科目履修条件</strong>
+                  <small>{progressText}</small>
+                </span>
+                <a href="#how">条件を見る</a>
               </div>
             )}
           </div>
@@ -1043,11 +1084,12 @@ export function ResultScreen({
 function HowJudged({ c, department }: { c: Curriculum; department: string }) {
   const [open, setOpen] = useState(false);
   const rows = explainRules(c, (s) => sectionLabel(c, s) ?? s);
+  const hasProgression = rows.some((r) => r.progression);
   const limits = explainLimits(c);
   const target = `${c.entryYear}年度入学・${department}`;
   const report = (condition = "") => reportUrl(target, condition);
   return (
-    <section className="block how-judged">
+    <section className="block how-judged" id="how">
       <Heading eyebrow="HOW" title="このサイトの判定のしかた" />
       <p className="how-lead">
         {target}の進級・卒業条件表を、次の条件として判定しています。
@@ -1066,13 +1108,18 @@ function HowJudged({ c, department }: { c: Curriculum; department: string }) {
       {open && (
         <>
           <div
-            className={"how-table" + (report() ? " with-report" : "")}
+            className={
+              "how-table" +
+              (hasProgression ? " with-progression" : "") +
+              (report() ? " with-report" : "")
+            }
             role="table"
           >
             <div className="how-row how-head" role="row">
               <span role="columnheader">条件</span>
               <span role="columnheader">卒業</span>
               <span role="columnheader">卒論着手</span>
+              {hasProgression && <span role="columnheader">3年次履修</span>}
               <span role="columnheader">数える科目</span>
               {report() && <span />}
             </div>
@@ -1083,6 +1130,9 @@ function HowJudged({ c, department }: { c: Curriculum; department: string }) {
                   <span role="cell">{r.label}</span>
                   <span role="cell">{r.graduation ?? "—"}</span>
                   <span role="cell">{r.thesisEntry ?? "—"}</span>
+                  {hasProgression && (
+                    <span role="cell">{r.progression ?? "—"}</span>
+                  )}
                   <span role="cell" className="how-counts">
                     {r.counts}
                   </span>
