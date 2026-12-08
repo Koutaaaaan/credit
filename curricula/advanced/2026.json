@@ -1,0 +1,1701 @@
+{
+  "$comment": "2026年度入学・先進工学部の書き写しファイル（2026-12-08）。進級・卒業条件表は Claude Code が便覧PDFを読み、2025年度と見比べて作った（数字は5学科とも2025年度と同じ。外国語科目が言語コミュニケーション科目になり、選択必修2単位が区分全体の条件になった）。カリキュラム表は2026年度の形（区分を文字で書く表。機械理工学科だけ罫線の表）。人が便覧と見比べたら aiRead を消す。手順は docs/adding-a-year.md。大学院接続型（SS、2026ae6）は対象外。",
+  "university": {
+    "id": "kogakuin",
+    "label": "工学院大学"
+  },
+  "faculty": {
+    "id": "advanced",
+    "label": "先進工学部"
+  },
+  "entryYear": 2026,
+  "handbookPage": "https://www.kogakuin.ac.jp/student/syllabus_binran/daigaku_2026.html",
+  "courseTablePages": [
+    11,
+    12
+  ],
+  "rulePage": 9,
+  "courseTableCheckedAt": "2026-12-08",
+  "publicationYearNote": "便覧PDFを Claude Code が読み取ったもの（2026-12-08）。人による確認はまだ。",
+  "aiRead": {
+    "model": "claude-code",
+    "readAt": "2026-12-08"
+  },
+  "aliases": {
+    "Basic Communication I": [
+      "Basic Com.I"
+    ],
+    "Basic English I": [
+      "Basic Eng.I"
+    ],
+    "Basic Communication II": [
+      "Basic Com.II"
+    ],
+    "Basic English II": [
+      "Basic Eng.II"
+    ],
+    "Basic Academic English I": [
+      "Ba.Acad.Eng I"
+    ],
+    "Basic Academic English II": [
+      "Ba.Acad.Eng II"
+    ]
+  },
+  "externalConditions": [
+    "在学期間、学籍、編入・転学科、特例措置は成績PDFだけでは確認できません。",
+    "大学の正式な卒業判定ではありません。公式資料と教務窓口で最終確認してください。"
+  ],
+  "departments": {
+    "bio": {
+      "label": "生命化学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026ae1_re3.pdf",
+        "sha256": "838e1422466f175d748c0d537daf66813323309ac76b881e9c9fbf17fdbbff96"
+      },
+      "checkedAt": "2026-12-08",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "label": "実験系",
+          "match": [
+            "A群／実験系"
+          ]
+        },
+        {
+          "section": "III-B",
+          "label": "演習系",
+          "match": [
+            "A群／演習系"
+          ]
+        },
+        {
+          "section": "III-R",
+          "label": "卒業論文",
+          "match": [
+            "A群／卒業論文"
+          ]
+        },
+        {
+          "section": "III-C",
+          "label": "講義系",
+          "match": [
+            "A群／講義系"
+          ]
+        },
+        {
+          "section": "III-D",
+          "label": "B群",
+          "match": [
+            "B群"
+          ]
+        }
+      ],
+      "crossAreas": [],
+      "borrowed": [
+        {
+          "id": "chemistry",
+          "label": "化学系特別枠",
+          "section": "III-D",
+          "maximum": "4",
+          "courses": [
+            [
+              "化学工業の魅力",
+              "応用化学科"
+            ],
+            [
+              "量子化学",
+              "応用化学科"
+            ],
+            [
+              "化学者のための電気計測",
+              "応用化学科"
+            ],
+            [
+              "表面工学",
+              "応用化学科"
+            ],
+            [
+              "高分子物理化学",
+              "応用化学科"
+            ],
+            [
+              "触媒設計",
+              "応用化学科"
+            ],
+            [
+              "機能性先端材料",
+              "応用化学科"
+            ],
+            [
+              "界面化学",
+              "応用化学科"
+            ],
+            [
+              "移動現象A",
+              "環境化学科"
+            ],
+            [
+              "移動現象B",
+              "環境化学科"
+            ],
+            [
+              "分離工学",
+              "環境化学科"
+            ],
+            [
+              "化学装置設計",
+              "環境化学科"
+            ],
+            [
+              "土壌環境工学",
+              "環境化学科"
+            ],
+            [
+              "環境エネルギー工学",
+              "環境化学科"
+            ],
+            [
+              "環境材料化学",
+              "環境化学科"
+            ],
+            [
+              "高分子材料化学",
+              "環境化学科"
+            ],
+            [
+              "機械工学･材料加工学概論",
+              "環境化学科"
+            ],
+            [
+              "化学工業総論",
+              "環境化学科"
+            ],
+            [
+              "電気･計測工学概論",
+              "環境化学科"
+            ]
+          ]
+        }
+      ],
+      "caps": [
+        {
+          "id": "b-group",
+          "sections": [
+            "III-D"
+          ],
+          "maximum": "4"
+        }
+      ],
+      "excludedSimilar": [],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "114",
+          "progression": "69"
+        },
+        {
+          "id": "required-total",
+          "label": "必修科目（3年次科目履修条件）",
+          "kinds": [
+            "required"
+          ],
+          "progression": "30"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "14"
+        },
+        {
+          "id": "I-b",
+          "label": "言語コミュニケーション科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "言語コミュニケーション科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-b-selective",
+          "label": "言語コミュニケーション科目の選択必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "I-c-required",
+          "label": "保健体育科目の必修",
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "10.5",
+          "thesisEntry": "10.5"
+        },
+        {
+          "id": "II-b-required",
+          "label": "専門基礎科目の必修",
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "16",
+          "thesisEntry": "16"
+        },
+        {
+          "id": "II-b-selective",
+          "label": "専門基礎科目の選択必修",
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "III",
+          "label": "第Ⅲ群 専門科目（卒論除く、B群は4単位まで）",
+          "sections": [
+            "III-A",
+            "III-B",
+            "III-C",
+            "III-D"
+          ],
+          "graduation": "37.5",
+          "thesisEntry": "35.5"
+        },
+        {
+          "id": "III-A",
+          "label": "実験系",
+          "sections": [
+            "III-A"
+          ],
+          "graduation": "12.5",
+          "thesisEntry": "10.5",
+          "progression": "6"
+        },
+        {
+          "id": "III-A-required",
+          "label": "実験系の必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6.5",
+          "thesisEntry": "4.5"
+        },
+        {
+          "id": "III-A-selective",
+          "label": "実験系の選択必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "4.5",
+          "thesisEntry": "4.5",
+          "progression": "4.5"
+        },
+        {
+          "id": "III-B-required",
+          "label": "演習系の必修",
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        }
+      ],
+      "unresolved": [
+        "3年次科目履修条件「69単位以上（必修30単位を含む）」の必修30単位は、すべての区分の必修として読みました。",
+        "化学系特別枠（注1）は、応用化学科・環境化学科の指定科目を、成績PDFの「他学科」の欄にあれば第Ⅲ群B群として最大4単位まで数えます。卒業の列にも注1があるため、卒業の条件にも数えています。",
+        "B群は条件表の「最大4単位まで算入できる」を、すべての条件（卒業に必要な合計単位を含む）で4単位までとして数えています。合計単位にB群をそれ以上数えられるかは、条件表に書かれていません。",
+        "他学科の開設科目は、化学系特別枠などこの条件表に定めのあるものを除き、判定に入れていません。先進工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+        "大学院接続型コース（SS）の条件（GPA3.0以上、先進工学部特別研究Ⅰ・Ⅱ）は判定していません。このサイトはSSを対象にしていません。",
+        "先進工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+        "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+      ],
+      "pages": {
+        "courseTable": [
+          11,
+          12
+        ],
+        "rule": 9
+      }
+    },
+    "ac": {
+      "label": "応用化学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026ae2_re1.pdf",
+        "sha256": "f1b268e98989525e2e556989e277cc5cc8cc855560fef84dd6bc2b26ac722590"
+      },
+      "checkedAt": "2026-12-08",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "label": "実験系",
+          "match": [
+            "実験系"
+          ]
+        },
+        {
+          "section": "III-B",
+          "label": "演習系",
+          "match": [
+            "演習系"
+          ]
+        },
+        {
+          "section": "III-R",
+          "label": "卒業論文",
+          "match": [
+            "卒業論文"
+          ]
+        },
+        {
+          "section": "III-C",
+          "label": "A群 共通専門科目",
+          "match": [
+            "A群／共通専門科目"
+          ]
+        },
+        {
+          "section": "III-D",
+          "label": "A群 応用化学",
+          "match": [
+            "A群／応用化学"
+          ]
+        },
+        {
+          "section": "III-E",
+          "label": "A群 生活・食品化学",
+          "match": [
+            "A群／生活・食品化学"
+          ]
+        },
+        {
+          "section": "III-F",
+          "label": "B群",
+          "match": [
+            "B群"
+          ]
+        }
+      ],
+      "crossAreas": [],
+      "borrowed": [
+        {
+          "id": "chemistry",
+          "label": "化学系特別枠",
+          "section": "III-F",
+          "maximum": "8",
+          "courses": [
+            [
+              "生物有機化学",
+              "生命化学科"
+            ],
+            [
+              "有機合成化学I",
+              "生命化学科"
+            ],
+            [
+              "ケミカルバイオロジー",
+              "生命化学科"
+            ],
+            [
+              "植物生理学",
+              "生命化学科"
+            ],
+            [
+              "環境生物化学",
+              "生命化学科"
+            ],
+            [
+              "移動現象A",
+              "環境化学科"
+            ],
+            [
+              "移動現象B",
+              "環境化学科"
+            ],
+            [
+              "分離工学",
+              "環境化学科"
+            ],
+            [
+              "化学装置設計",
+              "環境化学科"
+            ],
+            [
+              "土壌環境工学",
+              "環境化学科"
+            ],
+            [
+              "環境エネルギー工学",
+              "環境化学科"
+            ],
+            [
+              "環境材料化学",
+              "環境化学科"
+            ],
+            [
+              "高分子材料化学",
+              "環境化学科"
+            ],
+            [
+              "機械工学･材料加工学概論",
+              "環境化学科"
+            ],
+            [
+              "化学工業総論",
+              "環境化学科"
+            ]
+          ]
+        }
+      ],
+      "caps": [
+        {
+          "id": "b-group",
+          "sections": [
+            "III-F"
+          ],
+          "maximum": "8"
+        }
+      ],
+      "excludedSimilar": [],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "114",
+          "progression": "70"
+        },
+        {
+          "id": "required-total",
+          "label": "必修科目（3年次科目履修条件）",
+          "kinds": [
+            "required"
+          ],
+          "progression": "31"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "14"
+        },
+        {
+          "id": "I-b",
+          "label": "言語コミュニケーション科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "言語コミュニケーション科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-b-selective",
+          "label": "言語コミュニケーション科目の選択必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "I-c-required",
+          "label": "保健体育科目の必修",
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "II-a",
+          "label": "共通基礎科目",
+          "sections": [
+            "II-a"
+          ],
+          "graduation": "10",
+          "thesisEntry": "10"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "10",
+          "thesisEntry": "10"
+        },
+        {
+          "id": "II-bc",
+          "label": "専門基礎科目＋専門共通基礎科目",
+          "sections": [
+            "II-b",
+            "II-c"
+          ],
+          "graduation": "26",
+          "thesisEntry": "26"
+        },
+        {
+          "id": "II-b-required",
+          "label": "専門基礎科目の必修",
+          "sections": [
+            "II-b",
+            "II-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "20",
+          "thesisEntry": "20"
+        },
+        {
+          "id": "II-b-selective",
+          "label": "専門基礎科目の選択必修",
+          "sections": [
+            "II-b",
+            "II-c"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "III-A",
+          "label": "実験系",
+          "sections": [
+            "III-A"
+          ],
+          "graduation": "14",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "III-A-2nd",
+          "type": "count",
+          "label": "2年次実験系4科目のうち（注1・注3）",
+          "courses": [
+            "生物化学実験",
+            "物理化学実験",
+            "分析化学実験",
+            "有機化学実験"
+          ],
+          "graduation": "3",
+          "thesisEntry": "3"
+        },
+        {
+          "id": "III-A-3rd",
+          "type": "count",
+          "label": "3年次実験系4科目のうち（注1・注3）",
+          "courses": [
+            "応用化学実験A",
+            "応用化学実験B",
+            "応用化学実験C",
+            "応用化学実験D"
+          ],
+          "graduation": "3",
+          "thesisEntry": "3"
+        },
+        {
+          "id": "III-A-required",
+          "label": "実験系の必修（4年次、注3）",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2"
+        },
+        {
+          "id": "III-B",
+          "label": "演習系",
+          "sections": [
+            "III-B"
+          ],
+          "graduation": "3",
+          "thesisEntry": "3"
+        },
+        {
+          "id": "III-B-required",
+          "label": "演習系の必修",
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "1",
+          "thesisEntry": "1"
+        },
+        {
+          "id": "III-AB",
+          "label": "A群＋B群（B群は8単位まで）",
+          "sections": [
+            "III-C",
+            "III-D",
+            "III-E",
+            "III-F"
+          ],
+          "graduation": "29",
+          "thesisEntry": "29"
+        },
+        {
+          "id": "III-C",
+          "label": "A群 共通専門科目",
+          "sections": [
+            "III-C"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文系",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        }
+      ],
+      "unresolved": [
+        "3年次科目履修条件「70単位以上（必修31単位を含む）」の必修31単位は、すべての区分の必修として読みました。",
+        "化学系特別枠（注2）は、生命化学科・環境化学科の指定科目を、成績PDFの「他学科」の欄にあれば第Ⅲ群B群として最大8単位まで数えます。卒業の列にも注2があるため、卒業の条件にも数えています。",
+        "B群は条件表の「最大8単位まで算入できる」を、すべての条件（卒業に必要な合計単位を含む）で8単位までとして数えています。合計単位にB群をそれ以上数えられるかは、条件表に書かれていません。",
+        "第Ⅲ群のコースは3年次に選びます。2年次までの学生は、選ぶ予定のコースで判定してください。",
+        "他学科の開設科目は、化学系特別枠などこの条件表に定めのあるものを除き、判定に入れていません。先進工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+        "大学院接続型コース（SS）の条件（GPA3.0以上、先進工学部特別研究Ⅰ・Ⅱ）は判定していません。このサイトはSSを対象にしていません。",
+        "先進工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+        "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+      ],
+      "tracks": [
+        {
+          "id": "chem",
+          "label": "応用化学コース",
+          "rules": [
+            {
+              "id": "III-course",
+              "label": "A群 応用化学分野（注1）",
+              "sections": [
+                "III-D"
+              ],
+              "graduation": "8",
+              "thesisEntry": "8"
+            }
+          ],
+          "unresolved": []
+        },
+        {
+          "id": "life",
+          "label": "生活・食品化学コース",
+          "rules": [
+            {
+              "id": "III-course",
+              "label": "A群 生活・食品化学分野（注1）",
+              "sections": [
+                "III-E"
+              ],
+              "graduation": "8",
+              "thesisEntry": "8"
+            }
+          ],
+          "unresolved": []
+        }
+      ],
+      "pages": {
+        "courseTable": [
+          14,
+          15
+        ],
+        "rule": 9
+      }
+    },
+    "ec": {
+      "label": "環境化学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026ae3_re4.pdf",
+        "sha256": "d0967d55a0b601f7b8a492d1a83da03849b84d3adfdfe491385613e0a83bdb39"
+      },
+      "checkedAt": "2026-12-08",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "label": "実験系",
+          "match": [
+            "実験系"
+          ]
+        },
+        {
+          "section": "III-B",
+          "label": "演習系",
+          "match": [
+            "演習系"
+          ]
+        },
+        {
+          "section": "III-R",
+          "label": "卒業論文系",
+          "match": [
+            "卒業論文系"
+          ]
+        },
+        {
+          "section": "III-C",
+          "label": "A群",
+          "match": [
+            "A群"
+          ]
+        },
+        {
+          "section": "III-D",
+          "label": "B群",
+          "match": [
+            "B群"
+          ]
+        }
+      ],
+      "crossAreas": [],
+      "borrowed": [
+        {
+          "id": "chemistry",
+          "label": "化学系特別枠",
+          "section": "III-C",
+          "maximum": "10",
+          "courses": [
+            [
+              "公衆衛生学",
+              "生命化学科"
+            ],
+            [
+              "食品化学",
+              "生命化学科"
+            ],
+            [
+              "薬品分析化学",
+              "生命化学科"
+            ],
+            [
+              "栄養化学",
+              "生命化学科"
+            ],
+            [
+              "微生物学",
+              "生命化学科"
+            ],
+            [
+              "環境生物化学",
+              "生命化学科"
+            ],
+            [
+              "錯体化学",
+              "生命化学科"
+            ],
+            [
+              "生物物理化学",
+              "生命化学科"
+            ],
+            [
+              "有機合成化学Ⅱ",
+              "生命化学科"
+            ],
+            [
+              "創薬化学",
+              "生命化学科"
+            ],
+            [
+              "有機工業化学",
+              "応用化学科"
+            ],
+            [
+              "量子化学",
+              "応用化学科"
+            ],
+            [
+              "電気化学",
+              "応用化学科"
+            ],
+            [
+              "無機固体化学",
+              "応用化学科"
+            ],
+            [
+              "高分子合成化学",
+              "応用化学科"
+            ],
+            [
+              "表面工学",
+              "応用化学科"
+            ],
+            [
+              "高分子物理化学",
+              "応用化学科"
+            ],
+            [
+              "触媒設計",
+              "応用化学科"
+            ],
+            [
+              "機能性先端材料",
+              "応用化学科"
+            ],
+            [
+              "界面化学",
+              "応用化学科"
+            ]
+          ]
+        }
+      ],
+      "caps": [
+        {
+          "id": "b-group",
+          "sections": [
+            "III-D"
+          ],
+          "maximum": "8"
+        }
+      ],
+      "excludedSimilar": [],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "114",
+          "progression": "67.5"
+        },
+        {
+          "id": "required-total",
+          "label": "必修科目（3年次科目履修条件）",
+          "kinds": [
+            "required"
+          ],
+          "progression": "14"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "14"
+        },
+        {
+          "id": "I-b",
+          "label": "言語コミュニケーション科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "言語コミュニケーション科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-b-selective",
+          "label": "言語コミュニケーション科目の選択必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "I-c-required",
+          "label": "保健体育科目の必修",
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "13",
+          "thesisEntry": "13"
+        },
+        {
+          "id": "II-b-selective",
+          "label": "専門基礎科目の選択必修",
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "14",
+          "thesisEntry": "14",
+          "progression": "8"
+        },
+        {
+          "id": "II-b-note1",
+          "label": "専門基礎科目の選択必修のうち地球環境工学・物理化学Ⅰなど（注1）",
+          "courses": [
+            "地球環境工学",
+            "物理化学Ⅰ",
+            "無機化学Ⅰ",
+            "有機化学Ⅰ",
+            "分析化学Ⅰ"
+          ],
+          "thesisEntry": "8"
+        },
+        {
+          "id": "II-b-note2",
+          "label": "専門基礎科目の選択必修のうち生物化学・物理化学Ⅱなど（注2）",
+          "courses": [
+            "生物化学",
+            "物理化学Ⅱ",
+            "無機化学Ⅱ",
+            "有機化学Ⅱ",
+            "分析化学Ⅱ"
+          ],
+          "thesisEntry": "6"
+        },
+        {
+          "id": "III",
+          "label": "第Ⅲ群 専門科目（卒論系除く、B群は8単位まで）",
+          "sections": [
+            "III-A",
+            "III-B",
+            "III-C",
+            "III-D"
+          ],
+          "thesisEntry": "52"
+        },
+        {
+          "id": "III-all",
+          "label": "第Ⅲ群 専門科目（B群は8単位まで）",
+          "sections": [
+            "III-A",
+            "III-B",
+            "III-R",
+            "III-C",
+            "III-D",
+            "thesis"
+          ],
+          "graduation": "62"
+        },
+        {
+          "id": "III-ABC",
+          "label": "実験系・演習系＋A群",
+          "sections": [
+            "III-A",
+            "III-B",
+            "III-C"
+          ],
+          "graduation": "44",
+          "thesisEntry": "44"
+        },
+        {
+          "id": "III-A-required",
+          "label": "実験系の必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "3",
+          "thesisEntry": "3"
+        },
+        {
+          "id": "III-A-selective",
+          "label": "実験系の選択必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "3",
+          "thesisEntry": "3",
+          "progression": "1.5"
+        },
+        {
+          "id": "III-C-selective",
+          "label": "A群の選択必修",
+          "sections": [
+            "III-C"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "4",
+          "thesisEntry": "4"
+        },
+        {
+          "id": "III-C-note3",
+          "label": "A群の選択必修のうち移動現象A・Bなど（注3）",
+          "courses": [
+            "移動現象A",
+            "移動現象B",
+            "分離工学",
+            "粉粒体工学",
+            "化学装置設計"
+          ],
+          "thesisEntry": "4"
+        },
+        {
+          "id": "thesis-group-required",
+          "label": "卒業論文系の必修",
+          "sections": [
+            "III-R",
+            "thesis"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "10"
+        }
+      ],
+      "unresolved": [
+        "第Ⅲ群の「44単位」（卒論着手・卒業）は実験系・演習系・A群をまとめた枠、「52単位」（卒論着手）・「62単位」（卒業）は第Ⅲ群全体の枠の数字として読みました。",
+        "3年次科目履修条件の「必修14単位」は、すべての区分の必修として読みました。",
+        "化学系特別枠（注4）は、生命化学科・応用化学科の指定科目を、成績PDFの「他学科」の欄にあれば第Ⅲ群A群として最大10単位まで数えます。注4は「卒業論文着手条件化学系特別枠」ですが、卒業の列にも注4があるため、卒業の条件にも数えています。",
+        "B群は条件表の「最大8単位まで算入できる」を、すべての条件（卒業に必要な合計単位を含む）で8単位までとして数えています。合計単位にB群をそれ以上数えられるかは、条件表に書かれていません。",
+        "他学科の開設科目は、化学系特別枠などこの条件表に定めのあるものを除き、判定に入れていません。先進工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+        "大学院接続型コース（SS）の条件（GPA3.0以上、先進工学部特別研究Ⅰ・Ⅱ）は判定していません。このサイトはSSを対象にしていません。",
+        "先進工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+        "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+      ],
+      "pages": {
+        "courseTable": [
+          12,
+          13
+        ],
+        "rule": 9
+      }
+    },
+    "ap": {
+      "label": "応用物理学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026ae4_re1.pdf",
+        "sha256": "7c5d0279bf4417105b2c0d967df87b0fc6f9064cc7650b501b02b65b06197da1"
+      },
+      "checkedAt": "2026-12-08",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "label": "A群",
+          "match": [
+            "A群／物理・応物一般領域",
+            "A群／物性・材料領域",
+            "A群／物理情報計測領域",
+            "A群／エレクトロニクス領域",
+            "A群／実験・実習"
+          ]
+        },
+        {
+          "section": "III-B",
+          "label": "B群",
+          "match": [
+            "B群"
+          ]
+        }
+      ],
+      "crossAreas": [
+        {
+          "id": "math",
+          "label": "数学基礎",
+          "courses": [
+            "複素関数論",
+            "確率統計学",
+            "数値計算法"
+          ]
+        },
+        {
+          "id": "physics",
+          "label": "物理基礎",
+          "courses": [
+            "熱･統計力学",
+            "半導体工学Ⅰ",
+            "物理計測",
+            "電磁気学演習Ⅰ",
+            "固体物理学Ⅰ",
+            "半導体工学Ⅱ",
+            "電磁気学演習Ⅱ",
+            "固体物理学Ⅱ"
+          ]
+        }
+      ],
+      "excludedSimilar": [],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "102",
+          "progression": "62"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b",
+          "label": "言語コミュニケーション科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "言語コミュニケーション科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-b-selective",
+          "label": "言語コミュニケーション科目の選択必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "I-c-required",
+          "label": "保健体育科目の必修",
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "II-a",
+          "label": "共通基礎科目",
+          "sections": [
+            "II-a"
+          ],
+          "graduation": "18",
+          "thesisEntry": "18"
+        },
+        {
+          "id": "special",
+          "label": "専門基礎科目＋専門共通基礎科目＋専門科目（卒論除く）",
+          "sections": [
+            "II-b",
+            "II-c",
+            "III-A",
+            "III-B"
+          ],
+          "graduation": "61",
+          "thesisEntry": "59"
+        },
+        {
+          "id": "required",
+          "label": "必修科目（共通基礎〜専門科目、卒論除く）",
+          "sections": [
+            "II-a",
+            "II-b",
+            "II-c",
+            "III-A",
+            "III-B"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "43",
+          "thesisEntry": "39",
+          "progression": "28"
+        },
+        {
+          "id": "math",
+          "label": "選択必修（数学基礎）",
+          "areas": [
+            "math"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "4",
+          "thesisEntry": "4",
+          "progression": "4"
+        },
+        {
+          "id": "physics",
+          "label": "選択必修（物理基礎）",
+          "areas": [
+            "physics"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8",
+          "progression": "4"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        }
+      ],
+      "unresolved": [
+        "3年次科目履修条件の「62単位以上」「必修28単位」は、すべての区分の合計と、第Ⅱ群a〜第Ⅲ群の必修として読みました。",
+        "他学科の開設科目は、化学系特別枠などこの条件表に定めのあるものを除き、判定に入れていません。先進工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+        "大学院接続型コース（SS）の条件（GPA3.0以上、先進工学部特別研究Ⅰ・Ⅱ）は判定していません。このサイトはSSを対象にしていません。",
+        "先進工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+        "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+      ],
+      "pages": {
+        "courseTable": [
+          11,
+          12
+        ],
+        "rule": 9
+      }
+    },
+    "mp": {
+      "label": "機械理工学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/e6h3ce0000005uqg-att/2026ae5_re1.pdf",
+        "sha256": "9f0bb0413faa8b5b64a182b5e916eb301f6ffc1b19fc824ec99199e57d0efe51"
+      },
+      "thesisEntryName": "創造工学セミナーⅡ",
+      "checkedAt": "2026-12-08",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "first": "工学基礎実験",
+          "label": "A群 専門工学科目Ⅰ"
+        },
+        {
+          "section": "III-B",
+          "first": "幾何学Ⅰ",
+          "label": "A群 専門工学科目Ⅱ"
+        },
+        {
+          "section": "III-C",
+          "first": "機構学及び機械要素",
+          "label": "B群"
+        }
+      ],
+      "crossAreas": [],
+      "excludedSimilar": [],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "104",
+          "progression": "62"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "I-b",
+          "label": "言語コミュニケーション科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "言語コミュニケーション科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6",
+          "progression": "4"
+        },
+        {
+          "id": "I-b-selective",
+          "label": "言語コミュニケーション科目の選択必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "I-c-required",
+          "label": "保健体育科目の必修",
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "required-total",
+          "label": "第Ⅱ群・第Ⅲ群の必修（3年次科目履修条件）",
+          "sections": [
+            "II-a",
+            "II-b",
+            "II-c",
+            "III-A",
+            "III-B",
+            "III-C"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "progression": "20"
+        },
+        {
+          "id": "II",
+          "label": "第Ⅱ群 専門共通科目",
+          "sections": [
+            "II-a",
+            "II-b",
+            "II-c"
+          ],
+          "graduation": "35",
+          "thesisEntry": "35"
+        },
+        {
+          "id": "II-required",
+          "label": "第Ⅱ群の必修",
+          "sections": [
+            "II-a",
+            "II-b",
+            "II-c"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "18",
+          "thesisEntry": "18"
+        },
+        {
+          "id": "II-selective",
+          "label": "第Ⅱ群の選択必修",
+          "sections": [
+            "II-a",
+            "II-b",
+            "II-c"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "17",
+          "thesisEntry": "17"
+        },
+        {
+          "id": "III-A",
+          "label": "A群 専門工学科目Ⅰ",
+          "sections": [
+            "III-A"
+          ],
+          "graduation": "49",
+          "thesisEntry": "35"
+        },
+        {
+          "id": "III-A-required",
+          "label": "専門工学科目Ⅰの必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "17",
+          "thesisEntry": "9"
+        },
+        {
+          "id": "III-A-selective",
+          "label": "専門工学科目Ⅰの選択必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "32",
+          "thesisEntry": "26"
+        },
+        {
+          "id": "III-B",
+          "label": "A群 専門工学科目Ⅱ",
+          "sections": [
+            "III-B"
+          ],
+          "graduation": "8",
+          "thesisEntry": "4"
+        },
+        {
+          "id": "III-C",
+          "label": "B群",
+          "sections": [
+            "III-C"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "note-II-a",
+          "label": "化学及び演習Ⅰ・物理学実験・線形代数及び演習Ⅲ・Ⅳのうち（備考）",
+          "courses": [
+            "化学及び演習Ⅰ",
+            "物理学実験",
+            "線形代数及び演習Ⅲ",
+            "線形代数及び演習Ⅳ"
+          ],
+          "graduation": "4"
+        },
+        {
+          "id": "note-mechanics",
+          "label": "工業力学Ⅰ〜Ⅳのうち（備考）",
+          "courses": [
+            "工業力学Ⅰ",
+            "工業力学Ⅱ",
+            "工業力学Ⅲ",
+            "工業力学Ⅳ"
+          ],
+          "graduation": "6"
+        },
+        {
+          "id": "note-math",
+          "label": "ベクトル解析・微分方程式論・応用解析学のうち（備考）",
+          "courses": [
+            "ベクトル解析",
+            "微分方程式論",
+            "応用解析学"
+          ],
+          "graduation": "4"
+        },
+        {
+          "id": "note-drawing",
+          "label": "機械製図・デザイン工学・CADⅠ・Ⅱのうち（備考）",
+          "courses": [
+            "機械製図",
+            "デザイン工学",
+            "CADⅠ",
+            "CADⅡ"
+          ],
+          "graduation": "3"
+        },
+        {
+          "id": "note-computing",
+          "label": "コンピュータ解析・プログラミング論・数値計算法のうち（備考）",
+          "courses": [
+            "コンピュータ解析",
+            "プログラミング論",
+            "数値計算法"
+          ],
+          "graduation": "4"
+        },
+        {
+          "id": "note-medical",
+          "label": "材料基礎工学・計算科学・工学試験と評価のうち（備考）",
+          "courses": [
+            "材料基礎工学",
+            "計算科学",
+            "工学試験と評価"
+          ],
+          "graduation": "4"
+        },
+        {
+          "id": "note-dynamics",
+          "label": "熱力学・流体力学・材料力学のうち（備考）",
+          "courses": [
+            "熱力学Ⅰ",
+            "流体力学Ⅰ",
+            "材料力学Ⅰ",
+            "材料力学Ⅱ",
+            "熱力学Ⅱ",
+            "流体力学Ⅱ"
+          ],
+          "graduation": "10"
+        },
+        {
+          "id": "note-control",
+          "label": "機械力学・制御システム工学・計測工学のうち（備考）",
+          "courses": [
+            "機械力学",
+            "制御システム工学",
+            "計測工学"
+          ],
+          "graduation": "4"
+        },
+        {
+          "id": "note-aero",
+          "label": "応用熱力学・航空振動工学・航空熱流体工学のうち（備考）",
+          "courses": [
+            "応用熱力学",
+            "航空振動工学",
+            "航空熱流体工学"
+          ],
+          "graduation": "4"
+        },
+        {
+          "id": "note-english",
+          "label": "工学技術英語ⅠA〜ⅡBのうち（備考）",
+          "courses": [
+            "工学技術英語ⅠA",
+            "工学技術英語ⅠB",
+            "工学技術英語ⅡA",
+            "工学技術英語ⅡB"
+          ],
+          "graduation": "6"
+        }
+      ],
+      "unresolved": [
+        "機械理工学科には卒業論文がなく、条件表の2つ目の列は「創造工学セミナーⅡの着手に必要な単位数」です。画面では「創造工学セミナーⅡ着手条件」として出しています。",
+        "条件表の注1により、カリキュラム表の備考欄（「左記の科目の内から○単位以上の修得を要する」）も卒業の条件として判定しています。",
+        "3年次科目履修条件「62単位以上（右記の必修24単位を含む）」は、第Ⅰ群b）の必修4単位と、第Ⅱ群・第Ⅲ群の必修20単位として読みました。",
+        "他学科の開設科目は、化学系特別枠などこの条件表に定めのあるものを除き、判定に入れていません。先進工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+        "大学院接続型コース（SS）の条件（GPA3.0以上、先進工学部特別研究Ⅰ・Ⅱ）は判定していません。このサイトはSSを対象にしていません。",
+        "先進工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+        "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+      ],
+      "pages": {
+        "courseTable": [
+          10,
+          11,
+          12
+        ],
+        "rule": 8
+      }
+    }
+  }
+}
