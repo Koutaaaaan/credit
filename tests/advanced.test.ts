@@ -5,7 +5,9 @@ import type { Curriculum, Grade } from "../src/domain/schema";
 import { shortCategories } from "../src/ui/ResultScreen";
 import { syntheticGrades } from "./synthetic-grades";
 
-const adv = registry.filter((c) => c.faculty === "advanced");
+const adv = registry.filter(
+  (c) => c.faculty === "advanced" && c.entryYear === 2024,
+);
 const of = (key: string) =>
   adv.find((c) => c.id === `kogakuin-2024-advanced-${key}-v1`)!;
 
@@ -120,5 +122,69 @@ describe("先進工学部（2024年度入学）", () => {
       "専門基礎＋専門科目",
       "卒業論文",
     ]);
+  });
+});
+
+describe("先進工学部（2025・2026年度入学）", () => {
+  const later = registry.filter(
+    (c) => c.faculty === "advanced" && c.entryYear !== 2024,
+  );
+  const at = (year: number, key: string) =>
+    later.find((c) => c.id === `kogakuin-${year}-advanced-${key}-v1`)!;
+  // Every course earned, but of the 選択必修 of 第Ⅰ群b only the named ones.
+  const english = (c: Curriculum, names: string[]) =>
+    syntheticGrades(c).filter((g) => {
+      const p = c.placements.find((x) => x.courseId === g.courseId)!;
+      return (
+        p.section !== "I-b" || p.kind !== "selective" || names.includes(g.name)
+      );
+    });
+  it.each([2025, 2026])("%i年度：5学科・6つの判定データ", (year) =>
+    expect(
+      later
+        .filter((c) => c.entryYear === year)
+        .map((c) => c.id.split("-").slice(3, -1).join("-"))
+        .sort(),
+    ).toEqual(["ac-chem", "ac-life", "ap", "bio", "ec", "mp"]),
+  );
+  it.each(later.map((c) => [`${c.entryYear} ${c.label}`, c] as const))(
+    "%s：全科目を修得した架空の学生は卒業・卒論着手の条件を満たす",
+    (_, c) => {
+      const r = run(c, syntheticGrades(c));
+      expect(r.results.filter((x) => x.status !== "met")).toEqual([]);
+      expect(r.thesisEntry.results.filter((x) => x.status !== "met")).toEqual(
+        [],
+      );
+      expect(r.progression.status).toBe("met");
+    },
+  );
+  it("2025年度：外国語科目の選択必修2単位は応用英語の科目で取る", () => {
+    const c = at(2025, "bio");
+    const applied = run(c, english(c, ["ドイツ語初級", "フランス語初級"]));
+    expect(result(applied, "I-b-applied").status).not.toBe("met");
+    const ok = run(
+      c,
+      english(c, [
+        "English for Intercultural Communication A",
+        "English for Intercultural Communication B",
+      ]),
+    );
+    expect(result(ok, "I-b-applied").status).toBe("met");
+  });
+  it("2026年度：言語コミュニケーション科目の選択必修2単位は区分全体で数える", () => {
+    const c = at(2026, "bio");
+    const r = run(c, english(c, ["ことばの科学A", "ことばの科学B"]));
+    expect(result(r, "I-b-selective").status).toBe("met");
+    expect(result(run(c, english(c, [])), "I-b-selective").status).not.toBe(
+      "met",
+    );
+  });
+  it("2026年度の機械理工学科：材料基礎工学・計算科学・工学試験と評価のうち4単位", () => {
+    const c = at(2026, "mp");
+    const names = masterFor(c)!.courses.map((m) => m.name);
+    expect(names).toEqual(
+      expect.arrayContaining(["計算科学", "工学試験と評価"]),
+    );
+    expect(names).not.toContain("医用機器");
   });
 });

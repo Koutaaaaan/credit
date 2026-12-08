@@ -36,6 +36,20 @@ const NUMBER = /^\d+(\.\d)?$/;
 const near = (a: number, b: number, tolerance = 2) =>
   Math.abs(a - b) <= tolerance;
 
+// pdf.js operator codes the readers use (the caller passes pdf.js's OPS).
+interface Ops {
+  constructPath: number;
+  save?: number;
+  restore?: number;
+  transform?: number;
+}
+
+// Some PDFs (環境化学科 2026) print every Japanese character apart:
+// 「科 目 名」「b） 言 語 コ ミ ュ ニ ケ ー シ ョ ン 科 目」. A space between two
+// non-ASCII characters is dropped; English names keep theirs.
+const unspace = (s: string) =>
+  s.replace(/(?<=[^\u0000-\u007f]) (?=[^\u0000-\u007f])/g, "");
+
 interface Item {
   s: string;
   x: number;
@@ -45,14 +59,14 @@ interface Item {
 
 export async function readCourseTable(
   page: PdfPage,
-  ops: { constructPath: number },
+  ops: Ops,
 ): Promise<TableRow[]> {
   const content = await page.getTextContent();
   const items: Item[] = content.items
     .map((i) => i as { str?: string; transform?: number[]; width?: number })
     .filter((i) => typeof i.str === "string" && i.str.trim() && i.transform)
     .map((i) => ({
-      s: i.str!.trim(),
+      s: unspace(i.str!.trim()),
       x: i.transform![4],
       y: i.transform![5],
       w: i.width ?? 0,
@@ -68,7 +82,7 @@ export async function readCourseTable(
 
 async function readRuledTable(
   page: PdfPage,
-  ops: { constructPath: number },
+  ops: Ops,
   items: Item[],
 ): Promise<TableRow[]> {
   const list = await page.getOperatorList();
@@ -82,6 +96,14 @@ async function readRuledTable(
     if (x2 - x1 < 1 && y2 - y1 > 100) vertical.add(Math.round(x1));
     else if (y2 - y1 < 1 && x2 - x1 > 100) horizontal.push({ x: x1, y: y1 });
   }
+  // No rule drawn as its own line: the rules are thin filled rectangles inside
+  // larger paths, placed by a transform (機械理工学科 2026).
+  if (!vertical.size)
+    for (const r of thinRectangles(list, ops))
+      if (r.x2 - r.x1 < 1.5 && r.y2 - r.y1 > 100)
+        vertical.add(Math.round(r.x1));
+      else if (r.y2 - r.y1 < 1.5 && r.x2 - r.x1 > 100)
+        horizontal.push({ x: r.x1, y: r.y1 });
   const titles = items.filter((h) => h.s === "授業科目");
   if (!titles.length) throw new Error("表の見出し「授業科目」が見つかりません");
   const top = Math.max(...titles.map((h) => h.y));
@@ -166,7 +188,73 @@ async function readRuledTable(
       rows.splice(i + 1, 1);
     }
   }
-  return rows.filter((r) => r.name || r.credits);
+  // A row with neither a name nor a 選必種別 is a page number (機械理工学科 2026).
+  return rows.filter((r) => r.name || (r.credits && r.kind));
+}
+
+// Every subpath of every path, as a box in page coordinates. Path data is
+// pdf.js 5+: [op, ...coords] with 0 moveTo, 1 lineTo, 2 curveTo, 3
+// quadraticCurveTo, 4 closePath.
+function thinRectangles(
+  list: { fnArray: number[]; argsArray: unknown[][] },
+  ops: Ops,
+) {
+  type M = [number, number, number, number, number, number];
+  let ctm: M = [1, 0, 0, 1, 0, 0];
+  const stack: M[] = [];
+  const boxes: { x1: number; y1: number; x2: number; y2: number }[] = [];
+  const apply = ([a, b, c, d, e, f]: M, x: number, y: number) => [
+    a * x + c * y + e,
+    b * x + d * y + f,
+  ];
+  for (let i = 0; i < list.fnArray.length; i++) {
+    const fn = list.fnArray[i];
+    const args = list.argsArray[i];
+    if (fn === ops.save) stack.push(ctm);
+    else if (fn === ops.restore) ctm = stack.pop() ?? ctm;
+    else if (fn === ops.transform) {
+      const [a, b, c, d, e, f] = args as M;
+      const [A, B, C, D, E, F] = ctm;
+      ctm = [
+        a * A + b * C,
+        a * B + b * D,
+        c * A + d * C,
+        c * B + d * D,
+        e * A + f * C + E,
+        e * B + f * D + F,
+      ];
+    } else if (fn === ops.constructPath) {
+      const data = (args[1] as ArrayLike<number>[] | undefined)?.[0];
+      if (!data || typeof data[0] !== "number") continue;
+      const d = Array.from(data);
+      let points: number[][] = [];
+      const close = () => {
+        if (points.length > 1) {
+          const xs = points.map((p) => p[0]);
+          const ys = points.map((p) => p[1]);
+          boxes.push({
+            x1: Math.min(...xs),
+            y1: Math.min(...ys),
+            x2: Math.max(...xs),
+            y2: Math.max(...ys),
+          });
+        }
+        points = [];
+      };
+      for (let k = 0; k < d.length;) {
+        const op = d[k++];
+        const n = op === 0 || op === 1 ? 2 : op === 2 ? 6 : op === 3 ? 4 : 0;
+        if (op === 0) close();
+        for (let j = 0; j < n; j += 2)
+          points.push(apply(ctm, d[k + j], d[k + j + 1]));
+        k += n;
+        if (op === 4) close();
+        if (op > 4) break;
+      }
+      close();
+    }
+  }
+  return boxes;
 }
 
 // Columns of the "columns" layout whose merged cells are printed once and
