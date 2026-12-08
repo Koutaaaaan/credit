@@ -1172,7 +1172,7 @@ button.short-row:focus-visible {
   display: grid;
   grid-template-columns:
     minmax(200px, 1.3fr) minmax(160px, 1fr)
-    128px 112px 24px;
+    148px 112px 24px;
   align-items: center;
   gap: 28px;
   min-height: 88px;
@@ -1214,6 +1214,31 @@ button.short-row:focus-visible {
   font-size: 24px;
   color: var(--text-strong);
   font-variant-numeric: tabular-nums;
+}
+/* 履修中 credits next to the earned ones, in the 履修中 color. */
+.req-value .req-now {
+  font-family: var(--font-num);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--sun-700);
+  font-variant-numeric: tabular-nums;
+}
+/* The rows' bars: the hero's segments, thinner. */
+.req-seg {
+  height: 8px;
+}
+.seg.rest {
+  background: var(--paper-200);
+}
+.req-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0 0 var(--space-5);
+}
+.req-legend .legend-key i {
+  display: inline-block;
 }
 .req-value small {
   font-family: var(--font-num);

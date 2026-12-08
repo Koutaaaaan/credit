@@ -667,6 +667,8 @@ export function RequirementRow({
   status,
   lack,
   pending,
+  thesis,
+  thesisLabel = "卒論",
   open,
   onClick,
 }: {
@@ -681,13 +683,32 @@ export function RequirementRow({
   lack?: string;
   // 履修中 credits, drawn after the earned part of the bar.
   pending?: number;
+  // The 卒論's credits, drawn after 履修中 (as in the hero bar).
+  thesis?: number;
+  thesisLabel?: string;
   open?: boolean;
   onClick?: () => void;
 }) {
-  const ratio =
-    typeof earned === "number" && typeof required === "number"
-      ? [earned, required]
-      : null;
+  // The bar in the hero's colors: 取得済み, 履修中, 卒論, and what is still
+  // missing (不足) only when the row is short; the rest stays empty.
+  const segs = (() => {
+    if (typeof earned !== "number" || typeof required !== "number") return null;
+    const max = required || 1;
+    let left = max;
+    const take = (u: number) => {
+      const v = Math.max(0, Math.min(left, u));
+      left -= v;
+      return v;
+    };
+    const parts = [
+      ["earned", "取得済み", take(earned)],
+      ["now", "履修中", take(pending ?? 0)],
+      ["thesis", thesisLabel, take(thesis ?? 0)],
+      ["short", "不足", status === "short" ? take(left) : 0],
+      ["rest", "", left],
+    ] as const;
+    return parts.filter(([, , u]) => u > 0);
+  })();
   return (
     <div
       className={"req-row" + (onClick ? " clickable" : "")}
@@ -707,19 +728,38 @@ export function RequirementRow({
         <span>{name}</span>
       </div>
       <div className="req-bar">
-        {ratio && (
-          <ProgressBar
-            value={ratio[0]}
-            max={ratio[1]}
-            tone={status === "near" && pending ? "teal" : status}
-            pending={pending}
-            size="sm"
-            label={name}
-          />
+        {segs && (
+          <div
+            className="seg-track req-seg"
+            role="img"
+            aria-label={
+              name +
+              "：" +
+              segs
+                .filter(([k]) => k !== "rest")
+                .map(([, label, u]) => `${label}${u}`)
+                .join("、") +
+              `（必要${required}${unit}）`
+            }
+          >
+            {segs.map(([k, label, u]) => (
+              <div
+                key={k}
+                className={`seg ${k}`}
+                title={label || undefined}
+                style={{ flex: u }}
+              />
+            ))}
+          </div>
         )}
       </div>
       <span className="req-value">
         <strong>{earned}</strong>
+        {!!pending && (
+          <em className="req-now" title="履修中">
+            +{pending}
+          </em>
+        )}
         <small>
           / {required}
           {unit !== "単位" ? ` ${unit}` : ""}
