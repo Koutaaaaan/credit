@@ -295,6 +295,12 @@ export function ResultScreen({
     r.metric === "courses" || r.expression.type !== "credits"
       ? 0
       : (projectedOf(r)?.earned ?? 0) - (r.earned ?? 0);
+  // And the 卒論's credits on top of that (0 on the 卒論着手 tab).
+  const thesisGainOf = (r: Rule) =>
+    r.metric === "courses" || r.expression.type !== "credits"
+      ? 0
+      : (plannedRules.find((x) => x.id === r.id)?.earned ?? 0) -
+        (projectedOf(r)?.earned ?? 0);
   // Course ids being taken this term, and the 卒論 assumed.
   const enrolledIds = new Set(
     projected.counted.filter((x) => x.enrolled).map((x) => x.placement.courseId),
@@ -1093,6 +1099,23 @@ export function ResultScreen({
               : `${entryNames.full}（総取得単位${entryGoal ? t(entryGoal) : ""}単位以上）に対する各区分の状況です。`}
             行をクリックすると、条件の内訳と対象の科目を確認できます。
           </p>
+          <div className="req-legend">
+            {(
+              [
+                ["earned", "取得済み"],
+                ["now", "履修中"],
+                ...(onThesisTab || thesisU <= 0
+                  ? []
+                  : [["thesis", thesisName] as const]),
+                ["short", "不足"],
+              ] as const
+            ).map(([k, label]) => (
+              <span key={k} className="legend-key">
+                <i className={`seg ${k}`} />
+                {label}
+              </span>
+            ))}
+          </div>
           <div className="groups">
             {groups
               .filter((g) => g.rows.length)
@@ -1113,6 +1136,8 @@ export function ResultScreen({
                             status={look(r.rule)[0]}
                             lack={look(r.rule)[1]}
                             pending={num(gainOf(r.rule))}
+                            thesis={num(thesisGainOf(r.rule))}
+                            thesisLabel={thesisShort}
                             open={!!open[r.key]}
                             onClick={() => toggle(r.key)}
                           />
