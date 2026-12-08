@@ -1,4 +1,4 @@
-# credit — 卒業要件チェック
+# 工学院大学 卒業要件チェック（大学非公式）
 
 工学院大学・情報学部（情報通信工学科・コンピュータ科学科・情報デザイン学科・情報科学科）・2024年度入学生向けの、**大学非公式の卒業要件チェック**です。成績PDFを読み取ると、算入単位、区分別不足、未修得必修、選択必修の条件を決定的なルールで確認します。大学の正式な卒業判定や在学期間の確認は行いません。
 
@@ -197,9 +197,9 @@ PDF.jsの日本語CMap・標準フォント・WASMは、起動・ビルド前に
 
 1. リポジトリの Settings → Pages → Build and deployment → Source で GitHub Actions を選択します。設定権限がなければ所有者に依頼してください。
    - Settings → Secrets and variables → Actions → Variables に `VITE_GOOGLE_CLIENT_ID`（と任意で `VITE_ALLOWED_EMAIL_DOMAINS`）を登録します。クライアントIDは秘密情報ではありませんが、未登録だと公開サイトはログイン画面で止まります。
-   - Google CloudのOAuthクライアントの「承認済みのJavaScript生成元」に `https://ryou2005.github.io` を追加します。
+   - Google CloudのOAuthクライアントの「承認済みのJavaScript生成元」に `https://koutaaaaan.github.io` を追加します。
 2. この設定ファイルの変更をmainへマージします。
 3. Actions → Publish GitHub Pages が成功するまで待ちます。main反映後にPagesを設定した場合は、Run workflowでmainを選んで実行できます。
-4. 公開完了後のURLは https://ryou2005.github.io/credit/ です。GitHub Pagesの画面・実行結果に表示されたURLでも確認してください。
+4. 公開完了後のURLは https://koutaaaaan.github.io/kute-sotsugyo-check/ です。GitHub Pagesの画面・実行結果に表示されたURLでも確認してください。
 
 以降はmain更新で再公開されます。ソースのブランチをそのまま配信する設定は使いません。サイト公開と正式な卒業判定・実PDFの検証完了は別です。
