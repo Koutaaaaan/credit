@@ -26,8 +26,9 @@ const statuses: Record<string, Grade["status"]> = {
 const CREDIT = /^\d+(\.\d{1,2})?$/;
 const YEAR = /^\d{4}$/;
 const EVAL = /^(A\+|A|B|C|D|F)$/;
-// 学籍番号：英字＋数字6けた（J124241）か、学科未定のJX＋数字5けた（JX24001）。
-const STUDENT = String.raw`[A-Za-z]\d{6}|[Jj][Xx]\d{5}`;
+// 学籍番号：英字＋数字6けた（J124241）か、学科未定のJX＋数字5けた（JX24001）、
+// 建築学部の DX・DA〜DC＋数字5けた（DA24001）。
+const STUDENT = String.raw`[A-Za-z]\d{6}|[Jj][Xx]\d{5}|[Dd][A-Ca-cXx]\d{5}`;
 const IDENT = new RegExp(String.raw`\b(${STUDENT})\b`, "g");
 
 // Page titles that are summaries, not course detail — never parse as grades.
@@ -247,8 +248,15 @@ export function parseTextLines(
   return { grades, identifiers: [...identifiers] };
 }
 
+// 建築学部は新3年次に学科記号が DX から DA〜DC に変わる（数字は同じ）ので、
+// DX24001 と DA24001 は同じ学生として扱う。
+const sameStudent = (a: string, b: string) => {
+  const key = (x: string) =>
+    x.toUpperCase().replace(/^D[A-CX](?=\d{5}$)/, "DX");
+  return key(a) === key(b);
+};
 export function identityIssue(input: string, ids: string[]) {
-  return ids.length > 0 && (ids.length !== 1 || ids[0] !== input)
+  return ids.length > 0 && (ids.length !== 1 || !sameStudent(ids[0], input))
     ? "PDF内の学籍番号と入力が一致しません。入力を修正するか、本人のPDFを取り込み直してください。"
     : null;
 }

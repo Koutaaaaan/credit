@@ -98,6 +98,19 @@ export const institution = {
         "5": { id: "mp", label: "機械理工学科" },
       },
     },
+    // 建築学部（office2023.pdf「学籍番号」）: 1・2年次は DX（建築学部総合）、
+    // 新3年次に DA まちづくり・DB 建築・DC 建築デザインへ変わる。DX の学生は
+    // 進む（進んだ）学科を選ぶ。
+    D: {
+      id: "architecture",
+      label: "建築学部",
+      departments: {
+        A: { id: "urban", label: "まちづくり学科" },
+        B: { id: "arch", label: "建築学科" },
+        C: { id: "design", label: "建築デザイン学科" },
+      },
+      undecided: "X",
+    },
   },
 };
 export const studentNumberPolicy = {
@@ -110,7 +123,7 @@ export const studentNumberPolicy = {
   // 転籍・編入学の出席番号は401以降。
   transferFrom: 401,
   source:
-    "学生便覧（2023年度版）の学籍番号：2文字の学科記号＋入学年度下2けた＋出席番号3けた。情報学部はJ0=情報通信工・J1=コンピュータ科学・J2=情報デザイン・J3=情報科学、JX=学科未定（振り分け後も記号は変わらない）。転籍・編入学は出席番号401以降。",
+    "学生便覧（2023年度版）の学籍番号：2文字の学科記号＋入学年度下2けた＋出席番号3けた。情報学部はJ0=情報通信工・J1=コンピュータ科学・J2=情報デザイン・J3=情報科学、JX=学科未定（振り分け後も記号は変わらない）。建築学部はDX=建築学部総合（新3年次にDA=まちづくり・DB=建築・DC=建築デザインへ変わる）。転籍・編入学は出席番号401以降。",
 };
 interface Faculty {
   id: string;
@@ -201,7 +214,7 @@ export function parseStudentNumber(input: string) {
       candidate?.label ??
       (supported
         ? undecided
-          ? "学籍番号から学科を判定できません（JX）。振り分けられた学科を選んでください。"
+          ? `学籍番号から学科を判定できません（${m[1]}${m[2]}）。振り分けられた学科を選んでください。`
           : "コースによって条件が違います。コースを選んでください。"
         : "対象外です。別年度・別学科のルールへは切り替えません。"),
   };
@@ -211,6 +224,7 @@ export const sectionLabels: Record<string, string> = {
   "I-b": "外国語",
   "I-c": "保健体育",
   "I-d": "キャリア支援",
+  "I-e": "自然科学系",
   "II-a": "共通基礎",
   "II-b": "専門基礎",
   "III-A": "専門 A",

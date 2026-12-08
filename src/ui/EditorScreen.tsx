@@ -23,8 +23,14 @@ const groupLabels: Record<MasterCourse["group"], string> = {
   III: "第Ⅲ群",
   other: "その他",
 };
-const offering = (master: CourseMaster, x: MasterCourse) =>
-  `${master.departments[x.department]?.label ?? x.department}・${groupLabels[x.group]}・${x.credits}単位`;
+// 建築学部は A群（第Ⅰ群にあたる）・B群（専門基礎＝II-b と専門科目＝III）。
+const groupOf = (c: Curriculum, x: MasterCourse) => {
+  const g = c.groupNames;
+  if (!g || x.group === "other") return groupLabels[x.group];
+  return x.group === "I" ? g.I : x.group === "III" ? g.III : g.II;
+};
+const offering = (c: Curriculum, master: CourseMaster, x: MasterCourse) =>
+  `${master.departments[x.department]?.label ?? x.department}・${groupOf(c, x)}・${x.credits}単位`;
 
 // A row the engine cannot count as read: status undecided, course not
 // identified, or (for an earned course) credits differing from the master.
@@ -198,7 +204,7 @@ export function EditorScreen({
                   >
                     他学科の科目：
                     {offerings
-                      .map((x) => offering(masterFor(c), x))
+                      .map((x) => offering(c, masterFor(c), x))
                       .join(" または ")}
                     {isExcludedSimilar(masterFor(c), c, m)
                       ? " — 類似科目のため、学部枠として卒業単位に算入できません（公式PDF p4 注1）"
@@ -216,7 +222,7 @@ export function EditorScreen({
                       <option value="">選択してください</option>
                       {choice.candidates.map((x) => (
                         <option key={x.id} value={x.id}>
-                          {offering(masterFor(c), x)}
+                          {offering(c, masterFor(c), x)}
                           {isExcludedSimilar(masterFor(c), c, x)
                             ? "（類似科目・算入不可）"
                             : ""}

@@ -14,6 +14,8 @@ const presets = [
   { number: "J127001", note: "2027年度（未対応→便覧PDFから取り込み）" },
   { number: "S124001", note: "2024年度・生命化学科（先進工学部）" },
   { number: "S524001", note: "2024年度・機械理工学科（創造工学セミナーⅡ）" },
+  { number: "DX24001", note: "2024年度・建築学部総合（学科を選ぶ画面）" },
+  { number: "DB24001", note: "2024年度・建築学科（建築学部）" },
 ];
 
 export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {

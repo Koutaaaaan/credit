@@ -227,6 +227,17 @@ export const importSpecSchema = z
     // 学部枠: other departments' courses counted up to this many credits. None
     // (工学部): other departments' courses are not counted.
     facultyQuota: decimal.optional(),
+    // 群の名前と区分が情報学部と違う学部（建築学部：A群 総合教育 a〜e・B群 専門）。
+    // firstGroupSections: A群（第Ⅰ群にあたる群）の a〜e を、どの区分として数えるか
+    // （建築学部 b）自然科学系 → I-e、c）外国語 → I-b …）。省略時は a〜d → I-a〜I-d。
+    // groupNames: 画面に出す群の名前（{"I": "A群", "II": "B群", "III": "B群"}）。
+    firstGroupSections: z
+      .record(z.string().regex(/^[a-e]$/), z.enum(["I-a", "I-b", "I-c", "I-d", "I-e"]))
+      .optional(),
+    groupNames: z
+      .object({ I: z.string(), II: z.string(), III: z.string() })
+      .strict()
+      .optional(),
     externalConditions: z.array(z.string()),
     departments: z.record(z.string(), departmentSchema),
   })
