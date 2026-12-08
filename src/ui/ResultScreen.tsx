@@ -1259,8 +1259,6 @@ export function ResultScreen({
           </div>
         </section>
 
-        <HowJudged c={c} department={department} />
-
         <section className="block">
           <Heading eyebrow="NEXT" title="次にやること" />
           <ol className="next-grid">
@@ -1275,6 +1273,9 @@ export function ResultScreen({
             ))}
           </ol>
         </section>
+
+        {/* Reference, next to the footer's sources: after what to do next. */}
+        <HowJudged c={c} department={department} />
 
         <footer className="result-footer">
           <span>
