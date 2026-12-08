@@ -40,11 +40,17 @@ function firstGroupSection(section: string) {
   return letter ? `I-${letter}` : "";
 }
 
-// 第Ⅲ群 区分 written as text ("columns" table): 「A区分【コンピュータ応用】」 by
-// its letter, otherwise by a thirdGroup label. Empty: セミナー・卒論 rows.
+// 第Ⅲ群 区分 written as text ("columns" table): by the thirdGroup's `match`
+// when the transcription has one, else 「A区分【コンピュータ応用】」 by its
+// letter, otherwise by a thirdGroup label. Empty: セミナー・卒論 rows.
 function thirdGroupSection(text: string, d: DepartmentSpec) {
   const t = nameKey(text);
   if (!t) return "";
+  if (d.thirdGroup.some((a) => a.match) || d.thirdGroupCommon) {
+    const is = (list?: string[]) => list?.some((m) => nameKey(m) === t);
+    if (is(d.thirdGroupCommon)) return "";
+    return d.thirdGroup.find((a) => is(a.match))?.section ?? "?";
+  }
   const letter = t.match(/^([A-Z])区分/)?.[1];
   const hit = letter
     ? d.thirdGroup.find((a) => a.section === `III-${letter}`)
@@ -78,6 +84,7 @@ export function buildCourseMaster(
           continue;
         }
         const group = groupOf(r.group, r.section);
+        const text = r.type ? `${r.section}／${r.type}` : r.section;
         if (!group) {
           problems.push(`${d.label} p${page}: 「${r.name}」の群が不明`);
           continue;
@@ -86,13 +93,13 @@ export function buildCourseMaster(
           group === "I"
             ? firstGroupSection(r.section)
             : group === "III" && r.layout !== "ruled"
-              ? thirdGroupSection(r.section, d)
+              ? thirdGroupSection(text, d)
               : "";
         if (group === "I" && !section)
           problems.push(`${d.label} p${page}: 「${r.name}」の区分が不明`);
         if (section === "?")
           problems.push(
-            `${d.label} p${page}: 「${r.name}」の区分「${r.section}」が書き写しファイルの thirdGroup にありません`,
+            `${d.label} p${page}: 「${r.name}」の区分「${text}」が書き写しファイルの thirdGroup にありません`,
           );
         courses.push({
           id: `kgu-${dept}-${String(++seq).padStart(3, "0")}`,
@@ -102,6 +109,9 @@ export function buildCourseMaster(
           department: dept,
           group: group as CourseMaster["courses"][number]["group"],
           ...(section ? { section } : {}),
+          ...(group === "III" && r.layout === "columns" && d.tracks
+            ? { sectionText: text }
+            : {}),
           kind: r.kind,
           year: r.year,
           term: r.term,
@@ -158,6 +168,7 @@ function departmentFor(base: DepartmentSpec, track?: string) {
     thirdGroup: t.thirdGroup ?? base.thirdGroup,
     thirdGroupCommonFirst:
       t.thirdGroupCommonFirst ?? base.thirdGroupCommonFirst,
+    thirdGroupCommon: t.thirdGroupCommon ?? base.thirdGroupCommon,
     rules: [...base.rules, ...t.rules],
     unresolved: [...base.unresolved, ...t.unresolved],
   };
@@ -221,7 +232,7 @@ export function buildCurriculum(
   const third = rows.filter((x) => x.group === "III");
   const isThesis = (x: (typeof rows)[number]) =>
     /^卒業論文(\(PBL\))?$/.test(nameKey(x.name));
-  const fromText = third.some((x) => x.section);
+  const fromText = third.some((x) => x.section || x.sectionText);
   const starts = fromText
     ? []
     : [
@@ -252,7 +263,19 @@ export function buildCurriculum(
     d.thirdGroup.filter((a) => a.otherTrack).map((a) => a.section),
   );
   const thirdSection = (x: (typeof rows)[number]) => {
-    if (fromText) return isThesis(x) ? "thesis" : x.section || "III-common";
+    if (fromText) {
+      // A コース reads its own 区分 from the text (the master's is the
+      // department's).
+      const s =
+        x.sectionText === undefined
+          ? (x.section ?? "")
+          : thirdGroupSection(x.sectionText, d);
+      if (s === "?")
+        fail(
+          `「${x.name}」の区分「${x.sectionText}」が thirdGroup にありません`,
+        );
+      return !otherTrack.has(s) && isThesis(x) ? "thesis" : s || "III-common";
+    }
     const i = third.indexOf(x);
     const s = starts.filter((s) => s.at <= i).at(-1)!.section;
     return !otherTrack.has(s) && isThesis(x) ? "thesis" : s;
