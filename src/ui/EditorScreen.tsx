@@ -19,6 +19,7 @@ const groupLabels: Record<MasterCourse["group"], string> = {
   I: "第Ⅰ群",
   "II-a": "第Ⅱ群a",
   "II-b": "第Ⅱ群b",
+  "II-c": "第Ⅱ群c",
   III: "第Ⅲ群",
   other: "その他",
 };

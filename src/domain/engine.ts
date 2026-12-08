@@ -1,5 +1,5 @@
 import { validateCurriculum } from "./validate";
-import { isExcludedSimilar, type CourseMaster } from "./master";
+import { isExcludedSimilar, masterKey, type CourseMaster } from "./master";
 import {
   units,
   matches,
@@ -31,11 +31,21 @@ function externalPlacement(
   c: Curriculum,
   master: CourseMaster | undefined,
   g: Grade,
-): { placement?: Placement; excluded?: boolean } {
+): { placement?: Placement; excluded?: boolean; noQuota?: boolean } {
   const x = master?.courses.find((m) => m.id === g.masterId);
   if (!master || !x || !g.otherDepartment) return {};
-  if (x.department === c.department || !["II-b", "III"].includes(x.group))
-    return {};
+  if (x.department === c.department) return {};
+  // Named courses of other departments this curriculum counts as its own 区分
+  // (化学系特別枠). By name: the PDF does not say which department offered it.
+  const listed = c.placements.find((p) => {
+    if (!p.courseId.startsWith("external:")) return false;
+    const m = master.courses.find((y) => `external:${y.id}` === p.courseId);
+    return !!m && masterKey(m.name) === masterKey(x.name);
+  });
+  if (listed) return { placement: listed };
+  if (!["II-b", "III"].includes(x.group)) return {};
+  // No 学部枠 in this faculty's 条件表 (工学部・先進工学部): not counted.
+  if (!c.caps.some((cap) => cap.selector.external)) return { noQuota: true };
   if (isExcludedSimilar(master, c, x)) return { excluded: true };
   return {
     placement: {
@@ -111,6 +121,13 @@ export function evaluateCurriculum(
       report(
         notes,
         `${g.name}：他学科の類似科目のため学部枠に算入しません（p4 注1）`,
+      );
+      continue;
+    }
+    if (external.noQuota) {
+      report(
+        notes,
+        `${g.name}：他学科の科目のため算入しません（この学科の条件表に、他学科の科目を数える定めがありません）`,
       );
       continue;
     }

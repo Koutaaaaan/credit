@@ -154,7 +154,10 @@ export function fromDepartmentSpec(d: DepartmentSpec): AiDepartment {
       name,
       department,
     })),
-    rules: d.rules.map((r) => ({ ...r, type: r.type ?? "credits" })),
+    // The AI answer has no 「…科目以上」 rules (先進工学部 only so far).
+    rules: d.rules.flatMap((r) =>
+      r.type === "count" ? [] : [{ ...r, type: r.type ?? "credits" }],
+    ),
     unresolved: d.unresolved,
   };
 }

@@ -25,7 +25,7 @@ export const courseMasterSchema = z.object({
       aliases: z.array(z.string()),
       credits: decimal,
       department: z.string(),
-      group: z.enum(["I", "II-a", "II-b", "III", "other"]),
+      group: z.enum(["I", "II-a", "II-b", "II-c", "III", "other"]),
       // 第Ⅰ群 a)〜d) (I-a … I-d), read from the table's 区分 column.
       section: z.string().optional(),
       // 第Ⅲ群 of a department with コース ("columns" table): the table's

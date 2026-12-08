@@ -161,6 +161,7 @@ export function SelfImportScreen({
       "I-d": "キャリア支援",
       "II-a": "共通基礎",
       "II-b": "専門基礎",
+      "II-c": "専門共通基礎",
       "@special": "専門基礎＋専門（卒論除く）",
       "III-common": "専門（区分なし）",
       thesis: "卒業論文",
@@ -171,7 +172,7 @@ export function SelfImportScreen({
   const describe = (r: RuleSpec) =>
     r.type === "allRequired"
       ? `表の必修科目すべて`
-      : r.type === "courses"
+      : r.type === "courses" || r.type === "count"
         ? r.courses.join("・")
         : [
             r.sections?.length

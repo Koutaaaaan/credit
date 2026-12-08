@@ -151,7 +151,7 @@ export function draftSelfSpec(
     })
     .filter((r) => {
       const ok =
-        r.type === "courses"
+        r.type === "courses" || r.type === "count"
           ? r.courses.every((n) => names.has(nameKey(n)))
           : r.type === "allRequired"
             ? true

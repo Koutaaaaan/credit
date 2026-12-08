@@ -22,6 +22,7 @@ const GROUP_LABEL: Record<string, string> = {
   I: "第Ⅰ群",
   "II-a": "第Ⅱ群",
   "II-b": "第Ⅱ群",
+  "II-c": "第Ⅱ群",
   III: "第Ⅲ群",
   other: "その他",
 };
@@ -47,9 +48,11 @@ export function exportCourseTableCsv(
           ? "a"
           : x.group === "II-b"
             ? "b"
-            : /^III-[A-Z]$/.test(section)
-              ? section.slice(4)
-              : "";
+            : x.group === "II-c"
+              ? "c"
+              : /^III-[A-Z]$/.test(section)
+                ? section.slice(4)
+                : "";
     lines.push(
       [
         x.name,
@@ -149,9 +152,9 @@ export function readCourseTableCsv(text: string) {
           ? `${area})`
           : fail(`第Ⅰ群の区分「${area}」は a・b・c・d のどれかにしてください`)
         : g === "第Ⅱ群"
-          ? /^[ab]$/.test(area)
+          ? /^[abc]$/.test(area)
             ? `${area})`
-            : fail(`第Ⅱ群の区分「${area}」は a・b のどちらかにしてください`)
+            : fail(`第Ⅱ群の区分「${area}」は a・b・c のどれかにしてください`)
           : g === "第Ⅲ群"
             ? area === ""
               ? ""

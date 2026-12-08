@@ -23,7 +23,11 @@ import {
 import { TopBar } from "./TopBar";
 import { sectionLabel } from "../data/registry";
 import { reportUrl } from "../data/report";
-import { explainLimits, explainRules } from "../domain/explain";
+import {
+  explainLimits,
+  explainRules,
+  thesisEntryNames,
+} from "../domain/explain";
 
 const GPA_SOURCE =
   "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/gpa_2024.pdf";
@@ -64,6 +68,100 @@ const CATEGORIES = [
 // (2026年度は外国語科目 → 言語コミュニケーション科目); the list above is the usual one.
 const ownName = (s: string, r: Rule | undefined, usual: string) =>
   r && /^I{1,2}-[a-d]$/.test(s) ? r.label : usual;
+
+// The 区分 listed under 足りない単位: the 区分 the graduation rules count
+// (a whole 区分, or its 必修/選択必修; not named courses), widest first, never
+// two that share a 区分. A 区分 whose conditions are only 必修/選択必修
+// (先進工学部の第Ⅱ群) is listed too. 情報学部 keeps its usual names
+// (CATEGORIES); other faculties use their rules' names.
+export function shortCategories(c: Curriculum, results: Rule[]) {
+  const known = new Map<string, readonly [string, string]>(
+    CATEGORIES.map(([s, group, name]) => [s, [group, name]]),
+  );
+  const sectionsOf = (r: Rule) =>
+    r.expression.type === "credits" &&
+    r.expression.selector.sections &&
+    Object.keys(r.expression.selector).every((k) =>
+      ["sections", "kinds"].includes(k),
+    )
+      ? r.expression.selector.sections
+      : undefined;
+  const pure = (r: Rule) =>
+    r.expression.type === "credits" && !r.expression.selector.kinds;
+  // One rule per set of 区分: the whole-区分 rule when there is one.
+  const bySections = new Map<string, Rule>();
+  for (const r of results) {
+    if (!sectionsOf(r) || isTotal(r)) continue;
+    const key = [...sectionsOf(r)!].sort().join();
+    const had = bySections.get(key);
+    if (!had || (!pure(had) && pure(r))) bySections.set(key, r);
+  }
+  const candidates = [...bySections.values()];
+  const within = (a: string[], b: string[]) => a.every((x) => b.includes(x));
+  const widest = (list: Rule[]) =>
+    list.filter(
+      (r) =>
+        !list.some(
+          (o) =>
+            o !== r &&
+            within(sectionsOf(r)!, sectionsOf(o)!) &&
+            sectionsOf(o)!.length > sectionsOf(r)!.length,
+        ),
+    );
+  // Whole-区分 rules first; a 必修/選択必修 rule only for 区分 none of them
+  // covers (else 「必修科目（共通基礎〜専門）」 would swallow them).
+  const chosen: Rule[] = [];
+  for (const r of [
+    ...widest(candidates.filter(pure)),
+    ...widest(candidates.filter((r) => !pure(r))),
+  ])
+    if (
+      !chosen.some((o) =>
+        sectionsOf(o)!.some((x) => sectionsOf(r)!.includes(x)),
+      )
+    )
+      chosen.push(r);
+  const groupOf = (sections: string[]) => {
+    const groups = [
+      ...new Set(
+        sections.map((x) =>
+          x.startsWith("III") || x === "thesis"
+            ? "第III群"
+            : x.startsWith("II")
+              ? "第II群"
+              : "第I群",
+        ),
+      ),
+    ];
+    return groups.join("＋");
+  };
+  // 第I群 a)〜d), 第II群 a)〜c), 第III群, 卒業論文.
+  const order = (r: Rule) =>
+    Math.min(
+      ...sectionsOf(r)!.map((x) =>
+        x === "thesis"
+          ? 99
+          : x.startsWith("III")
+            ? 50
+            : x.startsWith("II")
+              ? 10 + x.charCodeAt(3) - 96
+              : x.charCodeAt(2) - 96,
+      ),
+    );
+  chosen.sort((a, b) => order(a) - order(b));
+  return chosen.map((r) => {
+    const s = suffix(c, r);
+    const usual = known.get(s);
+    return {
+      r,
+      sections: sectionsOf(r)!,
+      group: usual?.[0] ?? groupOf(sectionsOf(r)!),
+      name: usual
+        ? ownName(s, r, usual[1])
+        : r.label.replace(/の(必修|選択必修)$/, ""),
+    };
+  });
+}
 
 interface Detail {
   label: string;
@@ -145,6 +243,7 @@ export function ResultScreen({
   onEdit: () => void;
 }) {
   const entered = useEntered();
+  const entryNames = thesisEntryNames(c);
   const [hover, setHover] = useState(false);
   const [tab, setTab] = useState<Tab>("grad");
   const [open, setOpen] = useState<Record<string, boolean>>({});
@@ -171,14 +270,12 @@ export function ResultScreen({
   const thesisU = planned.earned - projected.earned;
   // 不足 = what is still missing once 履修中 and the 卒論 are passed.
   const need = combinedShortfall(c, planned.results);
-  const shorts = CATEGORIES.flatMap(([s, group, name]) => {
-    const r = result.results.find((x) => suffix(c, x) === s);
-    if (r?.expression.type !== "credits") return [];
-    const short = shortfallWithin(c, planned.results, r.expression.selector);
-    return short > 0
-      ? [{ id: r.id, group, name: ownName(s, r, name), short }]
-      : [];
-  });
+  const shorts = shortCategories(c, result.results).flatMap(
+    ({ r, sections, group, name }) => {
+      const short = shortfallWithin(c, planned.results, { sections });
+      return short > 0 ? [{ id: r.id, group, name, short }] : [];
+    },
+  );
   const catShort = shorts.reduce((a, x) => a + x.short, 0);
   const free = Math.max(0, need - catShort);
   const isShort = need > 0;
@@ -368,7 +465,7 @@ export function ResultScreen({
               name: "卒業論文",
               noReq: {
                 earned: sectionCredits(["thesis"]),
-                text: "卒業論文着手条件には含まれません。",
+                text: `${entryNames.full}には含まれません。`,
                 badge: "対象外",
               },
               details: [],
@@ -692,7 +789,7 @@ export function ResultScreen({
                   {entryBadge}
                 </StatusBadge>
                 <span className="pill-text">
-                  <strong>卒業論文着手条件</strong>
+                  <strong>{entryNames.full}</strong>
                   <small>{entryText}</small>
                 </span>
                 <a href="#requirements" onClick={showThesis}>
@@ -799,7 +896,8 @@ export function ResultScreen({
                   <div className="bar-labels">
                     {entryGoal != null && goal > 0 && (
                       <span style={{ left: at(entryGoal) }}>
-                        卒論着手 <span className="num">{t(entryGoal)}</span>
+                        {entryNames.short}{" "}
+                        <span className="num">{t(entryGoal)}</span>
                       </span>
                     )}
                     <span className="end num" style={{ left: at(goal) }}>
@@ -886,7 +984,10 @@ export function ResultScreen({
                 <Tabs
                   items={[
                     { value: "grad" as Tab, label: "卒業条件" },
-                    { value: "thesis" as Tab, label: "卒論着手条件" },
+                    {
+                      value: "thesis" as Tab,
+                      label: `${entryNames.short}条件`,
+                    },
                   ]}
                   value={tab}
                   onChange={setTab}
@@ -897,7 +998,7 @@ export function ResultScreen({
           <p className="muted req-lead">
             {!onThesisTab
               ? `卒業条件（総取得単位${t(goal)}単位以上）に対する各区分の状況です。`
-              : `卒業論文着手条件（総取得単位${entryGoal ? t(entryGoal) : ""}単位以上）に対する各区分の状況です。`}
+              : `${entryNames.full}（総取得単位${entryGoal ? t(entryGoal) : ""}単位以上）に対する各区分の状況です。`}
             行をクリックすると、条件の内訳と対象の科目を確認できます。
           </p>
           <div className="groups">
@@ -987,7 +1088,7 @@ export function ResultScreen({
             <div className="row-between wrap">
               <h3>必修・選択必修の充足状況</h3>
               <span className="muted">
-                {!onThesisTab ? "卒業条件" : "卒業論文着手条件"}の基準
+                {!onThesisTab ? "卒業条件" : entryNames.full}の基準
               </span>
             </div>
             <div className="mandatory-grid">
@@ -1118,7 +1219,7 @@ function HowJudged({ c, department }: { c: Curriculum; department: string }) {
             <div className="how-row how-head" role="row">
               <span role="columnheader">条件</span>
               <span role="columnheader">卒業</span>
-              <span role="columnheader">卒論着手</span>
+              <span role="columnheader">{thesisEntryNames(c).short}</span>
               {hasProgression && <span role="columnheader">3年次履修</span>}
               <span role="columnheader">数える科目</span>
               {report() && <span />}
