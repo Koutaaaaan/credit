@@ -38,6 +38,9 @@ type Tab = "grad" | "thesis";
 const COURSE_LIMIT = 9;
 
 const num = (u: number) => Number(creditText(u));
+// A rule's earned/required as shown: credits (×100) or, for 「○科目以上」, courses.
+const amount = (r: Pick<Rule, "metric">, u: number) =>
+  r.metric === "courses" ? u : num(u);
 // Engine status → design status. Within 4 credits of a goal reads as あと少し.
 const statusOf = (r: Pick<Rule, "status" | "missing">): Status =>
   r.status === "met"
@@ -64,6 +67,17 @@ const CATEGORIES = [
   ["II-a", "第II群", "共通基礎科目"],
   ["special", "第II群＋第III群", "専門基礎＋専門科目"],
 ] as const;
+// 群の表示名（建築学部は A群・B群）: "第II群＋第III群" → "B群".
+export const groupLabel = (c: Curriculum, label: string) => {
+  const g = c.groupNames;
+  if (!g) return label;
+  const name: Record<string, string> = {
+    第I群: g.I,
+    第II群: g.II,
+    第III群: g.III,
+  };
+  return [...new Set(label.split("＋").map((x) => name[x] ?? x))].join("＋");
+};
 // 第I群 a)〜c)・第II群 a) take this year's name from the condition table
 // (2026年度は外国語科目 → 言語コミュニケーション科目); the list above is the usual one.
 const ownName = (s: string, r: Rule | undefined, usual: string) =>
@@ -155,10 +169,10 @@ export function shortCategories(c: Curriculum, results: Rule[]) {
     return {
       r,
       sections: sectionsOf(r)!,
-      group: usual?.[0] ?? groupOf(sectionsOf(r)!),
+      group: groupLabel(c, usual?.[0] ?? groupOf(sectionsOf(r)!)),
       name: usual
         ? ownName(s, r, usual[1])
-        : r.label.replace(/の(必修|選択必修)$/, ""),
+        : r.label.replace(/の(必修|選択必修)(（.*）)?$/, ""),
     };
   });
 }
@@ -197,17 +211,29 @@ const ruleDetail = (r: Rule, label = r.label): Detail =>
               ? "要確認"
               : lackText(r),
       }
-    : {
-        label,
-        value: `${creditText(r.earned ?? 0)} / ${creditText(r.required ?? 0)} 単位`,
-        status: statusOf(r),
-        badge:
-          r.status === "met"
-            ? "達成"
-            : r.status === "review"
-              ? "要確認"
-              : lackText(r),
-      };
+    : r.metric === "courses"
+      ? {
+          label,
+          value: `${r.earned ?? 0} / ${r.required ?? 0} 科目`,
+          status: statusOf(r),
+          badge:
+            r.status === "met"
+              ? "達成"
+              : r.status === "review"
+                ? "要確認"
+                : lackText(r),
+        }
+      : {
+          label,
+          value: `${creditText(r.earned ?? 0)} / ${creditText(r.required ?? 0)} 単位`,
+          status: statusOf(r),
+          badge:
+            r.status === "met"
+              ? "達成"
+              : r.status === "review"
+                ? "要確認"
+                : lackText(r),
+        };
 
 export function ResultScreen({
   c,
@@ -244,6 +270,9 @@ export function ResultScreen({
 }) {
   const entered = useEntered();
   const entryNames = thesisEntryNames(c);
+  // 卒業論文 under this faculty's name (建築学部「卒業研究」).
+  const thesisName = c.thesisEntryName ?? "卒業論文";
+  const thesisShort = c.thesisEntryName ?? "卒論";
   const [hover, setHover] = useState(false);
   const [tab, setTab] = useState<Tab>("grad");
   const [open, setOpen] = useState<Record<string, boolean>>({});
@@ -456,13 +485,13 @@ export function ResultScreen({
         !onThesisTab
           ? row(
               "thesis",
-              "卒業論文",
+              thesisName,
               [],
-              "卒業論文は、ほかの区分とは別の卒業要件として判定します。",
+              `${thesisName}は、ほかの区分とは別の卒業要件として判定します。`,
             )
           : {
               key: "thesis-none",
-              name: "卒業論文",
+              name: thesisName,
               noReq: {
                 earned: sectionCredits(["thesis"]),
                 text: `${entryNames.full}には含まれません。`,
@@ -484,6 +513,33 @@ export function ResultScreen({
   ];
   const courseLists = rules.filter((r) => r.expression.type === "allCourses");
   [...mandatoryBoxes, ...courseLists].forEach((r) => used.add(r.id));
+  // A rule counting only 第I群 区分 is listed under 第I群; only 第III群 and the
+  // 卒業論文 (建築学部: all of B群, 専門基礎 included) under 第III群. Other
+  // rules (several 群, named courses) stay under その他.
+  const oneB = !!c.groupNames && c.groupNames.II === c.groupNames.III;
+  const groupIndexOf = (r: (typeof rules)[number]) => {
+    const e = r.expression;
+    if (e.type !== "credits" || e.selector.courseIds) return -1;
+    const s = e.selector.sections;
+    if (!s?.length) return -1;
+    if (s.every((x) => x.startsWith("I-")))
+      return groups.findIndex((g) => g.label === "第I群");
+    if (
+      s.every(
+        (x) =>
+          x.startsWith("III") ||
+          x === "thesis" ||
+          (oneB && x.startsWith("II-")),
+      )
+    )
+      return groups.findIndex((g) => g.label === "第III群");
+    return -1;
+  };
+  for (const r of rules.filter((r) => !used.has(r.id))) {
+    const i = groupIndexOf(r);
+    const x = i >= 0 ? row(suffix(c, r), r.label) : null;
+    if (x) groups[i].rows.push(x);
+  }
   const rest = rules.filter((r) => !used.has(r.id));
   if (rest.length)
     groups.push({
@@ -531,7 +587,7 @@ export function ResultScreen({
   // What the shortfall takes as given, for the lead text.
   const assumptions = [
     nowU > 0 && `履修中の${t(nowU)}単位`,
-    thesisU > 0 && `卒業論文（${t(thesisU)}単位）`,
+    thesisU > 0 && `${thesisName}（${t(thesisU)}単位）`,
   ].filter(Boolean);
   const lead = isShort
     ? (shorts.length
@@ -546,7 +602,7 @@ export function ResultScreen({
     : result.status === "met"
       ? "登録済みの卒業要件（単位数・区分・必修・選択必修）をすべて満たしています。"
       : assumptions.length
-        ? `${[nowU > 0 && `今学期の履修中科目（${t(nowU)}単位）`, thesisU > 0 && `卒業論文（${t(thesisU)}単位）`].filter(Boolean).join("と")}を取得すれば、卒業条件をすべて満たします。`
+        ? `${[nowU > 0 && `今学期の履修中科目（${t(nowU)}単位）`, thesisU > 0 && `${thesisName}（${t(thesisU)}単位）`].filter(Boolean).join("と")}を取得すれば、卒業条件をすべて満たします。`
         : "";
 
   // The bar: passed, 履修中, still missing, then the 卒論 assumed.
@@ -559,7 +615,7 @@ export function ResultScreen({
       : `卒業条件まで、あと${t(need)}単位足りません。`
     : nowU === 0
       ? thesisU > 0
-        ? `卒業論文（${t(thesisU)}単位）を取得すれば、卒業条件を満たします。`
+        ? `${thesisName}（${t(thesisU)}単位）を取得すれば、卒業条件を満たします。`
         : "取得済みの単位で、卒業条件を満たしています。"
       : slack === 0
         ? `履修中の${t(nowU)}単位は、1単位も落とせません。1科目でも落とすと不足になります。`
@@ -634,9 +690,9 @@ export function ResultScreen({
               [
                 nowU > 0
                   ? `履修中の${t(nowU)}単位を取り切る`
-                  : "卒業論文の着手条件を満たす",
+                  : `${thesisName}の着手条件を満たす`,
                 entryGapNow === 0
-                  ? `取得すると卒業論文の着手条件${entryLabel}を満たし、卒論をはじめられます。`
+                  ? `取得すると${thesisName}の着手条件${entryLabel}を満たし、${thesisShort}をはじめられます。`
                   : `${nowU > 0 ? "取得しても" : ""}着手条件まであと${t(entryGapNow)}単位です。来期は${t(entryGapNow)}単位以上の上積みが必要です。`,
               ] as [string, string],
             ]
@@ -667,7 +723,7 @@ export function ResultScreen({
         ...(thesisU > 0
           ? [
               [
-                "卒業論文の着手手続きをする",
+                `${thesisName}の着手手続きをする`,
                 "研究室配属と着手届の時期を、学科の案内で確認してください。",
               ] as [string, string],
             ]
@@ -860,7 +916,7 @@ export function ResultScreen({
                   <div
                     className="seg-bar"
                     role="img"
-                    aria-label={`取得済み${t(earnedU)}単位、履修中${t(nowU)}単位、不足${t(need)}単位、卒業論文${t(thesisU)}単位（卒業条件${t(goal)}単位）`}
+                    aria-label={`取得済み${t(earnedU)}単位、履修中${t(nowU)}単位、不足${t(need)}単位、${thesisName}${t(thesisU)}単位（卒業条件${t(goal)}単位）`}
                   >
                     <div className="seg-track">
                       {(
@@ -910,7 +966,7 @@ export function ResultScreen({
                     [
                       ["earned", "取得済み", earnedU],
                       ["now", "履修中", nowU],
-                      ["thesis", "卒業論文", thesisU],
+                      ["thesis", thesisName, thesisU],
                       ["short", "不足", need],
                     ] as const
                   ).map(([k, label, u]) => (
@@ -1005,9 +1061,9 @@ export function ResultScreen({
             {groups
               .filter((g) => g.rows.length)
               .map((g) => (
-                <div className="group" key={g.label}>
+                <div className="group" key={`${g.label}-${g.name}`}>
                   <div className="group-label">
-                    <span>{g.label}</span>
+                    <span>{groupLabel(c, g.label)}</span>
                     <strong>{g.name}</strong>
                   </div>
                   <div className="rows">
@@ -1016,8 +1072,8 @@ export function ResultScreen({
                         {r.rule ? (
                           <RequirementRow
                             name={r.name}
-                            earned={num(r.rule.earned ?? 0)}
-                            required={num(r.rule.required ?? 0)}
+                            earned={amount(r.rule, r.rule.earned ?? 0)}
+                            required={amount(r.rule, r.rule.required ?? 0)}
                             status={statusOf(r.rule)}
                             lack={lackText(r.rule)}
                             open={!!open[r.key]}

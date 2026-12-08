@@ -1,0 +1,6385 @@
+{
+  "totalRuleId": "kogakuin-2024-architecture-arch-v1-total",
+  "id": "kogakuin-2024-architecture-arch-v1",
+  "university": "kogakuin",
+  "faculty": "architecture",
+  "department": "arch",
+  "entryYear": 2024,
+  "label": "工学院大学・2024年度入学・建築学部建築学科",
+  "version": "1.0.0",
+  "publicationYear": null,
+  "revisionYear": null,
+  "publicationYearNote": "URLの2025は資料の識別用（表題は2024年度入学生用、ファイル名の re は改訂版）。公開・改訂日の公式記載は未確認。",
+  "applicability": "通常の2024年度入学。編入・転学科・特例は別途確認。判定時所属が建築学科であること。",
+  "releaseStatus": "verified",
+  "thesisEntryName": "卒業研究",
+  "groupNames": {
+    "I": "A群",
+    "II": "B群",
+    "III": "B群"
+  },
+  "source": {
+    "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+    "pages": [
+      2,
+      3,
+      4
+    ],
+    "checkedAt": "2026-12-08",
+    "status": "verified",
+    "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+  },
+  "sectionLabels": {
+    "III-A": "専門 b）専門科目"
+  },
+  "courses": [
+    {
+      "id": "kgu-arch-001",
+      "officialCode": null,
+      "name": "建築ロジカルライティングⅠ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-002",
+      "officialCode": null,
+      "name": "美術A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-003",
+      "officialCode": null,
+      "name": "工学院大スタディーズ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-004",
+      "officialCode": null,
+      "name": "建築ロジカルライティングⅡ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-005",
+      "officialCode": null,
+      "name": "美術B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-006",
+      "officialCode": null,
+      "name": "海外総合文化B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-007",
+      "officialCode": null,
+      "name": "スポーツ・身体文化論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-008",
+      "officialCode": null,
+      "name": "スポーツ科学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-009",
+      "officialCode": null,
+      "name": "科学論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-010",
+      "officialCode": null,
+      "name": "科学論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-011",
+      "officialCode": null,
+      "name": "環境経済学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-012",
+      "officialCode": null,
+      "name": "技術者を志す私たちの総合文化プロジェクト",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-013",
+      "officialCode": null,
+      "name": "教育学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-014",
+      "officialCode": null,
+      "name": "教育学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-015",
+      "officialCode": null,
+      "name": "経営学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-016",
+      "officialCode": null,
+      "name": "経営学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-017",
+      "officialCode": null,
+      "name": "経済学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-018",
+      "officialCode": null,
+      "name": "経済学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-019",
+      "officialCode": null,
+      "name": "芸術学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-020",
+      "officialCode": null,
+      "name": "芸術学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-021",
+      "officialCode": null,
+      "name": "現代文化論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-022",
+      "officialCode": null,
+      "name": "現代文化論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-023",
+      "officialCode": null,
+      "name": "国際関係論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-024",
+      "officialCode": null,
+      "name": "国際関係論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-025",
+      "officialCode": null,
+      "name": "社会学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-026",
+      "officialCode": null,
+      "name": "社会学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-027",
+      "officialCode": null,
+      "name": "社会思想A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-028",
+      "officialCode": null,
+      "name": "社会思想B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-029",
+      "officialCode": null,
+      "name": "宗教学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-030",
+      "officialCode": null,
+      "name": "宗教学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-031",
+      "officialCode": null,
+      "name": "心理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-032",
+      "officialCode": null,
+      "name": "心理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-033",
+      "officialCode": null,
+      "name": "身体健康学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-034",
+      "officialCode": null,
+      "name": "政治学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-035",
+      "officialCode": null,
+      "name": "政治学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-036",
+      "officialCode": null,
+      "name": "哲学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-037",
+      "officialCode": null,
+      "name": "哲学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-038",
+      "officialCode": null,
+      "name": "日本国憲法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-039",
+      "officialCode": null,
+      "name": "文学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-040",
+      "officialCode": null,
+      "name": "文学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-041",
+      "officialCode": null,
+      "name": "法学A(日本国憲法1単位を含む)",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-042",
+      "officialCode": null,
+      "name": "法学B(日本国憲法1単位を含む)",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-043",
+      "officialCode": null,
+      "name": "倫理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-044",
+      "officialCode": null,
+      "name": "倫理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-045",
+      "officialCode": null,
+      "name": "歴史学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-046",
+      "officialCode": null,
+      "name": "歴史学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-047",
+      "officialCode": null,
+      "name": "論理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-048",
+      "officialCode": null,
+      "name": "論理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-049",
+      "officialCode": null,
+      "name": "海外総合文化C",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-050",
+      "officialCode": null,
+      "name": "基礎数学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-051",
+      "officialCode": null,
+      "name": "情報処理入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-052",
+      "officialCode": null,
+      "name": "微分積分Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-053",
+      "officialCode": null,
+      "name": "化学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-054",
+      "officialCode": null,
+      "name": "物理学概論Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-055",
+      "officialCode": null,
+      "name": "微分積分Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-056",
+      "officialCode": null,
+      "name": "化学研究法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-057",
+      "officialCode": null,
+      "name": "生物学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-058",
+      "officialCode": null,
+      "name": "物理学概論Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-059",
+      "officialCode": null,
+      "name": "AIとデータサイエンス",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-060",
+      "officialCode": null,
+      "name": "建築情報処理基礎",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-061",
+      "officialCode": null,
+      "name": "現代の化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-062",
+      "officialCode": null,
+      "name": "現代の物理学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-063",
+      "officialCode": null,
+      "name": "Basic Communication I",
+      "aliases": [
+        "Basic Com.I"
+      ],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-064",
+      "officialCode": null,
+      "name": "Basic English I",
+      "aliases": [
+        "Basic Eng.I"
+      ],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-065",
+      "officialCode": null,
+      "name": "Basic Communication II",
+      "aliases": [
+        "Basic Com.II"
+      ],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-066",
+      "officialCode": null,
+      "name": "Basic English II",
+      "aliases": [
+        "Basic Eng.II"
+      ],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-067",
+      "officialCode": null,
+      "name": "Basic Academic English I",
+      "aliases": [
+        "Ba.Acad.Eng I"
+      ],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-068",
+      "officialCode": null,
+      "name": "Basic Academic English II",
+      "aliases": [
+        "Ba.Acad.Eng II"
+      ],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-069",
+      "officialCode": null,
+      "name": "English for Intercultural Communication A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-070",
+      "officialCode": null,
+      "name": "English for Global Communication A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-071",
+      "officialCode": null,
+      "name": "English for Global Communication B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-072",
+      "officialCode": null,
+      "name": "Introduction to English for Global Communication I",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-073",
+      "officialCode": null,
+      "name": "Introduction to English for Global CommunicationⅡ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-074",
+      "officialCode": null,
+      "name": "English for Intercultural Communication B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-075",
+      "officialCode": null,
+      "name": "Intensive English Course",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-076",
+      "officialCode": null,
+      "name": "日本語中級Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-077",
+      "officialCode": null,
+      "name": "ドイツ語初級",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-078",
+      "officialCode": null,
+      "name": "フランス語初級",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-079",
+      "officialCode": null,
+      "name": "ロシア語初級",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-080",
+      "officialCode": null,
+      "name": "中国語初級",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-081",
+      "officialCode": null,
+      "name": "中国語中級",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-082",
+      "officialCode": null,
+      "name": "日本語中級Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-083",
+      "officialCode": null,
+      "name": "中国語集中講座A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-084",
+      "officialCode": null,
+      "name": "中国語集中講座B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-085",
+      "officialCode": null,
+      "name": "身体･運動科学演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-086",
+      "officialCode": null,
+      "name": "身体･運動科学演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-087",
+      "officialCode": null,
+      "name": "生涯スポーツ1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-088",
+      "officialCode": null,
+      "name": "生涯スポーツ2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-089",
+      "officialCode": null,
+      "name": "生涯スポーツ3",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-090",
+      "officialCode": null,
+      "name": "インターンシップA",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-091",
+      "officialCode": null,
+      "name": "インターンシップB",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-092",
+      "officialCode": null,
+      "name": "キャリアデザイン",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-093",
+      "officialCode": null,
+      "name": "教育者のための遊びの指導法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-094",
+      "officialCode": null,
+      "name": "事業運営の基礎知識",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-095",
+      "officialCode": null,
+      "name": "中国の社会と文化",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-096",
+      "officialCode": null,
+      "name": "日本経済分析入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-097",
+      "officialCode": null,
+      "name": "医薬工協働（PBL）",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-098",
+      "officialCode": null,
+      "name": "建築構法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-099",
+      "officialCode": null,
+      "name": "構造力学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-100",
+      "officialCode": null,
+      "name": "設備計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-101",
+      "officialCode": null,
+      "name": "基礎設計･図法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-102",
+      "officialCode": null,
+      "name": "環境工学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-103",
+      "officialCode": null,
+      "name": "建築計画Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-104",
+      "officialCode": null,
+      "name": "建築材料",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-105",
+      "officialCode": null,
+      "name": "西洋建築史",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-106",
+      "officialCode": null,
+      "name": "建築設計Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-107",
+      "officialCode": null,
+      "name": "建築入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-108",
+      "officialCode": null,
+      "name": "社会貢献学入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-109",
+      "officialCode": null,
+      "name": "都市デザイン",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-110",
+      "officialCode": null,
+      "name": "まちづくり論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-111",
+      "officialCode": null,
+      "name": "建築デジタル概論・演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-112",
+      "officialCode": null,
+      "name": "構造力学演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-113",
+      "officialCode": null,
+      "name": "環境工学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-114",
+      "officialCode": null,
+      "name": "建築計画Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-115",
+      "officialCode": null,
+      "name": "構造力学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-116",
+      "officialCode": null,
+      "name": "都市計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-117",
+      "officialCode": null,
+      "name": "建築設計Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-118",
+      "officialCode": null,
+      "name": "建築の構造",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-119",
+      "officialCode": null,
+      "name": "建築施工",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-120",
+      "officialCode": null,
+      "name": "建築法規",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-121",
+      "officialCode": null,
+      "name": "日本建築史",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-122",
+      "officialCode": null,
+      "name": "建築設計Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-123",
+      "officialCode": null,
+      "name": "環境基礎実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-124",
+      "officialCode": null,
+      "name": "構造基礎実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-125",
+      "officialCode": null,
+      "name": "材料実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-126",
+      "officialCode": null,
+      "name": "測量実習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-127",
+      "officialCode": null,
+      "name": "建築・都市の安全",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-128",
+      "officialCode": null,
+      "name": "建築概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-129",
+      "officialCode": null,
+      "name": "構造力学演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-130",
+      "officialCode": null,
+      "name": "建築演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-131",
+      "officialCode": null,
+      "name": "建築技術者の倫理",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-132",
+      "officialCode": null,
+      "name": "建築実務特別講義",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-133",
+      "officialCode": null,
+      "name": "English Communication Skills for Architects I",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-134",
+      "officialCode": null,
+      "name": "イギリス留学準備英語",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-135",
+      "officialCode": null,
+      "name": "建築情報処理Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-136",
+      "officialCode": null,
+      "name": "建築企画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-137",
+      "officialCode": null,
+      "name": "イギリス留学まちづくり調査法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-138",
+      "officialCode": null,
+      "name": "イギリス留学建築デザインA",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-139",
+      "officialCode": null,
+      "name": "イギリス留学建築デザインB",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-140",
+      "officialCode": null,
+      "name": "イギリス留学建築計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-141",
+      "officialCode": null,
+      "name": "English Communication Skills for Architects II",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-142",
+      "officialCode": null,
+      "name": "建築･まちづくり演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-143",
+      "officialCode": null,
+      "name": "建築セミナー",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-144",
+      "officialCode": null,
+      "name": "建築情報処理Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-145",
+      "officialCode": null,
+      "name": "学外研修",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-146",
+      "officialCode": null,
+      "name": "卒業研究",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-147",
+      "officialCode": null,
+      "name": "English Communication Skills for Architects III",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-148",
+      "officialCode": null,
+      "name": "建築総合演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-149",
+      "officialCode": null,
+      "name": "English Communication Skills for Architects IV",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-150",
+      "officialCode": null,
+      "name": "医療施設計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-151",
+      "officialCode": null,
+      "name": "建築プロセス論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-152",
+      "officialCode": null,
+      "name": "地域施設計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-153",
+      "officialCode": null,
+      "name": "構造解析",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-154",
+      "officialCode": null,
+      "name": "構造設計",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-155",
+      "officialCode": null,
+      "name": "鋼構造",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-156",
+      "officialCode": null,
+      "name": "鉄筋コンクリート構造",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-157",
+      "officialCode": null,
+      "name": "木質構造",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-158",
+      "officialCode": null,
+      "name": "構造デザイン",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-159",
+      "officialCode": null,
+      "name": "地盤･基礎工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-160",
+      "officialCode": null,
+      "name": "建築プロジェクトマネジメント",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-161",
+      "officialCode": null,
+      "name": "構造材料施工",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-162",
+      "officialCode": null,
+      "name": "内外装材料施工",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-163",
+      "officialCode": null,
+      "name": "ファシリティマネジメント",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-164",
+      "officialCode": null,
+      "name": "生産設計",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-165",
+      "officialCode": null,
+      "name": "3DCAD･BIM演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-166",
+      "officialCode": null,
+      "name": "建築経済",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-167",
+      "officialCode": null,
+      "name": "空気調和設備",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-168",
+      "officialCode": null,
+      "name": "建築設備工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-169",
+      "officialCode": null,
+      "name": "給排水衛生設備",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-170",
+      "officialCode": null,
+      "name": "建築環境エネルギーシステム",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-171",
+      "officialCode": null,
+      "name": "環境･設備設計",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-172",
+      "officialCode": null,
+      "name": "電気･情報システム",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-173",
+      "officialCode": null,
+      "name": "環境実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-174",
+      "officialCode": null,
+      "name": "線形代数学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-175",
+      "officialCode": null,
+      "name": "線形代数学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-176",
+      "officialCode": null,
+      "name": "建築幾何学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-177",
+      "officialCode": null,
+      "name": "微分方程式論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-178",
+      "officialCode": null,
+      "name": "建築幾何学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-179",
+      "officialCode": null,
+      "name": "建築代数学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-180",
+      "officialCode": null,
+      "name": "建築統計学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-181",
+      "officialCode": null,
+      "name": "応用解析学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-182",
+      "officialCode": null,
+      "name": "建築ベクトル解析",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-183",
+      "officialCode": null,
+      "name": "複素関数論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "kgu-arch-184",
+      "officialCode": null,
+      "name": "建築職業指導",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "arch",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    },
+    {
+      "id": "external:kgu-urban-150",
+      "officialCode": null,
+      "name": "現代まちづくり論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-151",
+      "officialCode": null,
+      "name": "都市空間調査法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-152",
+      "officialCode": null,
+      "name": "まちづくり経済学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-153",
+      "officialCode": null,
+      "name": "都市交通計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-154",
+      "officialCode": null,
+      "name": "ランドスケープデザイン",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-155",
+      "officialCode": null,
+      "name": "環境植栽学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-156",
+      "officialCode": null,
+      "name": "都市空間デザイン論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-157",
+      "officialCode": null,
+      "name": "都市環境デザイン史",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-158",
+      "officialCode": null,
+      "name": "緑地環境計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-159",
+      "officialCode": null,
+      "name": "環境生態学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-160",
+      "officialCode": null,
+      "name": "地域の安全",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-161",
+      "officialCode": null,
+      "name": "地震・複合災害工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-162",
+      "officialCode": null,
+      "name": "建築の安全",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-163",
+      "officialCode": null,
+      "name": "災害復興論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-164",
+      "officialCode": null,
+      "name": "建築環境計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-165",
+      "officialCode": null,
+      "name": "地域住環境計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-166",
+      "officialCode": null,
+      "name": "環境評価法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-167",
+      "officialCode": null,
+      "name": "建築音響",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-urban-168",
+      "officialCode": null,
+      "name": "都市設備",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "urban",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch2re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "035e046f009204d9ff938d793a4bc69f7debd89430bade231373e16cb2fc6c0b"
+      }
+    },
+    {
+      "id": "external:kgu-design-150",
+      "officialCode": null,
+      "name": "建築意匠論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-151",
+      "officialCode": null,
+      "name": "建築ディテール",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-152",
+      "officialCode": null,
+      "name": "建築デザイン手法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-153",
+      "officialCode": null,
+      "name": "現代建築論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-154",
+      "officialCode": null,
+      "name": "インテリアデザイン論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-155",
+      "officialCode": null,
+      "name": "住宅インテリア",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-156",
+      "officialCode": null,
+      "name": "商業インテリア",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-157",
+      "officialCode": null,
+      "name": "ケアと住環境",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-158",
+      "officialCode": null,
+      "name": "福祉施設計画",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-159",
+      "officialCode": null,
+      "name": "近代建築史",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-160",
+      "officialCode": null,
+      "name": "建築再生論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-161",
+      "officialCode": null,
+      "name": "建築保全学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    },
+    {
+      "id": "external:kgu-design-162",
+      "officialCode": null,
+      "name": "建築リノベーション",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "architecture",
+      "department": "design",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch4re.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "dcfd4cbaefe14ace5205eece46a5126e9de9e179ed9b209dc2750b9f0a36881b"
+      }
+    }
+  ],
+  "placements": [
+    {
+      "courseId": "kgu-arch-001",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-002",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-003",
+      "credits": "1",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-004",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-005",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-006",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-007",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-008",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-009",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-010",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-011",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-012",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-013",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-014",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-015",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-016",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-017",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-018",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-019",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-020",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-021",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-022",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-023",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-024",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-025",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-026",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-027",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-028",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-029",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-030",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-031",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-032",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-033",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-034",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-035",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-036",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-037",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-038",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-039",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-040",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-041",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-042",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-043",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-044",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-045",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-046",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-047",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-048",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-049",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-050",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-051",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-052",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-053",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-054",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-055",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-056",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-057",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-058",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-059",
+      "credits": "1",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-060",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-061",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-062",
+      "credits": "2",
+      "section": "I-e",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-063",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-064",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-065",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-066",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-067",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-068",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-069",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-070",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-071",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-072",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-073",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-074",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-075",
+      "credits": "2",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-076",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-077",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-078",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-079",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-080",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-081",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-082",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-083",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-084",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-085",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-086",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-087",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-088",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-089",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-090",
+      "credits": "1",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-091",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-092",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-093",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-094",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-095",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-096",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-097",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-098",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-099",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-100",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-101",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-102",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-103",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-104",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-105",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-106",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-107",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-108",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-109",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-110",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-111",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-112",
+      "credits": "1",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-113",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-114",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-115",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-116",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-117",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-118",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-119",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-120",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-121",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-122",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-123",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-124",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-125",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-126",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-127",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-128",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-129",
+      "credits": "1",
+      "section": "II-b",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-130",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-131",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-132",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-133",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-134",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-135",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-136",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-137",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-138",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-139",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-140",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-141",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-142",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-143",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-144",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-145",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-146",
+      "credits": "8",
+      "section": "thesis",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-147",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-148",
+      "credits": "3",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-149",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-150",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-151",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-152",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-153",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-154",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-155",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-156",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-157",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-158",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-159",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-160",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-161",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-162",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-163",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-164",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-165",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-166",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-167",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-168",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-169",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-170",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-171",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-172",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-173",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-174",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-175",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-176",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-177",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-178",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-179",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-180",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-181",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-182",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-183",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-arch-184",
+      "credits": "4",
+      "section": "excluded",
+      "kind": "excluded",
+      "eligible": false,
+      "external": false
+    },
+    {
+      "courseId": "external:kgu-urban-150",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-151",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-152",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-153",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-154",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-155",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-156",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-157",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-158",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-159",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-160",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-161",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-162",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-163",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-164",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-165",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-166",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-167",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-urban-168",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-150",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-151",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-152",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-153",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-154",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-155",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-156",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-157",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-158",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-159",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-160",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-161",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    },
+    {
+      "courseId": "external:kgu-design-162",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "other-department"
+    }
+  ],
+  "equivalences": [],
+  "caps": [
+    {
+      "id": "other-department",
+      "maximum": "16",
+      "selector": {
+        "areas": [
+          "other-department"
+        ]
+      },
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-total",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "算入対象の合計単位（建築学部のA群・B群の科目、注2）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "124",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-a-first",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "総合文化科目の1年次指定選択必修（注1）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "courseIds": [
+            "kgu-arch-001",
+            "kgu-arch-002",
+            "kgu-arch-003",
+            "kgu-arch-004",
+            "kgu-arch-005",
+            "kgu-arch-006"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-e-first",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "自然科学系科目の1年次指定選択必修（注1、2科目以上）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 2,
+        "selector": {
+          "courseIds": [
+            "kgu-arch-050",
+            "kgu-arch-051",
+            "kgu-arch-052",
+            "kgu-arch-053",
+            "kgu-arch-054",
+            "kgu-arch-055"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-e-first-other",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "自然科学系科目の1年次指定選択必修のうち、基礎数学・微分積分Ⅰ・Ⅱ以外（注1：この3科目は合わせて1科目）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 1,
+        "selector": {
+          "courseIds": [
+            "kgu-arch-051",
+            "kgu-arch-053",
+            "kgu-arch-054"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-ae",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "総合文化科目＋自然科学系科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "24",
+        "selector": {
+          "sections": [
+            "I-a",
+            "I-e"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-b",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "外国語科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "I-b"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-b-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "外国語科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-I-c-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "保健体育科目の必修（上限5単位）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-II-b-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "専門基礎科目の必修（1・2年次配当のすべて）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "38",
+        "selector": {
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-B-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "専門基礎＋専門科目の必修（B群、1・2・3年次配当のすべて）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "40",
+        "selector": {
+          "sections": [
+            "II-b",
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-II-b-selective",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "専門基礎科目の選択必修（上限2単位）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-B-elective",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "B群の選択科目（建築学部他学科の3・4年次配当選択科目を16単位まで含む）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "32",
+        "selector": {
+          "sections": [
+            "II-b",
+            "III-A"
+          ],
+          "kinds": [
+            "elective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-thesis",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "graduation",
+      "label": "卒業研究",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "thesis"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-total",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "算入対象の合計単位（建築学部のA群・B群の科目、注2）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "100",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-I-a-first",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "総合文化科目の1年次指定選択必修（注1）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "4",
+        "selector": {
+          "courseIds": [
+            "kgu-arch-001",
+            "kgu-arch-002",
+            "kgu-arch-003",
+            "kgu-arch-004",
+            "kgu-arch-005",
+            "kgu-arch-006"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-I-e-first",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "自然科学系科目の1年次指定選択必修（注1、2科目以上）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 2,
+        "selector": {
+          "courseIds": [
+            "kgu-arch-050",
+            "kgu-arch-051",
+            "kgu-arch-052",
+            "kgu-arch-053",
+            "kgu-arch-054",
+            "kgu-arch-055"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-I-e-first-other",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "自然科学系科目の1年次指定選択必修のうち、基礎数学・微分積分Ⅰ・Ⅱ以外（注1：この3科目は合わせて1科目）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 1,
+        "selector": {
+          "courseIds": [
+            "kgu-arch-051",
+            "kgu-arch-053",
+            "kgu-arch-054"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-I-b-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "外国語科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-I-c-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "保健体育科目の必修（上限5単位）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-II-b-required",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "専門基礎科目の必修（1・2年次配当のすべて）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "38",
+        "selector": {
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-entry-II-b-selective",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "thesis-entry",
+      "label": "専門基礎科目の選択必修（上限2単位）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "II-b"
+          ],
+          "kinds": [
+            "selective"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-progress-total",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "progression",
+      "label": "算入対象の合計単位（建築学部のA群・B群の科目、注2）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "58",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2024-architecture-arch-v1-progress-B-progress",
+      "curriculumId": "kogakuin-2024-architecture-arch-v1",
+      "entryYear": 2024,
+      "department": "arch",
+      "assessment": "progression",
+      "label": "B群の必修＋選択必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/u53qdr00000037u3-att/2025arch3re.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-08",
+        "status": "verified",
+        "sha256": "c33f8bd11cc88145bcabc4ed17f7e318f6c91899e7154ce440783947b26084eb"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "34",
+        "selector": {
+          "sections": [
+            "II-b",
+            "III-A"
+          ],
+          "kinds": [
+            "required",
+            "selective"
+          ]
+        }
+      }
+    }
+  ],
+  "externalConditions": [
+    "在学期間、学籍、編入・転学科、特例措置は成績PDFだけでは確認できません。",
+    "大学の正式な卒業判定ではありません。公式資料と教務窓口で最終確認してください。"
+  ],
+  "unresolved": [
+    "1年次指定選択必修科目（注1）は、A群a）・b）のうち1年次配当の選択必修科目として読みました（a）：建築ロジカルライティングⅠ・美術A・工学院大スタディーズ・建築ロジカルライティングⅡ・美術B・海外総合文化B、b）：基礎数学・情報処理入門・微分積分Ⅰ・化学概論・物理学概論Ⅰ・微分積分Ⅱ）。",
+    "「それぞれ2科目4単位以上」は、a）は4単位以上（どの科目も2単位以下なので2科目以上になる）、b）は2科目以上として判定しています。基礎数学・微分積分Ⅰ・Ⅱを合わせて1科目と数えるため、b）は「2科目以上」と「この3科目以外から1科目以上」の2つの条件にしています。",
+    "卒業条件の「（1年次指定選択必修科目を含む）」により、1年次指定選択必修は卒業の条件にも入れています。",
+    "専門基礎科目の選択必修の「上限2単位」は判定していません（構造基礎実験・材料実験・環境基礎実験・測量実習からは1科目しか履修できないため）。保健体育科目の「上限5単位」も判定していません（表の保健体育科目は全部で5単位のため）。",
+    "建築学部の他学科の科目は、3・4年次配当の選択科目（自分の学科に同じ名前の科目があるものを除く）を、成績PDFの「他学科」の欄にあればB群の選択科目として最大16単位まで数えます。それ以外の他学科の科目（他の2学科の学生が履修した建築学科の線形代数学Ⅰ・Ⅱ・建築幾何学Ⅰ・Ⅱ・微分方程式論など）は数えていません。注2の「建築学部のA群・B群科目」に入るかは、条件表からは決められませんでした。",
+    "1・2年次（DX）は3学科共通です。学科が決まる前は、進みたい学科を選んで判定してください。",
+    "3年次科目履修条件は2年後期末、卒業研究着手条件は3年後期末に判定され、満たせない場合は各年度の前期末・後期末に判定されます。判定時期の条件はこの形では表せません。",
+    "建築学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。"
+  ],
+  "excludedExternal": []
+}

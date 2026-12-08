@@ -72,6 +72,11 @@ export const curriculumSchema = z.object({
   // What the 卒論着手 column starts when it is not the 卒業論文 (機械理工学科:
   // 創造工学セミナーⅡ).
   thesisEntryName: z.string().optional(),
+  // 群の表示名が「第Ⅰ群・第Ⅱ群・第Ⅲ群」でない学部（建築学部の A群・B群）。
+  groupNames: z
+    .object({ I: z.string(), II: z.string(), III: z.string() })
+    .strict()
+    .optional(),
   source: sourceSchema,
   // Display names of this department's sections (e.g. III-A = 専門 経営情報)
   // where they differ from the shared defaults in registry.ts.

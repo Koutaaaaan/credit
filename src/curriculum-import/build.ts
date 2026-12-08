@@ -20,11 +20,15 @@ export interface DepartmentTable {
   pages: { page: number; rows: TableRow[] }[];
 }
 
-// 【第Ⅱ群】専門共通科目 + b）専門基礎科目 → II-b
+// 【第Ⅱ群】専門共通科目 + b）専門基礎科目 → II-b. 建築学部: 【Ａ群】総合教育科目
+// → I, 【Ｂ群】専門科目 a）専門基礎科目 → II-b, b）専門科目 → III (its cell
+// text interleaves, 「建b築）構専造門科…」, so: B群 not a）専門基礎).
 function groupOf(group: string, section: string) {
   const g = group.normalize("NFKC");
   const s = section.normalize("NFKC");
-  if (/第I群/.test(g)) return "I";
+  if (/第I群/.test(g) || /^【?A群】?総合教育/.test(g)) return "I";
+  if (/^【?B群】?専門科目/.test(g))
+    return /a\)専門基礎/.test(s) ? "II-b" : /b/.test(s) ? "III" : "";
   if (/第II群/.test(g))
     return /c\)/.test(s)
       ? "II-c"
@@ -40,10 +44,13 @@ function groupOf(group: string, section: string) {
 
 // 第Ⅰ群 a)〜d): the 区分 cell starts with its letter. The 外国語 cell holds
 // sub-labels whose text interleaves ("コミュニケーション科目b応）用外英国語語…"),
-// so take the first a〜d anywhere in it.
-function firstGroupSection(section: string) {
-  const letter = section.normalize("NFKC").match(/[a-d]/)?.[0];
-  return letter ? `I-${letter}` : "";
+// so take the first a〜e anywhere in it. A faculty whose letters mean other
+// 区分 (建築学部 A群) maps them with spec.firstGroupSections.
+function firstGroupSection(section: string, spec: ImportSpec) {
+  const letter = section.normalize("NFKC").match(/[a-e]/)?.[0];
+  if (!letter) return "";
+  if (spec.firstGroupSections) return spec.firstGroupSections[letter] ?? "";
+  return letter === "e" ? "" : `I-${letter}`;
 }
 
 // 第Ⅲ群 区分 written as text ("columns" table): by the thirdGroup's `match`
@@ -97,7 +104,7 @@ export function buildCourseMaster(
         }
         const section =
           group === "I"
-            ? firstGroupSection(r.section)
+            ? firstGroupSection(r.section, spec)
             : group === "III" && r.layout !== "ruled"
               ? thirdGroupSection(text, d)
               : "";
@@ -237,7 +244,7 @@ export function buildCurriculum(
   // or split by the first course of each 区分 in table order ("ruled" layout).
   const third = rows.filter((x) => x.group === "III");
   const isThesis = (x: (typeof rows)[number]) =>
-    /^卒業論文(\(PBL\))?$/.test(nameKey(x.name));
+    /^(卒業論文(\(PBL\))?|卒業研究)$/.test(nameKey(x.name));
   const fromText = third.some((x) => x.section || x.sectionText);
   const starts = fromText
     ? []
@@ -357,6 +364,7 @@ export function buildCurriculum(
     "I-b",
     "I-c",
     "I-d",
+    "I-e",
     "II-a",
     "II-c",
     "thesis",
@@ -544,6 +552,7 @@ export function buildCurriculum(
     ...(spec.aiRead ? { automatic: true } : {}),
     ...(track.info ? { track: track.info } : {}),
     ...(d.thesisEntryName ? { thesisEntryName: d.thesisEntryName } : {}),
+    ...(spec.groupNames ? { groupNames: spec.groupNames } : {}),
     source: source([...courseTablePages, rulePage]),
     sectionLabels: Object.fromEntries(
       d.thirdGroup.map((a) => [
