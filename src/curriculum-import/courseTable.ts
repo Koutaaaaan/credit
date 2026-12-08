@@ -327,9 +327,10 @@ function readColumnTable(items: Item[]): TableRow[] {
       cell[k] = (cell[k] ?? "") + i.s;
     }
     // Two columns can come as one text (工学部 2026): 「1 必修」 (配当学年 and
-    // 選必種別), and 「2 教職」 or a bare 「2」 under 教職 (単位数, whose header
-    // is narrow next to 教職).
-    const yearKind = cell["選必種別"]?.match(/^(\d+)\s+(\S+)$/);
+    // 選必種別; 建築学部 2026 prints the 「1」 apart but right next to 「必修」, so
+    // it lands in the same cell as 「1必修」), and 「2 教職」 or a bare 「2」
+    // under 教職 (単位数, whose header is narrow next to 教職).
+    const yearKind = cell["選必種別"]?.match(/^(\d+)\s*(\D\S*)$/);
     if (yearKind && !cell["配当学年"]) {
       cell["配当学年"] = yearKind[1];
       cell["選必種別"] = yearKind[2];
