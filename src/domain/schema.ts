@@ -69,6 +69,9 @@ export const curriculumSchema = z.object({
   automatic: z.boolean().optional(),
   // A department's コース with its own conditions (機械工学科 エコエネルギーコース).
   track: z.object({ id: z.string(), label: z.string() }).optional(),
+  // What the 卒論着手 column starts when it is not the 卒業論文 (機械理工学科:
+  // 創造工学セミナーⅡ).
+  thesisEntryName: z.string().optional(),
   source: sourceSchema,
   // Display names of this department's sections (e.g. III-A = 専門 経営情報)
   // where they differ from the shared defaults in registry.ts.

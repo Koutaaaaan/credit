@@ -26,7 +26,13 @@ function groupOf(group: string, section: string) {
   const s = section.normalize("NFKC");
   if (/第I群/.test(g)) return "I";
   if (/第II群/.test(g))
-    return /b\)/.test(s) ? "II-b" : /a\)/.test(s) ? "II-a" : "";
+    return /c\)/.test(s)
+      ? "II-c"
+      : /b\)/.test(s)
+        ? "II-b"
+        : /a\)/.test(s)
+          ? "II-a"
+          : "";
   if (/第III群/.test(g)) return "III";
   if (/その他/.test(g)) return "other";
   return "";
@@ -306,7 +312,7 @@ export function buildCurriculum(
     const section =
       x.group === "I"
         ? (x.section ?? "")
-        : x.group === "II-a" || x.group === "II-b"
+        : x.group === "II-a" || x.group === "II-b" || x.group === "II-c"
           ? x.group
           : x.group === "III"
             ? thirdSection(x)
@@ -352,6 +358,7 @@ export function buildCurriculum(
     "I-c",
     "I-d",
     "II-a",
+    "II-c",
     "thesis",
     "external",
   ]);
@@ -361,6 +368,50 @@ export function buildCurriculum(
       if (!known.has(s)) fail(`区分「${s}」が分かりません`);
       return [s];
     });
+  // Other departments' courses counted as this department's 区分 (化学系特別枠).
+  for (const b of d.borrowed ?? []) {
+    if (!known.has(b.section))
+      fail(`「${b.label}」の区分「${b.section}」が分かりません`);
+    for (const [name, label] of b.courses) {
+      const x = master.courses.find(
+        (m) =>
+          nameKey(m.name) === nameKey(name) &&
+          m.department !== dept &&
+          master.departments[m.department]?.label === label &&
+          ["II-b", "III"].includes(m.group),
+      );
+      if (!x) {
+        if (options.singleDepartment) continue;
+        return fail(
+          `「${b.label}」の「${name}」が${label}の第Ⅱ群b・第Ⅲ群にありません`,
+        );
+      }
+      if (courses.some((y) => y.id === `external:${x.id}`)) continue;
+      courses.push({
+        id: `external:${x.id}`,
+        officialCode: null,
+        name: x.name,
+        aliases: x.aliases,
+        university: spec.university.id,
+        faculty: spec.faculty.id,
+        department: x.department,
+        source: {
+          ...master.departments[x.department].source,
+          pages: [x.page],
+          status: "verified",
+        },
+      });
+      placements.push({
+        courseId: `external:${x.id}`,
+        credits: x.credits,
+        section: b.section,
+        kind: "elective",
+        eligible: true,
+        external: true,
+        area: b.id,
+      });
+    }
+  }
   const sum = (ps: typeof placements) =>
     ps.reduce((a, p) => a + Math.round(Number(p.credits) * 100), 0) / 100;
 
@@ -385,6 +436,12 @@ export function buildCurriculum(
         type: "allCourses",
         courseIds: r.courses.map((n) => own(n)),
       };
+    if (r.type === "count")
+      return {
+        type: "count",
+        minimum: Number(cell),
+        selector: { courseIds: r.courses.map((n) => own(n)) },
+      };
     const c = typeof cell === "object" ? cell : { minimum: String(cell) };
     const sections = c.sections ?? r.sections;
     const kinds = c.kinds ?? r.kinds;
@@ -395,7 +452,10 @@ export function buildCurriculum(
       ...(r.courses ? { courseIds: r.courses.map((n) => own(n)) } : {}),
     };
     for (const a of r.areas ?? [])
-      if (!d.crossAreas.some((x) => x.id === a))
+      if (
+        !d.crossAreas.some((x) => x.id === a) &&
+        !d.borrowed?.some((x) => x.id === a)
+      )
         fail(`「${r.label}」の areas「${a}」が crossAreas にありません`);
     return { type: "credits", minimum: c.minimum, selector };
   };
@@ -483,6 +543,7 @@ export function buildCurriculum(
     releaseStatus: "verified",
     ...(spec.aiRead ? { automatic: true } : {}),
     ...(track.info ? { track: track.info } : {}),
+    ...(d.thesisEntryName ? { thesisEntryName: d.thesisEntryName } : {}),
     source: source([...courseTablePages, rulePage]),
     sectionLabels: Object.fromEntries(
       d.thirdGroup.map((a) => [
@@ -493,16 +554,41 @@ export function buildCurriculum(
     courses,
     placements,
     equivalences,
-    caps: spec.facultyQuota
-      ? [
-          {
-            id: `other-department-${spec.facultyQuota}`,
-            maximum: spec.facultyQuota,
-            selector: { external: true },
-            source: source([rulePage]),
-          },
-        ]
-      : [],
+    caps: [
+      ...(spec.facultyQuota
+        ? [
+            {
+              id: `other-department-${spec.facultyQuota}`,
+              maximum: spec.facultyQuota,
+              selector: { external: true },
+              source: source([rulePage]),
+            },
+          ]
+        : []),
+      // A 区分 cap that already holds the borrowed courses (「化学系特別枠を
+      // 含め、最大8単位」) makes their own cap redundant (caps may not overlap).
+      ...(d.borrowed ?? [])
+        .filter(
+          (b) =>
+            !d.caps?.some(
+              (x) =>
+                x.sections.includes(b.section) &&
+                Number(x.maximum) <= Number(b.maximum),
+            ),
+        )
+        .map((b) => ({
+          id: b.id,
+          maximum: b.maximum,
+          selector: { areas: [b.id] },
+          source: source([rulePage]),
+        })),
+      ...(d.caps ?? []).map((x) => ({
+        id: x.id,
+        maximum: x.maximum,
+        selector: { sections: expand(x.sections) },
+        source: source([rulePage]),
+      })),
+    ],
     rules,
     externalConditions: spec.externalConditions,
     unresolved: d.unresolved,

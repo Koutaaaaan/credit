@@ -62,10 +62,24 @@ const coursesRuleSchema = z
     progression: z.boolean().optional(),
   })
   .strict();
+// 「…4科目中3科目以上」: how many of the named courses must be earned.
+const countCell = z.string().regex(/^\d+$/);
+const countRuleSchema = z
+  .object({
+    id: z.string(),
+    type: z.literal("count"),
+    label: z.string(),
+    courses: z.array(z.string()).min(1),
+    graduation: countCell.optional(),
+    thesisEntry: countCell.optional(),
+    progression: countCell.optional(),
+  })
+  .strict();
 const ruleSchema = z.union([
   creditsRuleSchema,
   allRequiredRuleSchema,
   coursesRuleSchema,
+  countRuleSchema,
 ]);
 export type RuleSpec = z.infer<typeof ruleSchema>;
 
@@ -129,10 +143,42 @@ const departmentSchema = z
         })
         .strict(),
     ),
+    // Other departments' courses this department counts as its own 区分
+    // (先進工学部の化学系特別枠), up to `maximum` credits:
+    // [course name, offering department label].
+    borrowed: z
+      .array(
+        z
+          .object({
+            id: z.string().regex(/^[a-z0-9-]+$/),
+            label: z.string(),
+            section: z.string(),
+            maximum: decimal,
+            courses: z.array(z.tuple([z.string(), z.string()])).min(1),
+          })
+          .strict(),
+      )
+      .optional(),
+    // 「B群は8単位まで算入できる」: the most credits these 区分 count, in every
+    // condition (borrowed courses placed there included).
+    caps: z
+      .array(
+        z
+          .object({
+            id: z.string().regex(/^[a-z0-9-]+$/),
+            sections: z.array(z.string()).min(1),
+            maximum: decimal,
+          })
+          .strict(),
+      )
+      .optional(),
     // p4 注1: [course name, offering department label] never counted in the 学部枠.
     excludedSimilar: z.array(z.tuple([z.string(), z.string()])),
     rules: z.array(ruleSchema),
     unresolved: z.array(z.string()),
+    // 条件表の2つ目の列が卒業論文の着手でないとき、着手するもの
+    // （機械理工学科「創造工学セミナーⅡ」）.
+    thesisEntryName: z.string().optional(),
     // コース (機械工学科のエコエネルギー／メカノデザイン など): one curriculum
     // each. A track's thirdGroup and thirdGroupCommonFirst replace the
     // department's; its rules and unresolved are added to the department's.

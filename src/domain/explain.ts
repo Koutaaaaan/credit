@@ -93,6 +93,13 @@ function sectionNames(
   return (section: string) => own.get(section) ?? sectionLabel(section);
 }
 
+// The 卒論着手 condition's name: 卒業論文, or what the curriculum starts
+// instead (機械理工学科「創造工学セミナーⅡ」).
+export const thesisEntryNames = (c: Pick<Curriculum, "thesisEntryName">) => ({
+  full: `${c.thesisEntryName ?? "卒業論文"}着手条件`,
+  short: `${c.thesisEntryName ?? "卒論"}着手`,
+});
+
 export function explainRules(
   c: Curriculum,
   usualLabel: (section: string) => string,
@@ -115,7 +122,7 @@ export function explainRules(
       row.thesisEntry = minimum(r.expression);
       if (row.graduation === undefined) row.counts = text;
       else if (text !== row.counts)
-        row.counts = `卒業は ${row.counts}／卒論着手は ${text}`;
+        row.counts = `卒業は ${row.counts}／${thesisEntryNames(c).short}は ${text}`;
     }
     rows.set(key, row);
   }
@@ -131,6 +138,21 @@ export function explainLimits(c: Curriculum) {
       out.push(
         `他学科の第Ⅱ群b・第Ⅲ群の科目（学部枠）は、最大${Number(cap.maximum)}単位まで選択科目として数えます。`,
       );
+  const names = (area: string) =>
+    c.placements.filter(
+      (p) => p.area === area && p.courseId.startsWith("external:"),
+    ).length;
+  for (const cap of c.caps) {
+    const area = cap.selector.areas?.[0];
+    if (area && names(area))
+      out.push(
+        `他学科の指定科目（${names(area)}科目）は、最大${Number(cap.maximum)}単位まで${cap.id === "chemistry" ? "化学系特別枠として" : ""}数えます。`,
+      );
+    else if (cap.selector.sections)
+      out.push(
+        `${cap.selector.sections.join("・")}は、最大${Number(cap.maximum)}単位まで数えます。`,
+      );
+  }
   if (c.excludedExternal.length)
     out.push(
       `学部枠に数えない類似科目：${c.excludedExternal.map((x) => `${x.name}（${x.department}）`).join("、")}`,

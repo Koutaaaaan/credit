@@ -12,7 +12,8 @@ const presets = [
   { number: "A124001", note: "2024年度・機械工学科（コースを選ぶ画面）" },
   { number: "J026001", note: "2026年度・情報通信工学科（AIが読み取り）" },
   { number: "J127001", note: "2027年度（未対応→便覧PDFから取り込み）" },
-  { number: "S124001", note: "先進工学部（まだ対象外）" },
+  { number: "S124001", note: "2024年度・生命化学科（先進工学部）" },
+  { number: "S524001", note: "2024年度・機械理工学科（創造工学セミナーⅡ）" },
 ];
 
 export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {

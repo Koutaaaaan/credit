@@ -86,6 +86,18 @@ export const institution = {
       label: "工学部",
       departments: { "4": { id: "ee", label: "電気電子工学科" } },
     },
+    // 先進工学部（office2023.pdf「学籍番号」）: S1〜S5。SS（大学院接続型）は対象外。
+    S: {
+      id: "advanced",
+      label: "先進工学部",
+      departments: {
+        "1": { id: "bio", label: "生命化学科" },
+        "2": { id: "ac", label: "応用化学科" },
+        "3": { id: "ec", label: "環境化学科" },
+        "4": { id: "ap", label: "応用物理学科" },
+        "5": { id: "mp", label: "機械理工学科" },
+      },
+    },
   },
 };
 export const studentNumberPolicy = {
