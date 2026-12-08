@@ -1103,6 +1103,13 @@ button.short-row:focus-visible {
   font-size: 11px;
   color: var(--sun-700);
 }
+/* 履修中で、落とすと条件が足りなくなる科目 */
+.chip.must {
+  box-shadow: inset 0 0 0 2px var(--status-short-fill);
+}
+.chip.must .chip-name small {
+  color: var(--status-short-fg);
+}
 .chip-credits {
   font-family: var(--font-num);
   font-size: 13px;
