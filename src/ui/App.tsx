@@ -39,8 +39,10 @@ interface Account {
   faculty: string;
   department: string;
   entryYear: number;
-  // JX only: the departments the student can pick from.
+  // JX: the departments the student can pick from; a department with コース:
+  // its コース.
   choices: DepartmentChoice[];
+  choiceKind: "department" | "course";
   // 出席番号401以降（転籍・編入学）.
   transferred: boolean;
   // Entry year without data: what is known from the number, for importing
@@ -100,6 +102,7 @@ export default function App() {
         department: "",
         entryYear: info.entryYear,
         choices: [],
+        choiceKind: "department",
         transferred: parsed.transferred,
         selfImport: info,
       };
@@ -133,6 +136,7 @@ export default function App() {
         : "",
       entryYear: Number(parsed.entryYear),
       choices: parsed.choices,
+      choiceKind: parsed.choiceKind ?? "department",
       transferred: parsed.transferred,
     };
     const saved = parsed.choices.length
@@ -203,6 +207,7 @@ export default function App() {
       faculty={a.faculty}
       entryYear={a.entryYear}
       choices={a.choices}
+      kind={a.choiceKind}
       initial={a.curriculum?.id}
       onDecide={chooseDepartment}
       onChangeAccount={signOut}

@@ -72,6 +72,20 @@ export const institution = {
       // JX: 2年次後期にJ0〜J3へ振り分けられるが記号は変わらない。学科は本人が選ぶ。
       undecided: "X",
     },
+    // 工学部（office2023.pdf「学籍番号」）: 機械工 A1・機械システム工 A2・電気電子工 C4。
+    A: {
+      id: "technology",
+      label: "工学部",
+      departments: {
+        "1": { id: "me", label: "機械工学科" },
+        "2": { id: "ms", label: "機械システム工学科" },
+      },
+    },
+    C: {
+      id: "technology",
+      label: "工学部",
+      departments: { "4": { id: "ee", label: "電気電子工学科" } },
+    },
   },
 };
 export const studentNumberPolicy = {
@@ -115,31 +129,45 @@ export function parseStudentNumber(input: string) {
   const departments = undecided
     ? Object.values(f.departments)
     : [f?.departments[m[2]]].filter((d) => !!d);
-  // Curricula this number can use: one for J0〜J3, every department for JX.
-  const choices = departments.flatMap((d) => {
-    const c = registry.find(
-      (x) =>
-        x.university === institution.id &&
-        x.faculty === f.id &&
-        x.department === d.id &&
-        x.entryYear === year,
-    );
-    return c ? [{ curriculumId: c.id, departmentLabel: d.label }] : [];
-  });
-  const candidate = undecided
+  // Curricula this number can use: one for J0〜J3, every department for JX,
+  // every コース of a department with コース（機械工学科 など）.
+  const found = departments.flatMap((d) =>
+    registry
+      .filter(
+        (x) =>
+          x.university === institution.id &&
+          x.faculty === f.id &&
+          x.department === d.id &&
+          x.entryYear === year,
+      )
+      .map((c) => ({
+        curriculumId: c.id,
+        departmentLabel: c.track ? `${d.label} ${c.track.label}` : d.label,
+      })),
+  );
+  // The student picks: the department (JX) or the コース.
+  const pick = undecided || found.length > 1;
+  const choices = pick ? found : [];
+  const candidate = pick
     ? undefined
-    : registry.find((x) => x.id === choices[0]?.curriculumId);
-  const supported = undecided ? choices.length > 0 : !!candidate;
+    : registry.find((x) => x.id === found[0]?.curriculumId);
+  const supported = found.length > 0;
   // Not supported, but the faculty, entry year and department(s) are known
   // from the number: the student can import the rules from their own handbook
   // PDF and judge for reference (SelfImportScreen).
+  // Not for a department with コース: its rules differ by コース, and the
+  // import reads one rule table.
+  const importable = departments.filter(
+    (d) =>
+      !all.some((x) => x.faculty === f.id && x.department === d.id && x.track),
+  );
   const selfImport =
-    !supported && f && departments.length
+    !supported && f && importable.length
       ? {
           facultyId: f.id,
           facultyLabel: f.label,
           entryYear: year ?? 2000 + Number(m[3]),
-          departments: departments.map((d) => ({ id: d.id, label: d.label })),
+          departments: importable.map((d) => ({ id: d.id, label: d.label })),
         }
       : undefined;
   return {
@@ -149,15 +177,20 @@ export function parseStudentNumber(input: string) {
     // Display labels for auto-filling the form after login; present only when supported.
     entryYear: supported ? String(year) : undefined,
     facultyLabel: supported ? f.label : undefined,
-    departmentLabel: candidate ? choices[0].departmentLabel : undefined,
-    // JX: the department cannot be read from the number; the student picks it.
-    choices: undecided && supported ? choices : [],
+    departmentLabel: candidate ? found[0].departmentLabel : undefined,
+    // JX: the department cannot be read from the number; the student picks
+    // it. A department with コース: the student picks the コース.
+    choices,
+    choiceKind: (undecided ? "department" : "course") as
+      "department" | "course",
     transferred: Number(m[4]) >= studentNumberPolicy.transferFrom,
     selfImport,
     label:
       candidate?.label ??
       (supported
-        ? "学籍番号から学科を判定できません（JX）。振り分けられた学科を選んでください。"
+        ? undecided
+          ? "学籍番号から学科を判定できません（JX）。振り分けられた学科を選んでください。"
+          : "コースによって条件が違います。コースを選んでください。"
         : "対象外です。別年度・別学科のルールへは切り替えません。"),
   };
 }

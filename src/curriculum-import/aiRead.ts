@@ -221,7 +221,7 @@ export function compareDepartments(
       sections: "sections" in r ? [...(r.sections ?? [])].sort() : undefined,
       kinds: "kinds" in r ? [...(r.kinds ?? [])].sort() : undefined,
       areas: "areas" in r ? [...(r.areas ?? [])].sort() : undefined,
-      courses: "courses" in r ? r.courses.map(key).sort() : undefined,
+      courses: "courses" in r ? r.courses?.map(key).sort() : undefined,
       type: r.type ?? "credits",
     });
   const byId = (d: DepartmentSpec) => new Map(d.rules.map((r) => [r.id, r]));

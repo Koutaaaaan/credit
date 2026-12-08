@@ -67,6 +67,8 @@ export const curriculumSchema = z.object({
   // The rules were read from the handbook by Claude and passed the automatic
   // checks, but no person has compared them with the PDF yet.
   automatic: z.boolean().optional(),
+  // A department's コース with its own conditions (機械工学科 エコエネルギーコース).
+  track: z.object({ id: z.string(), label: z.string() }).optional(),
   source: sourceSchema,
   // Display names of this department's sections (e.g. III-A = 専門 経営情報)
   // where they differ from the shared defaults in registry.ts.

@@ -1941,6 +1941,12 @@ label.master-info {
   border-bottom: 1px solid var(--border-default);
   align-items: start;
 }
+.with-progression .how-row {
+  grid-template-columns: minmax(10em, 1.4fr) 7em 7em 7em minmax(12em, 3fr);
+}
+.with-progression.with-report .how-row {
+  grid-template-columns: minmax(10em, 1.4fr) 7em 7em 7em minmax(12em, 3fr) 9em;
+}
 .with-report .how-row {
   grid-template-columns: minmax(10em, 1.4fr) 7em 7em minmax(12em, 3fr) 9em;
 }
@@ -1968,7 +1974,9 @@ label.master-info {
 }
 @media (max-width: 760px) {
   .how-row,
-  .with-report .how-row {
+  .with-report .how-row,
+  .with-progression .how-row,
+  .with-progression.with-report .how-row {
     grid-template-columns: 1fr 1fr;
   }
   .how-head {

@@ -59,7 +59,7 @@ const vite = await createServer({
 });
 let failed = false;
 try {
-  const { parseImportSpec, pagesOf } = await vite.ssrLoadModule(
+  const { parseImportSpec, pagesOf, variantsOf } = await vite.ssrLoadModule(
     "/src/curriculum-import/spec.ts",
   );
   const { readCourseTable } = await vite.ssrLoadModule(
@@ -158,9 +158,12 @@ try {
   validateCourseMaster(master);
   const curricula = {};
   const warnings = [];
-  for (const dept of Object.keys(spec.departments)) {
-    const { curriculum, warnings: w } = buildCurriculum(spec, dept, master);
-    curricula[dept] = validateCurriculum(curriculum);
+  // One per department, or one per コース (`tracks`): <dept>-<track>.json.
+  for (const { dept, track, key } of variantsOf(spec)) {
+    const { curriculum, warnings: w } = buildCurriculum(spec, dept, master, {
+      track,
+    });
+    curricula[key] = validateCurriculum(curriculum);
     warnings.push(...w);
   }
   if (warnings.length)
@@ -224,7 +227,7 @@ CSVを書き出しました: ${resolve(csvDir)}`);
     for (const [dept, c] of Object.entries(curricula))
       await write(`${dept}.json`, c);
     console.log(
-      `\n書き込みました: src/data/${spec.faculty.id}/${spec.entryYear}/（科目${master.courses.length}件・${Object.keys(curricula).length}学科）`,
+      `\n書き込みました: src/data/${spec.faculty.id}/${spec.entryYear}/（科目${master.courses.length}件・${Object.keys(spec.departments).length}学科・判定データ${Object.keys(curricula).length}件）`,
     );
   }
 } catch (e) {
