@@ -86,7 +86,8 @@ test("判定・修正・再判定・卒論着手タブ・ログアウト", async
       .getByRole("status")
       .filter({ hasText: "成績PDFを読み込み、判定しました" }),
   ).toBeVisible();
-  await expect(page.getByText("成績PDF：fictional.pdf")).toBeVisible();
+  // The file name is not shown: the student knows which PDF they chose.
+  await expect(page.getByText("成績PDF：")).toHaveCount(0);
 
   await page.getByRole("button", { name: /成績を修正する/ }).click();
   await expect(page.getByRole("heading", { name: "成績の修正" })).toBeVisible();

@@ -78,7 +78,6 @@ export default function App() {
   // does not vanish from the list the moment it is fixed.
   const [focusIds, setFocusIds] = useState<string[]>([]);
   const [pdfIds, setPdfIds] = useState<string[]>([]);
-  const [pdfName, setPdfName] = useState("");
   const [judgedAt, setJudgedAt] = useState(new Date());
   const [result, setResult] = useState<Result | null>(null);
   const [toast, setToast] = useToast();
@@ -193,7 +192,6 @@ export default function App() {
     setGrades([]);
     setDiscarded([]);
     setPdfIds([]);
-    setPdfName("");
     setResult(null);
     setToast("");
     setDemo(false);
@@ -282,7 +280,6 @@ export default function App() {
       setGrades(gs);
       setDiscarded([]);
       setPdfIds(parsed.identifiers);
-      setPdfName(file.name);
       setJudgedAt(new Date());
       setResult(r);
       setToast("成績PDFを読み込み、判定しました");
@@ -339,7 +336,6 @@ export default function App() {
         selfChosen ? `${account.department}（本人が選択）` : account.department
       }
       selfImported={!!account.selfImported}
-      pdfName={pdfName}
       judgedAt={judgedAt}
       unverifiedId={!pdfIds.length}
       transferred={account.transferred}
