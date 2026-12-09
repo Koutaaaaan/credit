@@ -148,8 +148,11 @@ test("学籍番号JXはログイン直後のポップアップで学科を選び
   ).toBeVisible();
   await judge(page, "JX24001 Fictional course");
   await expect(title(page)).toContainText("あと116単位");
+  // Shown in the result's header (and again in このサイトの判定のしかた).
   await expect(
-    page.getByText("情報学部 情報科学科（本人が選択）", { exact: false }),
+    page
+      .locator(".result-meta")
+      .getByText("情報学部 情報科学科（本人が選択）", { exact: false }),
   ).toBeVisible();
   await expect(
     page.getByText("PDF内の学籍番号を照合できませんでした"),
@@ -228,13 +231,14 @@ test("転籍・編入学の学籍番号（401以降）は教務窓口での確�
 test("未対応の入学年度は、便覧PDFから自分で取り込む画面に進む", async ({
   page,
 }) => {
-  await fakeGoogle(page, "j125000@g.kogakuin.jp");
+  // 2023年度入学 (情報学部) has no data yet.
+  await fakeGoogle(page, "j123000@g.kogakuin.jp");
   await page.goto("/");
   await page
     .getByRole("button", { name: "Googleでログイン（テスト）" })
     .click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "2025年度入学の卒業条件は、まだ入っていません",
+    "2023年度入学の卒業条件は、まだ入っていません",
   );
   // A file that is not a handbook is refused with the reason.
   await page.getByLabel("便覧PDF", { exact: true }).setInputFiles({
@@ -248,7 +252,8 @@ test("未対応の入学年度は、便覧PDFから自分で取り込む画面�
 });
 
 test("学部が分からない学籍番号はログイン画面で止める", async ({ page }) => {
-  await fakeGoogle(page, "a124000@g.kogakuin.jp");
+  // No faculty uses the 学科記号 Z.
+  await fakeGoogle(page, "z124000@g.kogakuin.jp");
   await page.goto("/");
   await page
     .getByRole("button", { name: "Googleでログイン（テスト）" })
