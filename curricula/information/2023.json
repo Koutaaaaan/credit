@@ -1,0 +1,1064 @@
+{
+  "$comment": "2023年度入学・情報学部の書き写しファイル。手順は docs/adding-a-year.md。科目の一覧（p2・p3）はPDFから自動で読む。ここに書くのは、自動で読めないp3の区分の境目とp4の進級・卒業条件表の内容だけ。",
+  "university": {
+    "id": "kogakuin",
+    "label": "工学院大学"
+  },
+  "faculty": {
+    "id": "information",
+    "label": "情報学部"
+  },
+  "entryYear": 2023,
+  "handbookPage": "https://www.kogakuin.ac.jp/student/syllabus_binran/daigaku_2023.html",
+  "courseTablePages": [
+    2,
+    3
+  ],
+  "rulePage": 4,
+  "courseTableCheckedAt": "2026-12-09",
+  "publicationYearNote": "コンピュータ科学科のPDFはURLが2024info1.pdf（ほかは2023info*）。どれもp1・p4の見出しで2023年度入学生用と確認。公開・改訂日の公式記載は未確認。",
+  "aliases": {
+    "Basic Communication I": [
+      "Basic Com.I"
+    ],
+    "Basic English I": [
+      "Basic Eng.I"
+    ],
+    "Basic Communication II": [
+      "Basic Com.II"
+    ],
+    "Basic English II": [
+      "Basic Eng.II"
+    ],
+    "Basic Academic English I": [
+      "Ba.Acad.Eng I"
+    ],
+    "Basic Academic English II": [
+      "Ba.Acad.Eng II"
+    ]
+  },
+  "facultyQuota": "6",
+  "externalConditions": [
+    "在学期間、学籍、編入・転学科、特例措置は成績PDFだけでは確認できません。",
+    "大学の正式な卒業判定ではありません。公式資料と教務窓口で最終確認してください。"
+  ],
+  "departments": {
+    "ic": {
+      "label": "情報通信工学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023info1re.pdf",
+        "sha256": "eddc7fe3858de138d816e439acb0246f3a7b373e4ffa1eca9a59a88bb9111e37"
+      },
+      "checkedAt": "2026-12-09",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "first": "ネットワークセキュリティ",
+          "label": "通信・ネットワーク"
+        },
+        {
+          "section": "III-B",
+          "first": "通信情報理論",
+          "label": "情報メディア"
+        }
+      ],
+      "thirdGroupCommonFirst": "情報通信工学実験Ⅰ",
+      "crossAreas": [
+        {
+          "id": "smart",
+          "label": "スマートデバイス",
+          "courses": [
+            "電気回路理論Ⅱ",
+            "電気回路理論演習Ⅱ",
+            "アナログ電子回路Ⅰ",
+            "電磁気学",
+            "電磁気学演習",
+            "電子デバイス工学"
+          ]
+        },
+        {
+          "id": "net",
+          "label": "通信・ネットワーク",
+          "courses": [
+            "通信システム基礎",
+            "通信工学",
+            "無線通信工学",
+            "情報通信ネットワーク",
+            "ネットワークセキュリティ",
+            "移動通信工学"
+          ]
+        },
+        {
+          "id": "media",
+          "label": "情報メディア",
+          "courses": [
+            "デジタルメディア工学基礎",
+            "システムソフトウェア",
+            "通信情報理論",
+            "通信ソフトウェア論Ⅰ",
+            "画像工学",
+            "マルチメディア工学"
+          ]
+        }
+      ],
+      "excludedSimilar": [
+        [
+          "数値計算法概論",
+          "コンピュータ科学科"
+        ],
+        [
+          "数値計算論",
+          "情報デザイン学科"
+        ],
+        [
+          "情報コンテンツと知的財産",
+          "情報デザイン学科"
+        ],
+        [
+          "情報と法",
+          "情報科学科"
+        ],
+        [
+          "計算幾何学",
+          "コンピュータ科学科"
+        ],
+        [
+          "デザイン幾何学",
+          "情報デザイン学科"
+        ],
+        [
+          "システム幾何学",
+          "情報科学科"
+        ],
+        [
+          "情報ネットワーク論",
+          "コンピュータ科学科"
+        ],
+        [
+          "情報ネットワーク基礎論",
+          "情報デザイン学科"
+        ],
+        [
+          "情報ネットワーク応用論",
+          "情報デザイン学科"
+        ],
+        [
+          "情報ネットワーク概論",
+          "情報科学科"
+        ]
+      ],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "105"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b",
+          "label": "外国語科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "外国語科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-c",
+          "label": "保健体育科目",
+          "sections": [
+            "I-c"
+          ],
+          "graduation": "2",
+          "thesisEntry": {
+            "minimum": "2",
+            "kinds": [
+              "required"
+            ]
+          }
+        },
+        {
+          "id": "II-a",
+          "label": "共通基礎科目",
+          "sections": [
+            "II-a"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        },
+        {
+          "id": "special",
+          "label": "専門基礎＋専門（卒論除く）",
+          "sections": [
+            "@special",
+            "external"
+          ],
+          "graduation": "71",
+          "thesisEntry": "65"
+        },
+        {
+          "id": "mandatory-special",
+          "label": "専門基礎＋専門の必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "31",
+          "thesisEntry": "29"
+        },
+        {
+          "id": "mandatory-named",
+          "type": "courses",
+          "label": "必修に含める実験・セミナー（注2）",
+          "courses": [
+            "情報学実験",
+            "情報通信工学実験Ⅰ",
+            "情報通信工学実験Ⅱ",
+            "情報通信工学実験Ⅲ",
+            "情報通信セミナーⅠ(PBL)",
+            "情報通信セミナーⅡ(PBL)"
+          ],
+          "thesisEntry": true
+        },
+        {
+          "id": "selective",
+          "label": "専門基礎＋専門の選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "area-smart",
+          "label": "スマートデバイス 選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "areas": [
+            "smart"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "area-net",
+          "label": "通信・ネットワーク 選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "areas": [
+            "net"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "area-media",
+          "label": "情報メディア 選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "areas": [
+            "media"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "mandatory",
+          "type": "allRequired",
+          "label": "必修科目すべて",
+          "graduation": true
+        }
+      ],
+      "unresolved": [
+        "他学科の科目は、成績PDFの「情報系他学科科目」の見出しと科目マスターで識別し、学部枠（最大6単位・選択扱い）に算入します。p4注1の類似科目は算入しません。開講学科はPDFに出ないため、同名科目が複数学科にある場合は候補から判断しています。",
+        "情報通信工学科の学生の実際の成績PDFでは未検証です（書式はコンピュータ科学科の成績PDFで確認）。",
+        "認定・代替科目の公式対応表は未提供。自動置換しません。",
+        "資料の改訂日、在学期間等の学則条件はこのPDFから確定していません。",
+        "p4注3（スマートデバイス・通信・ネットワーク・情報メディアの各2単位以上）の注記は卒論着手の列にあるが、コンピュータ科学科と同じく卒業の判定にも適用しています。",
+        "2023年度入学のp4注2は、卒論着手の必修に含める科目に情報通信工学実験Ⅱ・Ⅲも挙げている（2024年度入学はⅠだけ）。"
+      ]
+    },
+    "cs": {
+      "label": "コンピュータ科学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2024info1.pdf",
+        "sha256": "f11fab18695ed4001b31e5a7a6f9bd2820552388f1dea3a1f3ea4958ab7351a7"
+      },
+      "checkedAt": "2026-12-09",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "first": "音響工学基礎",
+          "label": "A"
+        },
+        {
+          "section": "III-B",
+          "first": "インターフェース論",
+          "label": "B"
+        },
+        {
+          "section": "III-C",
+          "first": "セキュリティ概論",
+          "label": "C"
+        }
+      ],
+      "thirdGroupCommonFirst": "コンピュータ科学セミナーⅠ(PBL)",
+      "crossAreas": [],
+      "excludedSimilar": [
+        [
+          "応用確率・統計学",
+          "情報デザイン学科"
+        ],
+        [
+          "応用確率・統計学演習",
+          "情報デザイン学科"
+        ],
+        [
+          "多変量解析",
+          "情報科学科"
+        ],
+        [
+          "数値計算法",
+          "情報通信工学科"
+        ],
+        [
+          "数値計算論",
+          "情報デザイン学科"
+        ],
+        [
+          "通信システム基礎",
+          "情報通信工学科"
+        ],
+        [
+          "情報ネットワーク基礎論",
+          "情報デザイン学科"
+        ],
+        [
+          "情報ネットワーク概論",
+          "情報科学科"
+        ],
+        [
+          "オブジェクト指向設計論",
+          "情報デザイン学科"
+        ],
+        [
+          "オブジェクト指向設計演習",
+          "情報デザイン学科"
+        ],
+        [
+          "情報コンテンツと知的財産",
+          "情報デザイン学科"
+        ],
+        [
+          "情報と法",
+          "情報科学科"
+        ],
+        [
+          "機械学習",
+          "情報科学科"
+        ]
+      ],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "105"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b",
+          "label": "外国語科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "外国語科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-c",
+          "label": "保健体育科目",
+          "sections": [
+            "I-c"
+          ],
+          "graduation": "2",
+          "thesisEntry": {
+            "minimum": "2",
+            "kinds": [
+              "required"
+            ]
+          }
+        },
+        {
+          "id": "II-a",
+          "label": "共通基礎科目",
+          "sections": [
+            "II-a"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        },
+        {
+          "id": "special",
+          "label": "専門基礎＋専門（卒論除く）",
+          "sections": [
+            "@special",
+            "external"
+          ],
+          "graduation": "71",
+          "thesisEntry": "65"
+        },
+        {
+          "id": "mandatory-special",
+          "label": "専門基礎＋専門の必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "29",
+          "thesisEntry": "27"
+        },
+        {
+          "id": "mandatory-named",
+          "type": "courses",
+          "label": "必修に含める実験・セミナー（注2）",
+          "courses": [
+            "情報学実験",
+            "コンピュータ科学実験",
+            "コンピュータ科学セミナーⅠ(PBL)",
+            "コンピュータ科学セミナーⅡ(PBL)"
+          ],
+          "thesisEntry": true
+        },
+        {
+          "id": "selective",
+          "label": "専門基礎＋専門の選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "III-A-selective",
+          "label": "III-A 選択必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "III-B-selective",
+          "label": "III-B 選択必修",
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "III-C-selective",
+          "label": "III-C 選択必修",
+          "sections": [
+            "III-C"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "mandatory",
+          "type": "allRequired",
+          "label": "必修科目すべて",
+          "graduation": true
+        }
+      ],
+      "unresolved": [
+        "実際のKu-port成績PDFの書式・評価記号は未検証。",
+        "他学科の科目は、成績PDFの「情報系他学科科目」の見出しと科目マスターで識別し、学部枠（最大6単位・選択扱い）に算入します。p4注1の類似科目は算入しません。開講学科はPDFに出ないため、同名科目が複数学科にある場合は候補から判断しています。",
+        "認定・代替科目の公式対応表は未提供。自動置換しません。",
+        "資料の改訂日、在学期間等の学則条件はこのPDFから確定していません。"
+      ]
+    },
+    "id": {
+      "label": "情報デザイン学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023info3re.pdf",
+        "sha256": "242e7d841863aabc18eb195b0ba825a60773d6803386e5e68d37dab608a35997"
+      },
+      "checkedAt": "2026-12-09",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "first": "CG数学",
+          "label": "コンテンツ設計"
+        },
+        {
+          "section": "III-B",
+          "first": "感覚･知覚心理学",
+          "label": "人間情報"
+        },
+        {
+          "section": "III-C",
+          "first": "音情報処理",
+          "label": "知識情報"
+        }
+      ],
+      "thirdGroupCommonFirst": "情報デザインセミナーⅠ(PBL)",
+      "crossAreas": [],
+      "excludedSimilar": [
+        [
+          "統計解析学",
+          "コンピュータ科学科"
+        ],
+        [
+          "多変量解析",
+          "情報科学科"
+        ],
+        [
+          "数値計算法",
+          "情報通信工学科"
+        ],
+        [
+          "数値計算法概論",
+          "コンピュータ科学科"
+        ],
+        [
+          "通信システム基礎",
+          "情報通信工学科"
+        ],
+        [
+          "情報ネットワーク論",
+          "コンピュータ科学科"
+        ],
+        [
+          "情報ネットワーク概論",
+          "情報科学科"
+        ],
+        [
+          "オブジェクト指向プログラミング",
+          "コンピュータ科学科"
+        ],
+        [
+          "オブジェクト指向プログラミング演習(PBL)",
+          "コンピュータ科学科"
+        ],
+        [
+          "知的財産",
+          "コンピュータ科学科"
+        ],
+        [
+          "知的財産",
+          "情報通信工学科"
+        ],
+        [
+          "情報と法",
+          "情報科学科"
+        ]
+      ],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "105"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b",
+          "label": "外国語科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "外国語科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-c",
+          "label": "保健体育科目",
+          "sections": [
+            "I-c"
+          ],
+          "graduation": "2",
+          "thesisEntry": {
+            "minimum": "2",
+            "kinds": [
+              "required"
+            ]
+          }
+        },
+        {
+          "id": "II-a",
+          "label": "共通基礎科目",
+          "sections": [
+            "II-a"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        },
+        {
+          "id": "special",
+          "label": "専門基礎＋専門（卒論除く）",
+          "sections": [
+            "@special",
+            "external"
+          ],
+          "graduation": "71",
+          "thesisEntry": "65"
+        },
+        {
+          "id": "mandatory-special",
+          "label": "専門基礎＋専門の必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "27",
+          "thesisEntry": "25"
+        },
+        {
+          "id": "mandatory-named",
+          "type": "courses",
+          "label": "必修に含める実験・セミナー（注2）",
+          "courses": [
+            "情報学実験",
+            "情報デザイン学実験",
+            "情報デザインセミナーⅠ(PBL)",
+            "情報デザインセミナーⅡ(PBL)"
+          ],
+          "thesisEntry": true
+        },
+        {
+          "id": "selective",
+          "label": "専門基礎＋専門の選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "mandatory",
+          "type": "allRequired",
+          "label": "必修科目すべて",
+          "graduation": true
+        }
+      ],
+      "unresolved": [
+        "他学科の科目は、成績PDFの「情報系他学科科目」の見出しと科目マスターで識別し、学部枠（最大6単位・選択扱い）に算入します。p4注1の類似科目は算入しません。開講学科はPDFに出ないため、同名科目が複数学科にある場合は候補から判断しています。",
+        "情報デザイン学科の学生の実際の成績PDFでは未検証です（書式はコンピュータ科学科の成績PDFで確認）。",
+        "認定・代替科目の公式対応表は未提供。自動置換しません。",
+        "資料の改訂日、在学期間等の学則条件はこのPDFから確定していません。",
+        "p4注1の「一方しか算入できない科目群」（情報処理技術概論（コンピュータ科学科）・情報処理技術基礎論（情報科学科））：情報処理技術概論は2023年度入学のコンピュータ科学科のカリキュラム表にないため、成績PDFに出た場合は科目を特定できず要確認になります。両方が自動で算入されることはありません。"
+      ]
+    },
+    "is": {
+      "label": "情報科学科",
+      "pdf": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023info4re1.pdf",
+        "sha256": "2e473497b434ad49473088bca255e48554fbc5c603d79a0c5ab27e600c8e52a2"
+      },
+      "checkedAt": "2026-12-09",
+      "thirdGroup": [
+        {
+          "section": "III-A",
+          "first": "マーケティング概論",
+          "label": "経営情報"
+        },
+        {
+          "section": "III-B",
+          "first": "Webプログラミング",
+          "label": "情報インフラ"
+        },
+        {
+          "section": "III-C",
+          "first": "オペレーションズリサーチ",
+          "label": "データ科学"
+        }
+      ],
+      "thirdGroupCommonFirst": "情報科学セミナーⅠ(PBL)",
+      "crossAreas": [],
+      "excludedSimilar": [
+        [
+          "統計解析学",
+          "コンピュータ科学科"
+        ],
+        [
+          "応用確率・統計学",
+          "情報デザイン学科"
+        ],
+        [
+          "応用確率・統計学演習",
+          "情報デザイン学科"
+        ],
+        [
+          "通信システム基礎",
+          "情報通信工学科"
+        ],
+        [
+          "情報ネットワーク論",
+          "コンピュータ科学科"
+        ],
+        [
+          "情報ネットワーク基礎論",
+          "情報デザイン学科"
+        ],
+        [
+          "機械学習",
+          "コンピュータ科学科"
+        ],
+        [
+          "知的財産",
+          "情報通信工学科"
+        ],
+        [
+          "知的財産",
+          "コンピュータ科学科"
+        ],
+        [
+          "情報コンテンツと知的財産",
+          "情報デザイン学科"
+        ]
+      ],
+      "rules": [
+        {
+          "id": "total",
+          "label": "算入対象の合計単位",
+          "graduation": "124",
+          "thesisEntry": "105"
+        },
+        {
+          "id": "I-a",
+          "label": "総合文化科目",
+          "sections": [
+            "I-a"
+          ],
+          "graduation": "14",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b",
+          "label": "外国語科目",
+          "sections": [
+            "I-b"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "I-b-required",
+          "label": "外国語科目の必修",
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "6",
+          "thesisEntry": "6"
+        },
+        {
+          "id": "I-c",
+          "label": "保健体育科目",
+          "sections": [
+            "I-c"
+          ],
+          "graduation": "2",
+          "thesisEntry": {
+            "minimum": "2",
+            "kinds": [
+              "required"
+            ]
+          }
+        },
+        {
+          "id": "II-a",
+          "label": "共通基礎科目",
+          "sections": [
+            "II-a"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "II-a-required",
+          "label": "共通基礎科目の必修",
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "8",
+          "thesisEntry": "8"
+        },
+        {
+          "id": "thesis",
+          "label": "卒業論文",
+          "sections": [
+            "thesis"
+          ],
+          "graduation": "8"
+        },
+        {
+          "id": "special",
+          "label": "専門基礎＋専門（卒論除く）",
+          "sections": [
+            "@special",
+            "external"
+          ],
+          "graduation": "71",
+          "thesisEntry": {
+            "minimum": "65",
+            "sections": [
+              "@special"
+            ]
+          }
+        },
+        {
+          "id": "mandatory-special",
+          "label": "専門基礎＋専門の必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "required"
+          ],
+          "graduation": "29",
+          "thesisEntry": "27"
+        },
+        {
+          "id": "mandatory-named",
+          "type": "courses",
+          "label": "必修に含める実験・セミナー（注2）",
+          "courses": [
+            "情報学実験",
+            "情報科学実験",
+            "情報科学セミナーⅠ(PBL)",
+            "情報科学セミナーⅡ(PBL)"
+          ],
+          "thesisEntry": true
+        },
+        {
+          "id": "selective",
+          "label": "専門基礎＋専門の選択必修",
+          "sections": [
+            "@special"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "12",
+          "thesisEntry": "12"
+        },
+        {
+          "id": "III-A-selective",
+          "label": "経営情報 選択必修",
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "III-B-selective",
+          "label": "情報インフラ 選択必修",
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "III-C-selective",
+          "label": "データ科学 選択必修",
+          "sections": [
+            "III-C"
+          ],
+          "kinds": [
+            "selective"
+          ],
+          "graduation": "2",
+          "thesisEntry": "2"
+        },
+        {
+          "id": "mandatory",
+          "type": "allRequired",
+          "label": "必修科目すべて",
+          "graduation": true
+        }
+      ],
+      "unresolved": [
+        "他学科の科目は、成績PDFの「情報系他学科科目」の見出しと科目マスターで識別し、学部枠（最大6単位・選択扱い）に算入します。p4注1の類似科目は算入しません。開講学科はPDFに出ないため、同名科目が複数学科にある場合は候補から判断しています。",
+        "情報科学科の学生の実際の成績PDFでは未検証です（書式はコンピュータ科学科の成績PDFで確認）。",
+        "認定・代替科目の公式対応表は未提供。自動置換しません。",
+        "資料の改訂日、在学期間等の学則条件はこのPDFから確定していません。",
+        "p4注5：いずれの群にも属さない他学科（情報学部以外を含む）の科目も合計124単位に算入できるとありますが、成績PDFでの表示を確認できていないため、自動では算入せず要確認として扱います。",
+        "p4注1の3年次科目履修条件（情報インフラ2単位以上を含む選択必修6単位）は判定していません。"
+      ]
+    }
+  }
+}

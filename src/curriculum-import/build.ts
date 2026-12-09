@@ -87,6 +87,9 @@ export function buildCourseMaster(
       continue;
     }
     let seq = 0;
+    // A table that runs onto the next page leaves the group column of its
+    // first rows blank there (建築学部まちづくり学科 2023: A群 d）・e）on p3).
+    let lastGroupText = "";
     for (const { page, rows } of table.pages)
       for (const r of rows) {
         // 授業形態 is not used, but an empty one marks a stray PDF line.
@@ -96,7 +99,8 @@ export function buildCourseMaster(
           );
           continue;
         }
-        const group = groupOf(r.group, r.section);
+        if (r.group.trim()) lastGroupText = r.group;
+        const group = groupOf(lastGroupText, r.section);
         const text = r.type ? `${r.section}／${r.type}` : r.section;
         if (!group) {
           problems.push(`${d.label} p${page}: 「${r.name}」の群が不明`);

@@ -231,14 +231,14 @@ test("転籍・編入学の学籍番号（401以降）は教務窓口での確�
 test("未対応の入学年度は、便覧PDFから自分で取り込む画面に進む", async ({
   page,
 }) => {
-  // 2023年度入学 (情報学部) has no data yet.
-  await fakeGoogle(page, "j123000@g.kogakuin.jp");
+  // 2022年度入学 has no data.
+  await fakeGoogle(page, "j122000@g.kogakuin.jp");
   await page.goto("/");
   await page
     .getByRole("button", { name: "Googleでログイン（テスト）" })
     .click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "2023年度入学の卒業条件は、まだ入っていません",
+    "2022年度入学の卒業条件は、まだ入っていません",
   );
   // A file that is not a handbook is refused with the reason.
   await page.getByLabel("便覧PDF", { exact: true }).setInputFiles({
