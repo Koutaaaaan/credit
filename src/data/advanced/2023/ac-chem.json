@@ -1,0 +1,6791 @@
+{
+  "totalRuleId": "kogakuin-2023-advanced-ac-chem-v1-total",
+  "id": "kogakuin-2023-advanced-ac-chem-v1",
+  "university": "kogakuin",
+  "faculty": "advanced",
+  "department": "ac",
+  "entryYear": 2023,
+  "label": "工学院大学・2023年度入学・先進工学部応用化学科 応用化学コース",
+  "version": "1.0.0",
+  "publicationYear": null,
+  "revisionYear": null,
+  "publicationYearNote": "2023年度のページに掲載（生命化学科だけURLが2024ae1.pdf）。p1・条件表の見出しで2023年度入学生用と確認。公開・改訂日の公式記載は未確認。",
+  "applicability": "通常の2023年度入学。編入・転学科・特例は別途確認。判定時所属が応用化学科 応用化学コースであること。",
+  "releaseStatus": "verified",
+  "track": {
+    "id": "chem",
+    "label": "応用化学コース"
+  },
+  "source": {
+    "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+    "pages": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "checkedAt": "2026-12-09",
+    "status": "verified",
+    "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+  },
+  "sectionLabels": {
+    "III-A": "専門 実験系",
+    "III-B": "専門 演習系",
+    "III-R": "専門 卒業論文",
+    "III-C": "専門 A群 共通専門科目",
+    "III-D": "専門 A群 応用化学",
+    "III-E": "専門 A群 生活・食品化学",
+    "III-F": "専門 B群"
+  },
+  "courses": [
+    {
+      "id": "kgu-ac-001",
+      "officialCode": null,
+      "name": "ロジカルライティングⅠ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-002",
+      "officialCode": null,
+      "name": "工学院大スタディーズ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-003",
+      "officialCode": null,
+      "name": "ロジカルライティングⅡ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-004",
+      "officialCode": null,
+      "name": "海外総合文化B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-005",
+      "officialCode": null,
+      "name": "科学論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-006",
+      "officialCode": null,
+      "name": "海外総合文化A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-007",
+      "officialCode": null,
+      "name": "教育学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-008",
+      "officialCode": null,
+      "name": "経営学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-009",
+      "officialCode": null,
+      "name": "経済学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-010",
+      "officialCode": null,
+      "name": "芸術学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-011",
+      "officialCode": null,
+      "name": "現代文化論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-012",
+      "officialCode": null,
+      "name": "国際関係論A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-013",
+      "officialCode": null,
+      "name": "社会学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-014",
+      "officialCode": null,
+      "name": "社会思想A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-015",
+      "officialCode": null,
+      "name": "宗教学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-016",
+      "officialCode": null,
+      "name": "心理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-017",
+      "officialCode": null,
+      "name": "身体健康学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-018",
+      "officialCode": null,
+      "name": "政治学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-019",
+      "officialCode": null,
+      "name": "哲学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-020",
+      "officialCode": null,
+      "name": "美術A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-021",
+      "officialCode": null,
+      "name": "文学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-022",
+      "officialCode": null,
+      "name": "法学A(日本国憲法1単位を含む)",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-023",
+      "officialCode": null,
+      "name": "倫理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-024",
+      "officialCode": null,
+      "name": "歴史学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-025",
+      "officialCode": null,
+      "name": "論理学A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-026",
+      "officialCode": null,
+      "name": "科学と倫理",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-027",
+      "officialCode": null,
+      "name": "スポーツ科学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-028",
+      "officialCode": null,
+      "name": "スポーツ・身体文化論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-029",
+      "officialCode": null,
+      "name": "技術者を志す私たちの総合文化プロジェクト",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-030",
+      "officialCode": null,
+      "name": "科学論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-031",
+      "officialCode": null,
+      "name": "環境経済学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-032",
+      "officialCode": null,
+      "name": "教育学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-033",
+      "officialCode": null,
+      "name": "経営学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-034",
+      "officialCode": null,
+      "name": "経済学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-035",
+      "officialCode": null,
+      "name": "芸術学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-036",
+      "officialCode": null,
+      "name": "現代文化論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-037",
+      "officialCode": null,
+      "name": "国際関係論B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-038",
+      "officialCode": null,
+      "name": "社会学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-039",
+      "officialCode": null,
+      "name": "社会思想B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-040",
+      "officialCode": null,
+      "name": "宗教学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-041",
+      "officialCode": null,
+      "name": "心理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-042",
+      "officialCode": null,
+      "name": "政治学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-043",
+      "officialCode": null,
+      "name": "哲学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-044",
+      "officialCode": null,
+      "name": "日本国憲法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-045",
+      "officialCode": null,
+      "name": "美術B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-046",
+      "officialCode": null,
+      "name": "文学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-047",
+      "officialCode": null,
+      "name": "法学B(日本国憲法1単位を含む)",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-048",
+      "officialCode": null,
+      "name": "倫理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-049",
+      "officialCode": null,
+      "name": "歴史学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-050",
+      "officialCode": null,
+      "name": "論理学B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-051",
+      "officialCode": null,
+      "name": "Basic Communication I",
+      "aliases": [
+        "Basic Com.I"
+      ],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-052",
+      "officialCode": null,
+      "name": "Basic English I",
+      "aliases": [
+        "Basic Eng.I"
+      ],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-053",
+      "officialCode": null,
+      "name": "Basic Communication II",
+      "aliases": [
+        "Basic Com.II"
+      ],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-054",
+      "officialCode": null,
+      "name": "Basic English II",
+      "aliases": [
+        "Basic Eng.II"
+      ],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-055",
+      "officialCode": null,
+      "name": "Basic Academic English I",
+      "aliases": [
+        "Ba.Acad.Eng I"
+      ],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-056",
+      "officialCode": null,
+      "name": "Basic Academic English II",
+      "aliases": [
+        "Ba.Acad.Eng II"
+      ],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-057",
+      "officialCode": null,
+      "name": "English for Intercultural Communication A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-058",
+      "officialCode": null,
+      "name": "English for Global Communication A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-059",
+      "officialCode": null,
+      "name": "English for Global Communication B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-060",
+      "officialCode": null,
+      "name": "Introduction to English for Global Communication I",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-061",
+      "officialCode": null,
+      "name": "Introduction to English for Global CommunicationⅡ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-062",
+      "officialCode": null,
+      "name": "English for Intercultural Communication B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-063",
+      "officialCode": null,
+      "name": "Intensive English Course",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-064",
+      "officialCode": null,
+      "name": "日本語中級Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-065",
+      "officialCode": null,
+      "name": "ドイツ語初級1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-066",
+      "officialCode": null,
+      "name": "ドイツ語初級2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-067",
+      "officialCode": null,
+      "name": "フランス語初級1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-068",
+      "officialCode": null,
+      "name": "フランス語初級2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-069",
+      "officialCode": null,
+      "name": "ロシア語初級1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-070",
+      "officialCode": null,
+      "name": "ロシア語初級2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-071",
+      "officialCode": null,
+      "name": "中国語初級1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-072",
+      "officialCode": null,
+      "name": "中国語初級2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-073",
+      "officialCode": null,
+      "name": "日本語中級Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-074",
+      "officialCode": null,
+      "name": "中国語集中講座A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-075",
+      "officialCode": null,
+      "name": "中国語集中講座B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-076",
+      "officialCode": null,
+      "name": "中国語中級A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-077",
+      "officialCode": null,
+      "name": "中国語中級B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-078",
+      "officialCode": null,
+      "name": "身体･運動科学演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-079",
+      "officialCode": null,
+      "name": "身体･運動科学演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-080",
+      "officialCode": null,
+      "name": "生涯スポーツ1",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-081",
+      "officialCode": null,
+      "name": "生涯スポーツ2",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-082",
+      "officialCode": null,
+      "name": "生涯スポーツ3",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-083",
+      "officialCode": null,
+      "name": "インターンシップA",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-084",
+      "officialCode": null,
+      "name": "インターンシップB",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-085",
+      "officialCode": null,
+      "name": "キャリアデザイン",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-086",
+      "officialCode": null,
+      "name": "教育者のための遊びの指導法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-087",
+      "officialCode": null,
+      "name": "事業運営の基礎知識",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-088",
+      "officialCode": null,
+      "name": "中国の社会と文化",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-089",
+      "officialCode": null,
+      "name": "日本経済分析入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-090",
+      "officialCode": null,
+      "name": "医薬工協働（PBL）",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          2
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-091",
+      "officialCode": null,
+      "name": "情報処理入門",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-092",
+      "officialCode": null,
+      "name": "微分及び演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-093",
+      "officialCode": null,
+      "name": "物理学及び演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-094",
+      "officialCode": null,
+      "name": "生物学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-095",
+      "officialCode": null,
+      "name": "地学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-096",
+      "officialCode": null,
+      "name": "積分及び演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-097",
+      "officialCode": null,
+      "name": "偏微分及び演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-098",
+      "officialCode": null,
+      "name": "自然科学の歩き方",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-099",
+      "officialCode": null,
+      "name": "化学及び演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-100",
+      "officialCode": null,
+      "name": "線形代数及び演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-101",
+      "officialCode": null,
+      "name": "化学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-102",
+      "officialCode": null,
+      "name": "物理学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-103",
+      "officialCode": null,
+      "name": "化学及び演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-104",
+      "officialCode": null,
+      "name": "線形代数及び演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-105",
+      "officialCode": null,
+      "name": "物理学及び演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-106",
+      "officialCode": null,
+      "name": "情報処理演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-107",
+      "officialCode": null,
+      "name": "線形代数及び演習Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-108",
+      "officialCode": null,
+      "name": "重積分及び演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-109",
+      "officialCode": null,
+      "name": "線形代数及び演習Ⅳ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-110",
+      "officialCode": null,
+      "name": "生物学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-111",
+      "officialCode": null,
+      "name": "地学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-112",
+      "officialCode": null,
+      "name": "応用化学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-113",
+      "officialCode": null,
+      "name": "有機化学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-114",
+      "officialCode": null,
+      "name": "生物化学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-115",
+      "officialCode": null,
+      "name": "物理化学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-116",
+      "officialCode": null,
+      "name": "分析化学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-117",
+      "officialCode": null,
+      "name": "無機化学Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-118",
+      "officialCode": null,
+      "name": "生物化学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-119",
+      "officialCode": null,
+      "name": "物理化学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-120",
+      "officialCode": null,
+      "name": "無機化学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-121",
+      "officialCode": null,
+      "name": "有機化学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-122",
+      "officialCode": null,
+      "name": "生物化学Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-123",
+      "officialCode": null,
+      "name": "物理化学Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-124",
+      "officialCode": null,
+      "name": "分析化学Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-125",
+      "officialCode": null,
+      "name": "無機化学Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-126",
+      "officialCode": null,
+      "name": "有機化学Ⅲ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-127",
+      "officialCode": null,
+      "name": "応用物理学序論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-128",
+      "officialCode": null,
+      "name": "環境化学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-129",
+      "officialCode": null,
+      "name": "生命化学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-130",
+      "officialCode": null,
+      "name": "有機化学基礎",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-131",
+      "officialCode": null,
+      "name": "プログラミング論Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-132",
+      "officialCode": null,
+      "name": "回路理論Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-133",
+      "officialCode": null,
+      "name": "地球環境工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-134",
+      "officialCode": null,
+      "name": "物理数学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-135",
+      "officialCode": null,
+      "name": "工学基礎英語Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-136",
+      "officialCode": null,
+      "name": "機械理工学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-137",
+      "officialCode": null,
+      "name": "工学基礎英語Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          3
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-138",
+      "officialCode": null,
+      "name": "応用化学基礎実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-139",
+      "officialCode": null,
+      "name": "生物化学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-140",
+      "officialCode": null,
+      "name": "物理化学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-141",
+      "officialCode": null,
+      "name": "分析化学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-142",
+      "officialCode": null,
+      "name": "有機化学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-143",
+      "officialCode": null,
+      "name": "応用化学実験A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-144",
+      "officialCode": null,
+      "name": "応用化学実験B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-145",
+      "officialCode": null,
+      "name": "応用化学実験C",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-146",
+      "officialCode": null,
+      "name": "応用化学実験D",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-147",
+      "officialCode": null,
+      "name": "応用化学特別実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-148",
+      "officialCode": null,
+      "name": "物理化学演習Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-149",
+      "officialCode": null,
+      "name": "物理化学演習Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-150",
+      "officialCode": null,
+      "name": "無機化学演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-151",
+      "officialCode": null,
+      "name": "有機化学演習",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-152",
+      "officialCode": null,
+      "name": "先進工学部特別研究Ⅰ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-153",
+      "officialCode": null,
+      "name": "卒業論文",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-154",
+      "officialCode": null,
+      "name": "化学工業の魅力",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-155",
+      "officialCode": null,
+      "name": "化学者のためのプロセス工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-156",
+      "officialCode": null,
+      "name": "化学者のための機械工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-157",
+      "officialCode": null,
+      "name": "化学者のための電気計測",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-158",
+      "officialCode": null,
+      "name": "電気化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-159",
+      "officialCode": null,
+      "name": "機器分析",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-160",
+      "officialCode": null,
+      "name": "有機工業化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-161",
+      "officialCode": null,
+      "name": "量子化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-162",
+      "officialCode": null,
+      "name": "高分子合成化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-163",
+      "officialCode": null,
+      "name": "高分子物理化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-164",
+      "officialCode": null,
+      "name": "無機固体化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-165",
+      "officialCode": null,
+      "name": "機能性先端材料",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-166",
+      "officialCode": null,
+      "name": "錯体化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-167",
+      "officialCode": null,
+      "name": "触媒設計",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-168",
+      "officialCode": null,
+      "name": "表面工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-169",
+      "officialCode": null,
+      "name": "栄養化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-170",
+      "officialCode": null,
+      "name": "薬品分析化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-171",
+      "officialCode": null,
+      "name": "界面化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-172",
+      "officialCode": null,
+      "name": "公衆衛生学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-173",
+      "officialCode": null,
+      "name": "食品化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-174",
+      "officialCode": null,
+      "name": "微生物学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-175",
+      "officialCode": null,
+      "name": "化学総論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-176",
+      "officialCode": null,
+      "name": "機構学及び機械要素",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-177",
+      "officialCode": null,
+      "name": "物理学総論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-178",
+      "officialCode": null,
+      "name": "安全化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-179",
+      "officialCode": null,
+      "name": "化学工学基礎",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-180",
+      "officialCode": null,
+      "name": "真空応用機器",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-181",
+      "officialCode": null,
+      "name": "知的財産権法",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-182",
+      "officialCode": null,
+      "name": "微細加工技術",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-183",
+      "officialCode": null,
+      "name": "物理化学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-184",
+      "officialCode": null,
+      "name": "生物学総論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-185",
+      "officialCode": null,
+      "name": "応化物理学実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-186",
+      "officialCode": null,
+      "name": "くらしと化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-187",
+      "officialCode": null,
+      "name": "実務のための知的財産権",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-188",
+      "officialCode": null,
+      "name": "先進工学部特別研究Ⅱ",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-189",
+      "officialCode": null,
+      "name": "技術開発英語A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-190",
+      "officialCode": null,
+      "name": "酵素化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-191",
+      "officialCode": null,
+      "name": "生体物質代謝",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-192",
+      "officialCode": null,
+      "name": "生物物理化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-193",
+      "officialCode": null,
+      "name": "創薬化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-194",
+      "officialCode": null,
+      "name": "技術開発英語B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-195",
+      "officialCode": null,
+      "name": "鉱物と結晶",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-196",
+      "officialCode": null,
+      "name": "免疫化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-197",
+      "officialCode": null,
+      "name": "遺伝子工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-198",
+      "officialCode": null,
+      "name": "学外研修",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-199",
+      "officialCode": null,
+      "name": "労働法規",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "kgu-ac-200",
+      "officialCode": null,
+      "name": "微生物実験",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ac",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    },
+    {
+      "id": "external:kgu-bio-161",
+      "officialCode": null,
+      "name": "生物有機化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "bio",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2024ae1.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "532312372f198aaa9a76b9c5eb0b8ac8eeb15e6c4173ace55cf4cb1b4a540814"
+      }
+    },
+    {
+      "id": "external:kgu-bio-164",
+      "officialCode": null,
+      "name": "有機合成化学I",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "bio",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2024ae1.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "532312372f198aaa9a76b9c5eb0b8ac8eeb15e6c4173ace55cf4cb1b4a540814"
+      }
+    },
+    {
+      "id": "external:kgu-bio-167",
+      "officialCode": null,
+      "name": "ケミカルバイオロジー",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "bio",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2024ae1.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "532312372f198aaa9a76b9c5eb0b8ac8eeb15e6c4173ace55cf4cb1b4a540814"
+      }
+    },
+    {
+      "id": "external:kgu-bio-170",
+      "officialCode": null,
+      "name": "植物生理学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "bio",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2024ae1.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "532312372f198aaa9a76b9c5eb0b8ac8eeb15e6c4173ace55cf4cb1b4a540814"
+      }
+    },
+    {
+      "id": "external:kgu-bio-155",
+      "officialCode": null,
+      "name": "環境生物化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "bio",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2024ae1.pdf",
+        "pages": [
+          4
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "532312372f198aaa9a76b9c5eb0b8ac8eeb15e6c4173ace55cf4cb1b4a540814"
+      }
+    },
+    {
+      "id": "external:kgu-ec-153",
+      "officialCode": null,
+      "name": "移動現象A",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-154",
+      "officialCode": null,
+      "name": "移動現象B",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-160",
+      "officialCode": null,
+      "name": "分離工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-164",
+      "officialCode": null,
+      "name": "化学装置設計",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-159",
+      "officialCode": null,
+      "name": "土壌環境工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-165",
+      "officialCode": null,
+      "name": "環境エネルギー工学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-151",
+      "officialCode": null,
+      "name": "環境材料化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-166",
+      "officialCode": null,
+      "name": "高分子材料化学",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-157",
+      "officialCode": null,
+      "name": "機械工学･材料加工学概論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    },
+    {
+      "id": "external:kgu-ec-156",
+      "officialCode": null,
+      "name": "化学工業総論",
+      "aliases": [],
+      "university": "kogakuin",
+      "faculty": "advanced",
+      "department": "ec",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae3_re1.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "3ec42d4e3765884b5969c2e14d64a9dee812194349e38e75cf8eef149edd3fac"
+      }
+    }
+  ],
+  "placements": [
+    {
+      "courseId": "kgu-ac-001",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-002",
+      "credits": "1",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-003",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-004",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-005",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-006",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-007",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-008",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-009",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-010",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-011",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-012",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-013",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-014",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-015",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-016",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-017",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-018",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-019",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-020",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-021",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-022",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-023",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-024",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-025",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-026",
+      "credits": "1",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-027",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-028",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-029",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-030",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-031",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-032",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-033",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-034",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-035",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-036",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-037",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-038",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-039",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-040",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-041",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-042",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-043",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-044",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-045",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-046",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-047",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-048",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-049",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-050",
+      "credits": "2",
+      "section": "I-a",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-051",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-052",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-053",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-054",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-055",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-056",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-057",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-058",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-059",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-060",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-061",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-062",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-063",
+      "credits": "2",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-064",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-065",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-066",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-067",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-068",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-069",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-070",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-071",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-072",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-073",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-074",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-075",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-076",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-077",
+      "credits": "1",
+      "section": "I-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-078",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-079",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-080",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-081",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-082",
+      "credits": "1",
+      "section": "I-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-083",
+      "credits": "1",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-084",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-085",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-086",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-087",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-088",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-089",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-090",
+      "credits": "2",
+      "section": "I-d",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-091",
+      "credits": "2",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-092",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-093",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-094",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-095",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-096",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-097",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-098",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-099",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-100",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-101",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-102",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-103",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-104",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-105",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-106",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-107",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-108",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-109",
+      "credits": "1.5",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-110",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-111",
+      "credits": "1",
+      "section": "II-a",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-112",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-113",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-114",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-115",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-116",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-117",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-118",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-119",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-120",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-121",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-122",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-123",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-124",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-125",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-126",
+      "credits": "2",
+      "section": "II-b",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-127",
+      "credits": "2",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-128",
+      "credits": "1",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-129",
+      "credits": "1",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-130",
+      "credits": "1",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-131",
+      "credits": "2",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-132",
+      "credits": "2",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-133",
+      "credits": "2",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-134",
+      "credits": "2",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-135",
+      "credits": "1",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-136",
+      "credits": "1",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-137",
+      "credits": "1",
+      "section": "II-c",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-138",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-139",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-140",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-141",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-142",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-143",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-144",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-145",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-146",
+      "credits": "1",
+      "section": "III-A",
+      "kind": "selective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-147",
+      "credits": "2",
+      "section": "III-A",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-148",
+      "credits": "1",
+      "section": "III-B",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-149",
+      "credits": "1",
+      "section": "III-B",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-150",
+      "credits": "1",
+      "section": "III-B",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-151",
+      "credits": "1",
+      "section": "III-B",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-152",
+      "credits": "2",
+      "section": "III-R",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-153",
+      "credits": "8",
+      "section": "thesis",
+      "kind": "required",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-154",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-155",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-156",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-157",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-158",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-159",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-160",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-161",
+      "credits": "2",
+      "section": "III-C",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-162",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-163",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-164",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-165",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-166",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-167",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-168",
+      "credits": "2",
+      "section": "III-D",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-169",
+      "credits": "2",
+      "section": "III-E",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-170",
+      "credits": "2",
+      "section": "III-E",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-171",
+      "credits": "2",
+      "section": "III-E",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-172",
+      "credits": "2",
+      "section": "III-E",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-173",
+      "credits": "2",
+      "section": "III-E",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-174",
+      "credits": "2",
+      "section": "III-E",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-175",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-176",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-177",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-178",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-179",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-180",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-181",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-182",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-183",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-184",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-185",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-186",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-187",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-188",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-189",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-190",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-191",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-192",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-193",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-194",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-195",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-196",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-197",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-198",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-199",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "kgu-ac-200",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": false
+    },
+    {
+      "courseId": "external:kgu-bio-161",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-bio-164",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-bio-167",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-bio-170",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-bio-155",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-153",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-154",
+      "credits": "1",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-160",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-164",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-159",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-165",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-151",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-166",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-157",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    },
+    {
+      "courseId": "external:kgu-ec-156",
+      "credits": "2",
+      "section": "III-F",
+      "kind": "elective",
+      "eligible": true,
+      "external": true,
+      "area": "chemistry"
+    }
+  ],
+  "equivalences": [],
+  "caps": [
+    {
+      "id": "b-group",
+      "maximum": "8",
+      "selector": {
+        "sections": [
+          "III-F"
+        ]
+      },
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-total",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "算入対象の合計単位",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "124",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-I-a",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "総合文化科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "14",
+        "selector": {
+          "sections": [
+            "I-a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-I-b",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "外国語科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "I-b"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-I-b-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "外国語科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-I-c-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "保健体育科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-II-a",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "共通基礎科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "II-a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-II-a-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "共通基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-II-bc",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "専門基礎科目＋専門共通基礎科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "26",
+        "selector": {
+          "sections": [
+            "II-b",
+            "II-c"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-II-b-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "専門基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "20",
+        "selector": {
+          "sections": [
+            "II-b",
+            "II-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-II-b-selective",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "専門基礎科目の選択必修5科目のうち",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 3,
+        "selector": {
+          "courseIds": [
+            "kgu-ac-122",
+            "kgu-ac-123",
+            "kgu-ac-124",
+            "kgu-ac-125",
+            "kgu-ac-126"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-A",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "実験系",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "III-A"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-A-2nd",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "2年次実験系4科目のうち",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 3,
+        "selector": {
+          "courseIds": [
+            "kgu-ac-139",
+            "kgu-ac-140",
+            "kgu-ac-141",
+            "kgu-ac-142"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-A-3rd",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "3年次実験系4科目のうち",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 3,
+        "selector": {
+          "courseIds": [
+            "kgu-ac-143",
+            "kgu-ac-144",
+            "kgu-ac-145",
+            "kgu-ac-146"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-A-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "実験系の4年次必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "III-A"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-B",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "演習系",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "3",
+        "selector": {
+          "sections": [
+            "III-B"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-B-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "演習系の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "1",
+        "selector": {
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-AB",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "A群＋B群（B群は8単位まで）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "29",
+        "selector": {
+          "sections": [
+            "III-C",
+            "III-D",
+            "III-E",
+            "III-F"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-C",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "A群 共通専門科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "III-C"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-thesis",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "卒業論文系",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "thesis"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-III-course",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "graduation",
+      "label": "A群 応用化学分野（注1）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "III-D"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-total",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "算入対象の合計単位",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "114",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-I-a",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "総合文化科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "14",
+        "selector": {
+          "sections": [
+            "I-a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-I-b",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "外国語科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "I-b"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-I-b-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "外国語科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "6",
+        "selector": {
+          "sections": [
+            "I-b"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-I-c-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "保健体育科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "2",
+        "selector": {
+          "sections": [
+            "I-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-II-a",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "共通基礎科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "II-a"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-II-a-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "共通基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "10",
+        "selector": {
+          "sections": [
+            "II-a"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-II-bc",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "専門基礎科目＋専門共通基礎科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "26",
+        "selector": {
+          "sections": [
+            "II-b",
+            "II-c"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-II-b-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "専門基礎科目の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "20",
+        "selector": {
+          "sections": [
+            "II-b",
+            "II-c"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-II-b-selective",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "専門基礎科目の選択必修5科目のうち",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 3,
+        "selector": {
+          "courseIds": [
+            "kgu-ac-122",
+            "kgu-ac-123",
+            "kgu-ac-124",
+            "kgu-ac-125",
+            "kgu-ac-126"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-A",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "実験系",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "III-A"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-A-2nd",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "2年次実験系4科目のうち",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 3,
+        "selector": {
+          "courseIds": [
+            "kgu-ac-139",
+            "kgu-ac-140",
+            "kgu-ac-141",
+            "kgu-ac-142"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-A-3rd",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "3年次実験系4科目のうち",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "count",
+        "minimum": 3,
+        "selector": {
+          "courseIds": [
+            "kgu-ac-143",
+            "kgu-ac-144",
+            "kgu-ac-145",
+            "kgu-ac-146"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-B",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "演習系",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "3",
+        "selector": {
+          "sections": [
+            "III-B"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-B-required",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "演習系の必修",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "1",
+        "selector": {
+          "sections": [
+            "III-B"
+          ],
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-AB",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "A群＋B群（B群は8単位まで）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "29",
+        "selector": {
+          "sections": [
+            "III-C",
+            "III-D",
+            "III-E",
+            "III-F"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-C",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "A群 共通専門科目",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "III-C"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-entry-III-course",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "thesis-entry",
+      "label": "A群 応用化学分野（注1）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "8",
+        "selector": {
+          "sections": [
+            "III-D"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-progress-total",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "progression",
+      "label": "算入対象の合計単位",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "67",
+        "selector": {}
+      }
+    },
+    {
+      "id": "kogakuin-2023-advanced-ac-chem-v1-progress-required-total",
+      "curriculumId": "kogakuin-2023-advanced-ac-chem-v1",
+      "entryYear": 2023,
+      "department": "ac",
+      "assessment": "progression",
+      "label": "必修科目（3年次科目履修条件）",
+      "source": {
+        "url": "https://www.kogakuin.ac.jp/student/syllabus_binran/no3tij0000005572-att/2023ae2_re2.pdf",
+        "pages": [
+          5
+        ],
+        "checkedAt": "2026-12-09",
+        "status": "verified",
+        "sha256": "8c219cda1d7986487f8c420a64becf769625534110946e71edc089b28ab32219"
+      },
+      "expression": {
+        "type": "credits",
+        "minimum": "31",
+        "selector": {
+          "kinds": [
+            "required"
+          ]
+        }
+      }
+    }
+  ],
+  "externalConditions": [
+    "在学期間、学籍、編入・転学科、特例措置は成績PDFだけでは確認できません。",
+    "大学の正式な卒業判定ではありません。公式資料と教務窓口で最終確認してください。"
+  ],
+  "unresolved": [
+    "3年次科目履修条件「67単位以上（必修31単位を含む）」は、すべての区分の合計と、すべての区分の必修として読みました。",
+    "選択必修5科目から3科目（6単位）以上は、科目数（3科目以上）で判定しています。",
+    "化学系特別枠（注2）は、生命化学科・環境化学科の指定科目を、成績PDFの「他学科」の欄にあれば第Ⅲ群B群として最大8単位まで数えます。卒業の列にも「化学系特別枠を含め」とあるため、卒業の条件にも数えています。",
+    "B群は条件表の「最大8単位まで算入できる」を、すべての条件（卒業に必要な合計単位を含む）で8単位までとして数えています。合計単位にB群をそれ以上数えられるかは、条件表に書かれていません。",
+    "第Ⅲ群のコースは3年次に選びます。2年次までの学生は、選ぶ予定のコースで判定してください。",
+    "他学科の開設科目は、化学系特別枠などこの条件表に定めのあるものを除き、判定に入れていません。先進工学部の条件表には学部枠（他学科の科目を数える上限）の定めがないためです。卒業に必要な単位に入るかは、学科の掲示や教務課で確認してください。",
+    "大学院接続型コース（SS）の条件（GPA3.0以上、先進工学部特別研究Ⅰ・Ⅱ）は判定していません。このサイトはSSを対象にしていません。",
+    "先進工学部の実際のKu-port成績PDFの書式（見出し・科目名の略し方）は未検証です。",
+    "卒業の判定は年度末のほか、学則の定めにより次年度以降の前期末にも行うことがあります。判定時期の条件はこの形では表せません。"
+  ],
+  "excludedExternal": []
+}
