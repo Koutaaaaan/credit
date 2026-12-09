@@ -1,5 +1,6 @@
 import {
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type MouseEvent,
@@ -222,7 +223,6 @@ export function ResultScreen({
   result,
   email,
   department,
-  pdfName,
   judgedAt,
   unverifiedId,
   transferred,
@@ -237,7 +237,6 @@ export function ResultScreen({
   result: Outlook;
   email: string;
   department: string;
-  pdfName: string;
   judgedAt: Date;
   unverifiedId: boolean;
   // 出席番号401以降（転籍・編入学）.
@@ -829,7 +828,6 @@ export function ResultScreen({
             <span className="meta-strong">
               {c.label.split("・")[0]} {department}（{c.entryYear}年度入学）
             </span>
-            <span>成績PDF：{pdfName}</span>
             <span>
               判定日：
               <span className="num">
@@ -980,10 +978,7 @@ export function ResultScreen({
                 className="credit-card"
                 style={{ transform: hover ? "translateY(-8px)" : "none" }}
               >
-                <div className="row-between">
-                  <span className="label-muted">総取得単位</span>
-                  <span className="eyebrow subtle">CREDITS</span>
-                </div>
+                <span className="label-muted">総取得単位</span>
                 <StatNumber
                   value={t(earnedU)}
                   total={goal ? t(goal) : undefined}
@@ -1020,24 +1015,26 @@ export function ResultScreen({
                         style={{ left: at(entryGoal) }}
                       />
                     )}
-                    {thesisU > 0 && (
-                      <div
-                        className="seg-mark thesis"
-                        style={{ left: at(scale - thesisU) }}
-                      />
+                    {goal > 0 && goal < scale && (
+                      <div className="seg-mark" style={{ left: at(goal) }} />
                     )}
                   </div>
-                  <div className="bar-labels">
-                    {entryGoal != null && goal > 0 && (
-                      <span style={{ left: at(entryGoal) }}>
-                        {entryNames.short}{" "}
-                        <span className="num">{t(entryGoal)}</span>
-                      </span>
-                    )}
-                    <span className="end num" style={{ left: at(goal) }}>
-                      {t(goal)}
-                    </span>
-                  </div>
+                  <BarLabels
+                    entry={
+                      entryGoal != null && goal > 0
+                        ? {
+                            at: entryGoal / scale,
+                            label: (
+                              <>
+                                <span className="num">{t(entryGoal)}</span>
+                                <span>{entryNames.short}</span>
+                              </>
+                            ),
+                          }
+                        : undefined
+                    }
+                    goal={{ at: goal / scale, label: t(goal) }}
+                  />
                 </div>
                 <div className={thesisStarted ? "legend three" : "legend"}>
                   {(
@@ -1538,4 +1535,72 @@ export function useToast() {
     return () => clearTimeout(t);
   }, [toast]);
   return [toast, setToast] as const;
+}
+
+// Under the 総取得単位 bar: the 卒論着手 and the goal labels, each centred
+// under its mark (`at`, 0–1 of the bar). The goal's label may stick out past
+// the bar's end (the card's padding has room); at the very end, where no mark
+// is drawn, it ends with the bar instead. The 卒論着手 label moves left only
+// when it would run into the goal's, just enough to clear it.
+function BarLabels({
+  entry,
+  goal,
+}: {
+  entry?: { at: number; label: ReactNode };
+  goal: { at: number; label: string };
+}) {
+  const box = useRef<HTMLDivElement>(null);
+  const entryRef = useRef<HTMLSpanElement>(null);
+  const goalRef = useRef<HTMLSpanElement>(null);
+  const [shift, setShift] = useState({ entry: 0, goal: 0 });
+  useLayoutEffect(() => {
+    const b = box.current,
+      e = entryRef.current,
+      g = goalRef.current;
+    if (!b || !g) return;
+    // How far left a label centred at `centre` must move to end by `limit`.
+    const over = (centre: number, half: number, limit: number) =>
+      centre + half > limit ? centre + half - limit : Math.min(0, centre - half);
+    const fit = () => {
+      const width = b.clientWidth;
+      const goalCentre = width * goal.at;
+      const goalHalf = g.offsetWidth / 2;
+      const goalShift = goal.at >= 1 ? goalHalf : 0;
+      const goalLeft = goalCentre - goalShift - goalHalf;
+      // Only the 卒論着手 label's first line (its number) shares a line with
+      // the goal's; the name below it does not collide.
+      const first = e?.querySelector<HTMLElement>(".num") ?? e;
+      setShift({
+        goal: goalShift,
+        entry:
+          first && entry
+            ? over(width * entry.at, first.offsetWidth / 2, goalLeft - 4)
+            : 0,
+      });
+    };
+    fit();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(fit);
+    [b, e, g].forEach((x) => x && ro.observe(x));
+    return () => ro.disconnect();
+  }, [entry?.at, goal.at, goal.label]);
+  return (
+    <div className="bar-labels" ref={box}>
+      {entry && (
+        <span
+          ref={entryRef}
+          style={{ left: `calc(${entry.at * 100}% - ${shift.entry}px)` }}
+        >
+          {entry.label}
+        </span>
+      )}
+      <span
+        ref={goalRef}
+        className="num"
+        style={{ left: `calc(${goal.at * 100}% - ${shift.goal}px)` }}
+      >
+        {goal.label}
+      </span>
+    </div>
+  );
 }
