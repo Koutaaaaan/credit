@@ -95,9 +95,9 @@ export function LoginScreen({
       </Shape>
       <main className="login-grid">
         <section className="login-copy">
-          <span className="eyebrow" style={rise(200)}>
-            CREDIT CHECK
-          </span>
+          <p className="login-credit" style={rise(200)}>
+            開発：高信頼ソフトウェア開発工学研究室 2026年度ゼミ生
+          </p>
           <h1>
             <span className="login-title" style={rise(320)}>
               <span className={"marker" + (entered ? " on" : "")}>
@@ -108,10 +108,11 @@ export function LoginScreen({
               が、すぐわかる。
             </span>
           </h1>
-          <p className="login-lead" style={rise(600)}>
-            成績PDFを読み込むだけで、必修・選択の進み具合を
-            <br />
-            卒業要件と自動で照合します。
+          <p className="login-lead phrases" style={rise(600)}>
+            <span>成績PDFをアップロードするだけで、</span>
+            <span>卒業までに</span>
+            <span>何をあと何単位</span>
+            <span>取ればいいかがわかります。</span>
           </p>
           <div className="login-action" style={rise(740)}>
             {!configured ? (
@@ -138,10 +139,31 @@ export function LoginScreen({
               </>
             )}
             {onDemoLogin && !blocked && <DemoLogin onLogin={onDemoLogin} />}
-            <p className="muted">
-              このサービスを利用するには、工学院のGmailアドレス（@g.kogakuin.jp）でのログインが必要です。
+            <p className="muted login-note phrases">
+              <span>このサービスを利用するには、</span>
+              <span>工学院のGmailアドレス</span>
+              <span>（@g.kogakuin.jp）での</span>
+              <span>ログインが必要です。</span>
+              <span>成績PDFは判定にだけ使い、</span>
+              <span>保存しません。</span>
             </p>
           </div>
+          <p
+            className="login-disclaimer phrases"
+            style={{
+              opacity: entered ? 1 : 0,
+              transition: "opacity 900ms var(--ease-out) 1300ms",
+            }}
+          >
+            <span>本サービスは</span>
+            <span>工学院大学の公式サービスではなく、</span>
+            <span>学生が運営する</span>
+            <span>非公式のツールです。</span>
+            <br />
+            <span>判定結果は目安のため、</span>
+            <span>最終的な卒業要件の確認は</span>
+            <span>ご自身で行ってください。</span>
+          </p>
         </section>
         <aside
           className="login-art"
@@ -249,19 +271,6 @@ export function LoginScreen({
             </div>
           </div>
         </aside>
-        <p
-          className="login-disclaimer"
-          style={{
-            opacity: entered ? 1 : 0,
-            transition: "opacity 900ms var(--ease-out) 1300ms",
-          }}
-        >
-          本サービスは工学院大学の公式サービスではなく、学生が運営する非公式のツールです。
-          <br />
-          判定結果は目安のため、最終的な卒業要件の確認はご自身で行ってください。
-          <br />
-          成績PDFと成績はこの端末のブラウザ内だけで処理し、外部へ送信・保存しません。
-        </p>
       </main>
       {overlay}
     </div>
