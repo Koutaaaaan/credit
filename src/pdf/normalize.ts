@@ -220,10 +220,10 @@ export function parseTextLines(
         continue;
       }
 
-      // Fallback for PDFs without a header row: explicit interchange format or
-      // whole-line name match. Not Ku-port; used by synthetic fixtures/tests.
-      if (new RegExp(String.raw`^学籍番号\s*[:：]?\s*(${STUDENT})$`).test(text))
-        continue;
+      // Without the Ku-port header row, only the explicit interchange format
+      // (6 cells split by | or tab) is read; it is what synthetic fixtures and
+      // tests use. Any other line is not a grade: a PDF that is not a Ku-port
+      // 成績一覧表 (slides, notices, a handbook) must not turn into grades.
       const cells = text.split(/[|\t]/).map((s) => s.trim());
       if (cells.length === 6) {
         const course = matchCourse(c, cells[0], cells[1]);
@@ -234,13 +234,6 @@ export function parseTextLines(
           evaluation: cells[3],
           year: cells[4],
           status: statuses[cells[5]] ?? "unknown",
-        });
-      } else {
-        const course = matchCourse(c, text);
-        const placement = c.placements.find((p) => p.courseId === course?.id);
-        push(text, row, {
-          courseId: course?.id ?? "",
-          credits: placement?.credits ?? "",
         });
       }
     }

@@ -274,7 +274,7 @@ export default function App() {
       );
     if (!parsed.grades.length)
       throw new Error(
-        "成績の行を見つけられませんでした。Ku-portの成績一覧表のPDFか確認してください。",
+        "Ku-portの成績一覧表のPDFではないようです。Ku-portから成績一覧表をPDFで出力して選んでください。",
       );
     const gs = parsed.grades.map((g) => ({ ...g, confirmed: true }));
     const r = evaluate(c, gs);
