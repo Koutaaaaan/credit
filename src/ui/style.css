@@ -138,8 +138,16 @@
   flex-direction: column;
   align-items: flex-start;
 }
+/* 開発者の表記: just above the heading. */
+.login-credit {
+  margin: 0 0 var(--space-5);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-ui);
+  color: var(--teal-600);
+}
 .login h1 {
-  margin: var(--space-6) 0 0;
+  margin: 0;
   line-height: var(--lh-tight);
   color: var(--text-strong);
 }
@@ -179,20 +187,32 @@
   letter-spacing: var(--ls-body);
   color: var(--text-body);
 }
+/* Japanese lines break between phrases, never inside a word. */
+.phrases {
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+.phrases > span {
+  display: inline-block;
+}
+.login-note {
+  font-weight: var(--fw-medium);
+}
 .login-action {
   margin-top: var(--space-10);
-  width: 420px;
+  width: 440px;
   max-width: 100%;
   display: flex;
   flex-direction: column;
   align-items: stretch;
   gap: var(--space-4);
 }
+/* Google's button is at most 400px wide: keep it on the text's left edge. */
 .google-slot {
   width: 100%;
   min-height: 44px;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
 }
 .login-art {
   position: relative;
@@ -300,9 +320,10 @@
   letter-spacing: 0;
   color: var(--sun-300);
 }
+/* At the end of the left column, two lines that do not wrap on a PC. */
 .login-disclaimer {
-  grid-column: 1 / -1;
-  margin: 0;
+  margin: var(--space-10) 0 0;
+  white-space: nowrap;
   font-size: var(--fs-xs);
   line-height: 1.8;
   letter-spacing: var(--ls-body);
@@ -1624,6 +1645,9 @@ label.master-info {
   .login-sub {
     font-size: 30px;
   }
+  .login-disclaimer {
+    white-space: normal;
+  }
 }
 @media (max-width: 760px) {
   .result-meta {
@@ -2065,5 +2089,75 @@ body.dev-mode::after {
   .how-row > span:first-child,
   .how-counts {
     grid-column: 1 / -1;
+  }
+}
+
+/* ---------- short PC screens (e.g. 1366x768: about 657px visible) ----------
+   The first view fits without scrolling: the login screen down to its
+   disclaimer, and the result screen's hero (見出し and the 総取得単位 card).
+   Wide-and-tall screens keep the design's sizes. */
+@media (min-width: 901px) and (max-height: 820px) {
+  .login-grid {
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-6);
+    row-gap: var(--space-6);
+  }
+  .login-art {
+    width: 480px;
+    height: 496px;
+  }
+  .login-art-inner {
+    transform: scale(0.8);
+  }
+  .login-lead {
+    margin-top: var(--space-6);
+  }
+  .login-action {
+    margin-top: var(--space-8);
+  }
+}
+@media (min-width: 1201px) and (max-height: 820px) {
+  .login-grid {
+    grid-template-columns: minmax(0, 600px) 480px;
+  }
+  .topbar {
+    padding-top: var(--space-4);
+  }
+  .container {
+    padding-top: var(--space-2);
+  }
+  .result-meta {
+    padding-bottom: var(--space-3);
+  }
+  .hero {
+    padding-top: var(--space-6);
+  }
+  .hero h1 {
+    margin-top: var(--space-4);
+    font-size: 56px;
+  }
+  .hero-lead {
+    margin-top: var(--space-4);
+  }
+  .thesis-pill {
+    margin-top: var(--space-6);
+    padding-top: var(--space-2);
+    padding-bottom: var(--space-2);
+  }
+  .thesis-pill + .thesis-pill {
+    margin-top: var(--space-3);
+  }
+  .hero-art {
+    min-height: 0;
+  }
+  .credit-card {
+    padding: var(--space-6) var(--space-8);
+    gap: var(--space-4);
+  }
+  .credit-card .stat-number.xl .stat-value {
+    font-size: 72px;
+  }
+  .credit-card .legend {
+    padding-top: var(--space-4);
   }
 }
