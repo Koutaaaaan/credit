@@ -57,3 +57,36 @@ test("結果のスマートフォン表示", async ({ page }, info) => {
     fullPage: true,
   });
 });
+
+test("成績PDFの出し方：ポップアップで手順を見て、閉じても画面はそのまま", async ({
+  page,
+}) => {
+  await signIn(page);
+  await page.getByRole("button", { name: "成績PDFの出し方を見る" }).click();
+  const dialog = page.getByRole("dialog", { name: "成績PDFの出し方" });
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole("listitem")).toHaveCount(4);
+  await expect(dialog.getByRole("img")).toHaveCount(3);
+  // Only Ku-Port opens in a new tab; the upload screen stays.
+  const link = dialog.getByRole("link", { name: /キューポートを開く/ });
+  await expect(link).toHaveAttribute("href", "https://ku-port.sc.kogakuin.ac.jp/");
+  await expect(link).toHaveAttribute("target", "_blank");
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  await expect(page.getByLabel("成績PDF", { exact: true })).toBeAttached();
+
+  // After a reading error, the same dialog opens next to 「別のPDFを選ぶ」.
+  await page.getByLabel("成績PDF", { exact: true }).setInputFiles({
+    name: "notice.pdf",
+    mimeType: "application/pdf",
+    buffer: Buffer.from(pdf("Fictional course")),
+  });
+  await expect(page.getByRole("alert")).toBeVisible();
+  await page
+    .getByRole("button", { name: "成績PDFの出し方を見る" })
+    .last()
+    .click();
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole("button", { name: "閉じる" }).click();
+  await expect(page.getByRole("button", { name: "別のPDFを選ぶ" })).toBeVisible();
+});

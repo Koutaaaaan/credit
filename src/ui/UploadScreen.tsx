@@ -5,9 +5,11 @@ import {
   Button,
   FileDropzone,
   FileItem,
+  Icon,
   Shape,
   useEntered,
 } from "./ds";
+import { PdfHowTo } from "./PdfHowTo";
 import { TopBar } from "./TopBar";
 
 type Phase = "empty" | "selected" | "processing" | "error";
@@ -49,6 +51,8 @@ export function UploadScreen({
   const [progress, setProgress] = useState(0);
   const [fileError, setFileError] = useState("");
   const [readError, setReadError] = useState("");
+  // 成績PDFの出し方; the screen keeps its state while it is open.
+  const [howTo, setHowTo] = useState(false);
   const timers = useRef<number[]>([]);
   useEffect(() => () => timers.current.forEach(clearInterval), []);
   const pick = (f: File) => {
@@ -147,6 +151,18 @@ export function UploadScreen({
           <p className="lead-lg" style={rise(460)}>
             Ku-portから出力した成績PDFを選ぶだけ。卒業要件との照合は自動で行います。
           </p>
+          {/* The entrance motion sits on a wrapper so the button keeps its own
+              hover and press transitions. */}
+          <div style={rise(530)}>
+            <button
+              type="button"
+              className="howto-button"
+              onClick={() => setHowTo(true)}
+            >
+              <Icon name="circle-help" size={20} />
+              成績PDFの出し方を見る
+            </button>
+          </div>
           <div className="account-info" style={rise(600)}>
             <div className="account-head">
               <span className="label-muted">
@@ -280,13 +296,20 @@ export function UploadScreen({
                   >
                     {readError}
                   </Alert>
-                  <div>
+                  <div className="error-actions">
                     <Button
                       variant="outline"
                       iconLeft="folder-open"
                       onClick={reset}
                     >
                       別のPDFを選ぶ
+                    </Button>
+                    <Button
+                      variant="ghost"
+                      iconLeft="circle-help"
+                      onClick={() => setHowTo(true)}
+                    >
+                      成績PDFの出し方を見る
                     </Button>
                   </div>
                 </>
@@ -295,6 +318,7 @@ export function UploadScreen({
           )}
         </section>
       </main>
+      {howTo && <PdfHowTo onClose={() => setHowTo(false)} />}
     </div>
   );
 }
