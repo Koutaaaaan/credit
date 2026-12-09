@@ -204,11 +204,14 @@ try {
     );
     for (const l of lines) console.log(`  ${l}`);
   }
-  const years = existsSync(facultyDir)
-    ? (await readdir(facultyDir)).map(Number).filter((y) => y < spec.entryYear)
+  // The previous entry year; for the first year a faculty has (adding an
+  // older year, such as 2023 after 2024), the next one.
+  const others = existsSync(facultyDir)
+    ? (await readdir(facultyDir)).map(Number).filter((y) => y && y !== spec.entryYear)
     : [];
-  if (years.length) {
-    const prev = Math.max(...years);
+  const earlier = others.filter((y) => y < spec.entryYear);
+  if (others.length) {
+    const prev = earlier.length ? Math.max(...earlier) : Math.min(...others);
     const lines = diffYears(
       await load(join(facultyDir, String(prev))),
       curricula,

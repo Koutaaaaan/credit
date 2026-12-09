@@ -139,14 +139,39 @@ async function readRuledTable(
   };
   const groupCuts = bands(left);
   const sectionCuts = bands(groupRight);
-  const byY = new Map<number, Item[]>();
-  for (const i of items) {
-    if (i.y >= headerY - 1) continue;
-    const y = Math.round(i.y / 3) * 3;
-    (byY.get(y) ?? byY.set(y, []).get(y)!).push(i);
+  // One row = items within 2pt of the row's top item. Fixed 3pt buckets split
+  // a row whose cells sit a fraction apart across a bucket edge (2023年度版:
+  // 「講義・演習」 at y 604.7, the rest of its row at 604.4). Only the name
+  // column and those right of it: the group and 区分 labels on the left are
+  // read by band, and their letters sit between rows.
+  // A vertical 区分 label can run one letter into the name column (建築デザイン
+  //学科 2023: 「…住環境福祉」, 「福」「祉」 at x 142 beside names at 141.6). Such
+  // a letter continues a run of single letters to its left, about 5pt apart.
+  const spill = new Set(
+    items.filter(
+      (i) =>
+        i.s.length === 1 &&
+        i.x >= nameLeft - 1 &&
+        items.some(
+          (j) =>
+            j.s.length === 1 &&
+            j.x < nameLeft - 1 &&
+            near(j.y, i.y, 0.5) &&
+            i.x - j.x > 3 &&
+            i.x - j.x < 6.5,
+        ),
+    ),
+  );
+  const byY: Item[][] = [];
+  for (const i of items
+    .filter((i) => i.y < headerY - 1 && i.x >= nameLeft - 1 && !spill.has(i))
+    .sort((a, b) => b.y - a.y)) {
+    const last = byY.at(-1);
+    if (last && last[0].y - i.y < 2) last.push(i);
+    else byY.push([i]);
   }
   const rows: TableRow[] = [];
-  for (const [, row] of [...byY].sort((a, b) => b[0] - a[0])) {
+  for (const row of byY) {
     row.sort((a, b) => a.x - b.x);
     const at = (name: string) => {
       const x = col(name);
@@ -159,13 +184,14 @@ async function readRuledTable(
       .filter((i) => i.x >= nameLeft - 1 && i.x < nameRight - 1)
       .map((i) => i.s)
       .join("");
-    const credits = at("単位数");
+    // 2023年度版の一部は「2単位」「1年」をひとつの文字で書く。
+    const credits = at("単位数").replace(/単位$/, "");
     const y = row[0].y;
     rows.push({
       name,
       kind: at("選必種別"),
       form: at("授業形態"),
-      year: at("学年"),
+      year: at("学年").replace(/年$/, ""),
       term: at("履修期"),
       credits: NUMBER.test(credits) ? credits : "",
       group: label(groupCuts, y, left, groupRight),
