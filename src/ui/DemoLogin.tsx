@@ -7,41 +7,34 @@ import { demoDepartments } from "../data/registry";
 // `npm run dev`, and on the published site only when the URL has `?dev`
 // (App.tsx). Nothing is sent anywhere: as for a student, the grade PDF is read
 // in the browser. The PDF's student number is not checked.
+// 学部総合 (JX・DX) and entry years without data are in the pickers.
 const presets = [
-  { number: "JX24001", note: "2024年度・情報学部 学科未定（学科を選ぶ画面）" },
   { number: "J124401", note: "2024年度・転籍/編入学（出席番号401以降）" },
-  { number: "J127001", note: "2027年度（未対応→便覧PDFから取り込み）" },
-  { number: "DX24001", note: "2024年度・建築学部総合（学科を選ぶ画面）" },
 ];
 
 const departments = demoDepartments();
-const faculties = [...new Set(departments.map((d) => d.facultyLabel))];
+const years = [...new Set(departments.map((d) => d.entryYear))].sort();
 
 export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {
+  // 入学年度 first: it decides which 学部 and 学科 have data.
+  const firstYear = departments.find((d) => !d.unsupported)?.entryYear ?? 0;
+  const [year, setYear] = useState(firstYear);
+  const inYear = departments.filter((d) => d.entryYear === year);
+  const faculties = [...new Set(inYear.map((d) => d.facultyLabel))];
   const [faculty, setFaculty] = useState(faculties[0] ?? "");
-  const years = [
-    ...new Set(
-      departments
-        .filter((d) => d.facultyLabel === faculty)
-        .map((d) => d.entryYear),
-    ),
-  ].sort();
-  const [year, setYear] = useState(years[0] ?? 0);
-  const inYear = departments.filter(
-    (d) => d.facultyLabel === faculty && d.entryYear === year,
-  );
-  const [number, setNumber] = useState(inYear[0]?.studentNumber ?? "");
-  // Another 学部 or 年度 starts again from its first 学科.
-  const pick = (f: string, y?: number) => {
-    const ys = departments
-      .filter((d) => d.facultyLabel === f)
-      .map((d) => d.entryYear);
-    const nextYear = y !== undefined && ys.includes(y) ? y : Math.min(...ys);
-    setFaculty(f);
-    setYear(nextYear);
+  const inFaculty = inYear.filter((d) => d.facultyLabel === faculty);
+  const [number, setNumber] = useState(inFaculty[0]?.studentNumber ?? "");
+  // Another 年度 keeps the 学部 when it has that year; another 年度 or 学部
+  // starts again from its first 学科.
+  const pick = (y: number, f: string) => {
+    const fs = departments.filter((d) => d.entryYear === y);
+    const nextFaculty = fs.some((d) => d.facultyLabel === f)
+      ? f
+      : (fs[0]?.facultyLabel ?? "");
+    setYear(y);
+    setFaculty(nextFaculty);
     setNumber(
-      departments.find((d) => d.facultyLabel === f && d.entryYear === nextYear)
-        ?.studentNumber ?? "",
+      fs.find((d) => d.facultyLabel === nextFaculty)?.studentNumber ?? "",
     );
   };
   const [free, setFree] = useState("");
@@ -51,7 +44,7 @@ export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {
     <div className="demo-login">
       <strong>開発者モード</strong>
       <p className="muted">
-        学部・入学年度・学科を選ぶと、Googleログインなしでその学生として入ります。成績PDFの学籍番号との照合はしません（PDFはこの端末の中だけで読みます）。
+        入学年度・学部・学科を選ぶと、Googleログインなしでその学生として入ります。成績PDFの学籍番号との照合はしません（PDFはこの端末の中だけで読みます）。
       </p>
       <form
         className="demo-pick"
@@ -61,30 +54,33 @@ export function DemoLogin({ onLogin }: { onLogin: (email: string) => void }) {
         }}
       >
         <label>
+          入学年度
+          <select
+            value={year}
+            onChange={(e) => pick(Number(e.target.value), faculty)}
+          >
+            {years.map((y) => (
+              <option key={y} value={y}>
+                {y}年度
+                {departments.some((d) => d.entryYear === y && d.unsupported)
+                  ? "（未対応）"
+                  : ""}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
           学部
-          <select value={faculty} onChange={(e) => pick(e.target.value, year)}>
+          <select value={faculty} onChange={(e) => pick(year, e.target.value)}>
             {faculties.map((f) => (
               <option key={f}>{f}</option>
             ))}
           </select>
         </label>
         <label>
-          入学年度
-          <select
-            value={year}
-            onChange={(e) => pick(faculty, Number(e.target.value))}
-          >
-            {years.map((y) => (
-              <option key={y} value={y}>
-                {y}年度
-              </option>
-            ))}
-          </select>
-        </label>
-        <label>
           学科
           <select value={number} onChange={(e) => setNumber(e.target.value)}>
-            {inYear.map((d) => (
+            {inFaculty.map((d) => (
               <option key={d.studentNumber} value={d.studentNumber}>
                 {d.departmentLabel}
               </option>
