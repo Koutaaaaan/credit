@@ -957,6 +957,10 @@
   justify-content: space-between;
   gap: var(--space-3);
 }
+/* Without the 卒論 column, once it is on the grade PDF. */
+.legend.three {
+  grid-template-columns: repeat(3, auto);
+}
 .legend > span {
   display: flex;
   flex-direction: column;
@@ -1801,7 +1805,8 @@ label.master-info {
   .credit-card {
     padding: var(--space-6);
   }
-  .legend {
+  .legend,
+  .legend.three {
     grid-template-columns: repeat(2, auto);
   }
   .short-row {
