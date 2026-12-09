@@ -261,7 +261,17 @@ export function ResultScreen({
   const [showAll, setShowAll] = useState<Record<string, boolean>>({});
   const reqRef = useRef<HTMLElement>(null);
   const { projected, planned } = result;
-  const hasThesis = result.thesisEntry.results.length > 0;
+  // The 卒論 on the grade PDF (履修中 or passed): the student has started it,
+  // so its 着手条件 is behind them. Being taken in the 後期 means this is the
+  // last term before graduation.
+  const thesisRows = projected.counted.filter(
+    (x) => x.placement.section === "thesis",
+  );
+  const thesisStarted = thesisRows.length > 0;
+  const month = judgedAt.getMonth() + 1;
+  const lastTerm =
+    thesisRows.some((x) => x.enrolled) && (month >= 10 || month <= 3);
+  const hasThesis = result.thesisEntry.results.length > 0 && !thesisStarted;
   const onThesisTab = tab === "thesis" && hasThesis;
   const rules = onThesisTab ? result.thesisEntry.results : result.results;
   // The same rules once the 履修中 courses are passed.
@@ -318,7 +328,8 @@ export function ResultScreen({
   const gradTotal = result.results.find(isTotal);
   const thesisTotal = result.thesisEntry.results.find(isTotal);
   const goal = gradTotal?.required ?? 0;
-  const entryGoal = thesisTotal?.required;
+  // Its mark on the bar, until the 卒論 has started.
+  const entryGoal = thesisStarted ? undefined : thesisTotal?.required;
 
   // Credits (×100) passed, being taken this term, and the 卒論 assumed.
   const earnedU = result.earned;
@@ -641,6 +652,15 @@ export function ResultScreen({
         ? `${[nowU > 0 && `今学期の履修中科目（${t(nowU)}単位）`, thesisU > 0 && `${thesisName}（${t(thesisU)}単位）`].filter(Boolean).join("と")}を取得すれば、卒業条件をすべて満たします。`
         : "";
 
+  // 足りない単位: what the total is left after (the same as the hero's), and
+  // that it is the sum of the rows listed.
+  const shortTitle = `${[nowU > 0 && "履修中の科目", thesisU > 0 && thesisShort].filter(Boolean).join("と")}${nowU > 0 || thesisU > 0 ? "をすべて取っても、" : ""}あと${t(need)}単位足りません`;
+  const rowCount = shorts.length + (free > 0 ? 1 : 0);
+  const shortSum =
+    rowCount > 1 && catShort + free === need
+      ? `並んでいる${rowCount}つを合わせた単位数です。`
+      : "";
+
   // The bar: passed, 履修中, still missing, then the 卒論 assumed.
   const scale = Math.max(goal, earnedU + nowU + need + thesisU, 1);
   const at = (u: number) => `${(u / scale) * 100}%`;
@@ -715,7 +735,22 @@ export function ResultScreen({
           : nowU > 0
             ? `履修中の${t(nowU)}単位を取得しても、あと${t(progressGapNow)}単位です`
             : `条件まで、あと${t(progressGap)}単位です`;
-  const nextSteps: [string, string][] = isShort
+  const nextSteps: [string, string][] = isShort && lastTerm
+    ? [
+        [
+          "今期の卒業に足りない分を、教務窓口に相談する",
+          `${nowU > 0 ? `履修中の${t(nowU)}単位をすべて取得しても、` : ""}今期の卒業にはあと${t(need)}単位足りません${shorts.length ? `（${shorts.map((x) => x.name).join("・")}${free > 0 ? "・区分を問わない分" : ""}）` : ""}。卒業の時期と履修のしかたを、早めに教務窓口で確認してください。`,
+        ],
+        ...(nowU > 0
+          ? [
+              [
+                `履修中の${t(nowU)}単位を取り切る`,
+                "不足の計算は、履修中の単位をすべて取得する前提です。落とすと、その分だけ不足が増えます。",
+              ] as [string, string],
+            ]
+          : []),
+      ]
+    : isShort
     ? [
         [
           "来期の履修登録で、不足分を優先する",
@@ -1003,7 +1038,7 @@ export function ResultScreen({
                     </span>
                   </div>
                 </div>
-                <div className="legend">
+                <div className={thesisStarted ? "legend three" : "legend"}>
                   {(
                     [
                       ["earned", "取得済み", earnedU],
@@ -1011,7 +1046,10 @@ export function ResultScreen({
                       ["thesis", thesisName, thesisU],
                       ["short", "不足", need],
                     ] as const
-                  ).map(([k, label, u]) => (
+                  )
+                    // A 卒論 already taken is in 取得済み or 履修中.
+                    .filter(([k]) => !(k === "thesis" && thesisStarted))
+                    .map(([k, label, u]) => (
                     <span key={k}>
                       <span className="legend-key">
                         <i className={`seg ${k}`} />
@@ -1047,7 +1085,9 @@ export function ResultScreen({
                       <strong>{s.name}</strong>
                     </span>
                     <ShortAmount value={t(s.short)} />
-                    <span className="short-hint">来期に履修</span>
+                    <span className="short-hint">
+                      {lastTerm ? "卒業までに必要" : "来期に履修"}
+                    </span>
                   </button>
                 ))}
                 {free > 0 && (
@@ -1062,8 +1102,9 @@ export function ResultScreen({
                 )}
               </div>
               <div className="short-note">
-                <strong>合計で{t(need)}単位が足りません</strong>
+                <strong>{shortTitle}</strong>
                 <span>
+                  {shortSum}
                   {shorts.length
                     ? `区分の条件がある${t(catShort)}単位を先に埋めてください。行をクリックすると、その区分の取得状況に移動します。`
                     : "区分の条件はすべて満たしています。総取得単位だけが不足しています。"}
