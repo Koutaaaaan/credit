@@ -262,7 +262,9 @@ export function selectManualCurriculum(
 
 // 開発者モード（DemoLogin）: every department of every entry year with data,
 // with a student number that signs in as it (出席番号001). A department with
-// コース asks for the コース after sign-in, as for a student.
+// コース asks for the コース after sign-in, as for a student; 学部総合 (JX・DX)
+// asks for the department. The year before the first and after the last with
+// data try the screen that imports the rules from the student's handbook PDF.
 export function demoDepartments() {
   const faculties = institution.facultyPrefixes as Record<string, Faculty>;
   const out: {
@@ -270,21 +272,46 @@ export function demoDepartments() {
     entryYear: number;
     departmentLabel: string;
     studentNumber: string;
+    // No data for this entry year (the handbook import screen).
+    unsupported: boolean;
   }[] = [];
-  for (const [letter, f] of Object.entries(faculties))
-    for (const [code, d] of Object.entries(f.departments)) {
-      const years = new Set(
-        registry
-          .filter((c) => c.faculty === f.id && c.department === d.id)
-          .map((c) => c.entryYear),
-      );
-      for (const y of years)
+  const allYears = registry.map((c) => c.entryYear);
+  const extra = allYears.length
+    ? [Math.min(...allYears) - 1, Math.max(...allYears) + 1]
+    : [];
+  const number = (letter: string, code: string, y: number) =>
+    `${letter}${code}${String(y).slice(-2)}001`;
+  for (const [letter, f] of Object.entries(faculties)) {
+    const ofFaculty = registry.filter((c) => c.faculty === f.id);
+    const years = [...new Set(ofFaculty.map((c) => c.entryYear))];
+    for (const y of [...years, ...extra].sort((a, b) => a - b)) {
+      const unsupported = !years.includes(y);
+      for (const [code, d] of Object.entries(f.departments)) {
+        const has = ofFaculty.some(
+          (c) => c.department === d.id && c.entryYear === y,
+        );
+        const tracks = ofFaculty.some((c) => c.department === d.id && c.track);
+        if (!has && !unsupported) continue;
         out.push({
           facultyLabel: f.label,
           entryYear: y,
-          departmentLabel: d.label,
-          studentNumber: `${letter}${code}${String(y).slice(-2)}001`,
+          departmentLabel:
+            unsupported && tracks
+              ? `${d.label}（コース別のため取り込めない）`
+              : d.label,
+          studentNumber: number(letter, code, y),
+          unsupported,
+        });
+      }
+      if (f.undecided)
+        out.push({
+          facultyLabel: f.label,
+          entryYear: y,
+          departmentLabel: `${f.label}総合（${letter}${f.undecided}・学科を選ぶ）`,
+          studentNumber: number(letter, f.undecided, y),
+          unsupported,
         });
     }
+  }
   return out;
 }
