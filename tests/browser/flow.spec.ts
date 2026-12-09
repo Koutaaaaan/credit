@@ -1,13 +1,13 @@
-import { pdf } from "./pdf-fixture";
+import { gradeRow, pdf } from "./pdf-fixture";
 import { AUTH_HOSTS, fakeGoogle, pressSignIn, signIn } from "./google-fixture";
 import { test, expect, type Page } from "@playwright/test";
 
-// Chooses a synthetic PDF; judging starts by itself.
+// Chooses a synthetic PDF with one grade row; judging starts by itself.
 async function judge(page: Page, text: string) {
   await page.getByLabel("成績PDF", { exact: true }).setInputFiles({
     name: "fictional.pdf",
     mimeType: "application/pdf",
-    buffer: Buffer.from(pdf(text)),
+    buffer: Buffer.from(pdf(gradeRow(text))),
   });
   await expect(page.getByText("fictional.pdf")).toBeVisible();
 }
@@ -40,7 +40,7 @@ test("ファイルを選ぶと自動で判定し、直後なら「ファイル�
   const file = {
     name: "fictional.pdf",
     mimeType: "application/pdf",
-    buffer: Buffer.from(pdf("Fictional course")),
+    buffer: Buffer.from(pdf(gradeRow("Fictional course"))),
   };
   await input.setInputFiles(file);
   await expect(
@@ -291,6 +291,21 @@ test("PDF内の学籍番号が違えば判定しない", async ({ page }) => {
   );
   await page.getByRole("button", { name: "別のPDFを選ぶ" }).click();
   await expect(page.getByText("成績PDFをここにドロップ")).toBeVisible();
+});
+
+test("成績一覧表ではないPDF（文章だけ）は判定しない", async ({ page }) => {
+  await signIn(page);
+  await page.getByLabel("成績PDF", { exact: true }).setInputFiles({
+    name: "notice.pdf",
+    mimeType: "application/pdf",
+    buffer: Buffer.from(pdf("Fictional course")),
+  });
+  await expect(page.getByRole("alert")).toContainText(
+    "Ku-portの成績一覧表のPDFではないようです",
+  );
+  await expect(page.getByRole("heading", { level: 1 })).not.toContainText(
+    "卒業まで",
+  );
 });
 
 test("修正画面：行の除外と復元", async ({ page }) => {

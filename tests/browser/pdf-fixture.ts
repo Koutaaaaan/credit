@@ -1,3 +1,8 @@
+// One grade row in the interchange format the reader accepts without a
+// Ku-port header (name | code | credits | evaluation | year | status).
+// A plain line of text is not a grade: the PDF is refused as not a 成績一覧表.
+export const gradeRow = (name: string) => `${name} | | | | | unknown`;
+
 export function pdf(text: string) {
   const stream = `BT /F1 12 Tf 40 700 Td (${text}) Tj ET`;
   const objs = [

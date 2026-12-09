@@ -1,4 +1,4 @@
-import { pdf } from "./pdf-fixture";
+import { gradeRow, pdf } from "./pdf-fixture";
 import { test, expect } from "@playwright/test";
 import { encryptedPdf } from "./encrypted-fixture";
 import { signIn } from "./google-fixture";
@@ -42,7 +42,7 @@ test("結果のスマートフォン表示", async ({ page }, info) => {
   await page.getByLabel("成績PDF", { exact: true }).setInputFiles({
     name: "fictional.pdf",
     mimeType: "application/pdf",
-    buffer: Buffer.from(pdf("Fictional course")),
+    buffer: Buffer.from(pdf(gradeRow("Fictional course"))),
   });
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "卒業まで",

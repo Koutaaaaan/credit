@@ -211,3 +211,25 @@ describe("Ku-port成績一覧表の列解析", () => {
     expect(r.grades[0].provenance.page).toBe(3);
   });
 });
+
+describe("成績一覧表ではないPDF", () => {
+  it("見出し行がなければ、科目名と同じ行や文章の行を成績として読まない", () => {
+    // 講義資料・お知らせ・学修案内など：科目名がそのまま1行に書かれていても成績ではない。
+    const r = parseTextLines(
+      [
+        row(1, [[40, "情報学基礎論I"]]),
+        row(1, [[40, "第12回 コンピュータアーキテクチャ"]]),
+        row(1, [[40, "学籍番号 J124000"]]),
+      ],
+      official,
+    );
+    expect(r.grades).toEqual([]);
+    expect(r.identifiers).toEqual(["J124000"]);
+  });
+  it("見出し行がなくても、テスト用の区切り形式（6列）は読む", () => {
+    const text = "情報学基礎論I | | 2 | B | 2024 | 修得";
+    const r = parseTextLines([row(1, [[40, text]])], official);
+    expect(r.grades).toHaveLength(1);
+    expect(r.grades[0].status).toBe("earned");
+  });
+});
