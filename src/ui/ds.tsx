@@ -1048,6 +1048,7 @@ export function FileDropzone({
         </div>
         <div
           role={error ? "alert" : undefined}
+          className="phrases"
           style={{
             fontSize: 14,
             lineHeight: 1.8,

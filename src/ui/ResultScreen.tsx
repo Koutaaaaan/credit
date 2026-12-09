@@ -930,7 +930,8 @@ export function ResultScreen({
                 </a>
               </div>
             )}
-            {hasProgression && (
+            {/* A 4年生 (卒論 started) is past it, like the 卒論着手条件. */}
+            {hasProgression && !thesisStarted && (
               <div className="thesis-pill">
                 <StatusBadge status={progressState} size="lg">
                   {progressBadge}

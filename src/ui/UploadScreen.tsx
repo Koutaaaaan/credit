@@ -148,8 +148,11 @@ export function UploadScreen({
             <br />
             アップロード
           </h1>
-          <p className="lead-lg" style={rise(460)}>
-            Ku-portから出力した成績PDFを選ぶだけ。卒業要件との照合は自動で行います。
+          <p className="lead-lg phrases" style={rise(460)}>
+            <span>Ku-portから出力した</span>
+            <span>成績PDFを選ぶだけ。</span>
+            <span>卒業要件との照合は</span>
+            <span>自動で行います。</span>
           </p>
           {/* The entrance motion sits on a wrapper so the button keeps its own
               hover and press transitions. */}
