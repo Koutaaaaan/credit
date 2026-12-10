@@ -2,7 +2,8 @@
 // browser: finds the curriculum table and the 進級・卒業条件表, reads the table,
 // and draws the conditions page so the student can check the numbers against
 // it. Nothing is sent anywhere.
-import { getDocument, OPS } from "pdfjs-dist";
+// The same legacy build as read.ts, which also sets its worker.
+import { getDocument, OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { documentOptions } from "./read";
 import { readCourseTable } from "../curriculum-import/courseTable";
 import {
