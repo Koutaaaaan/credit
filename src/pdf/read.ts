@@ -1,6 +1,8 @@
 // The legacy build: the default build calls Promise.try and
 // Uint8Array.prototype.toHex without fallbacks, so older phones (iOS before
-// 18.2, Chrome before 140) failed to read any PDF.
+// 18.2, Chrome before 140) failed to read any PDF. Even the legacy build
+// iterates a ReadableStream with for await, which Safari lacks: polyfills.
+import "./polyfills";
 import {
   getDocument,
   GlobalWorkerOptions,
