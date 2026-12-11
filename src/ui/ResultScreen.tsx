@@ -12,6 +12,7 @@ import { creditText, matches, units, type Curriculum } from "../domain/schema";
 import {
   Blob,
   Button,
+  Icon,
   RequirementRow,
   Shape,
   StatNumber,
@@ -196,7 +197,9 @@ interface Row {
   key: string;
   name: string;
   rule?: Rule;
-  noReq?: { earned: string; text: string; badge: string };
+  // A row with no 必要単位: its text (in place of the bar) and 履修中 credits.
+  // With courses it opens like the other rows.
+  noReq?: { earned: string; text?: string; pending?: number; badge: string };
   details: Detail[];
   note?: string;
   courses?: Course[];
@@ -391,12 +394,10 @@ export function ResultScreen({
   const externalCounts =
     specialExpr?.type !== "credits" ||
     !!specialExpr.selector.sections?.includes("external");
-  // Counted and 履修中 courses of a rule, 履修中 first.
-  const coursesOf = (r: Rule): Course[] => {
-    const e = r.expression;
-    if (e.type !== "credits") return [];
-    return projected.counted
-      .filter((x) => !x.assumed && matches(x.placement, e.selector))
+  // Counted and 履修中 courses a selector picks, 履修中 first.
+  const coursesIn = (selector: Parameters<typeof matches>[1]): Course[] =>
+    projected.counted
+      .filter((x) => !x.assumed && matches(x.placement, selector))
       .map((x) => ({
         id: x.placement.courseId,
         name: x.name,
@@ -405,6 +406,10 @@ export function ResultScreen({
         mustPass: x.enrolled && mustPassIds.has(x.placement.courseId),
       }))
       .sort((a, b) => Number(b.enrolled) - Number(a.enrolled));
+  // Those of a rule.
+  const coursesOf = (r: Rule): Course[] => {
+    const e = r.expression;
+    return e.type === "credits" ? coursesIn(e.selector) : [];
   };
 
   // Rows of the requirement groups for the selected tab. Rules not placed in a
@@ -469,14 +474,22 @@ export function ResultScreen({
           name: "キャリア支援科目",
           noReq: {
             earned: sectionCredits(["I-d"]),
-            text:
-              "区分ごとの必要単位はありません。取得した単位は総取得単位に含まれます。" +
-              (pendingCredits(["I-d"]) > 0
-                ? `履修中：${creditText(pendingCredits(["I-d"]))}単位。`
-                : ""),
+            pending: num(pendingCredits(["I-d"])),
             badge: "条件なし",
           },
-          details: [],
+          details: [
+            { label: "必要単位", value: "なし" },
+            ...(pendingCredits(["I-d"]) > 0
+              ? [
+                  {
+                    label: "履修中",
+                    value: `${creditText(pendingCredits(["I-d"]))} 単位`,
+                  },
+                ]
+              : []),
+          ],
+          note: "取得した単位は総取得単位に含まれます。",
+          courses: coursesIn({ sections: ["I-d"] }),
         },
       ].filter((x): x is Row => !!x),
     },
@@ -1182,27 +1195,17 @@ export function ResultScreen({
                           />
                         ) : (
                           r.noReq && (
-                            <div className="req-row none">
-                              <span className="req-name">
-                                <span>{r.name}</span>
-                              </span>
-                              <span className="req-bar none-text">
-                                {r.noReq.text}
-                              </span>
-                              <span className="req-value">
-                                <strong>{r.noReq.earned}</strong>
-                                <small>単位</small>
-                              </span>
-                              <span className="req-badge">
-                                <StatusBadge status="none">
-                                  {r.noReq.badge}
-                                </StatusBadge>
-                              </span>
-                              <span />
-                            </div>
+                            <NoReqRow
+                              name={r.name}
+                              {...r.noReq}
+                              open={!!open[r.key]}
+                              onClick={
+                                r.courses ? () => toggle(r.key) : undefined
+                              }
+                            />
                           )
                         )}
-                        {r.rule && open[r.key] && (
+                        {(r.rule || r.courses) && open[r.key] && (
                           <div className="details">
                             {r.details.map((d) => (
                               <div className="detail" key={d.label}>
@@ -1521,6 +1524,73 @@ function CourseChips({
         <button type="button" className="text-button" onClick={onToggle}>
           {all ? "折りたたむ" : `すべての科目を表示（${courses.length}科目）`}
         </button>
+      )}
+    </div>
+  );
+}
+
+// A row with no 必要単位 (キャリア支援科目, the 卒論 on the 卒論着手 tab): text or
+// nothing in place of the bar, the credits with 履修中 as 「+○」, and a
+// chevron when it opens.
+function NoReqRow({
+  name,
+  earned,
+  text,
+  pending,
+  badge,
+  open,
+  onClick,
+}: {
+  name: string;
+  earned: string;
+  text?: string;
+  pending?: number;
+  badge: string;
+  open: boolean;
+  onClick?: () => void;
+}) {
+  return (
+    <div
+      className={"req-row none" + (onClick ? " clickable" : "")}
+      role={onClick ? "button" : undefined}
+      tabIndex={onClick ? 0 : undefined}
+      aria-expanded={onClick ? open : undefined}
+      onClick={onClick}
+      onKeyDown={(e) => {
+        if (onClick && (e.key === "Enter" || e.key === " ")) {
+          e.preventDefault();
+          onClick();
+        }
+      }}
+    >
+      <span className="req-name">
+        <span>{name}</span>
+      </span>
+      <span className="req-bar none-text">{text}</span>
+      <span className="req-value">
+        <strong>{earned}</strong>
+        {!!pending && (
+          <em className="req-now" title="履修中">
+            +{pending}
+          </em>
+        )}
+        <small>単位</small>
+      </span>
+      <span className="req-badge">
+        <StatusBadge status="none">{badge}</StatusBadge>
+      </span>
+      {onClick ? (
+        <Icon
+          name="chevron-right"
+          size={20}
+          color="var(--text-subtle)"
+          style={{
+            transform: open ? "rotate(90deg)" : "none",
+            transition: "transform var(--dur-base) var(--ease-out)",
+          }}
+        />
+      ) : (
+        <span />
       )}
     </div>
   );
