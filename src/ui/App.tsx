@@ -19,6 +19,11 @@ import {
   loadChosenDepartment,
   saveChosenDepartment,
 } from "../data/chosen-department";
+import {
+  clearScreenSession,
+  loadScreenSession,
+  saveScreenSession,
+} from "../data/screen-session";
 import { DepartmentDialog } from "./DepartmentDialog";
 import { logout } from "../auth/session";
 import { LoginScreen } from "./LoginScreen";
@@ -63,94 +68,220 @@ const withDepartment = (a: Account, curriculumId: string): Account => {
   };
 };
 
+// The student's imported rules become the account's curriculum (参考).
+const withImported = (a: Account, v: SelfImported): Account => {
+  registerSelfImported(v.curriculum, v.master);
+  const label =
+    a.selfImport?.departments.find((d) => d.id === v.curriculum.department)
+      ?.label ?? "";
+  return {
+    ...a,
+    curriculum: v.curriculum,
+    department: `${a.faculty} ${label}`,
+    selfImported: true,
+  };
+};
+
+// The signed-in student number decides the curriculum. Only a JX student
+// (department not in the number) picks the department, in a dialog right
+// after sign-in; the pick is kept in this browser for the next sign-in.
+const enter = (
+  email: string,
+): { account: Account; step: Step } | { blocked: string } => {
+  const parsed = parseStudentNumber(email.split("@")[0] ?? "");
+  const curriculum = registry.find((x) => x.id === parsed.curriculumId) ?? null;
+  // Entry year without data: import from the student's own handbook PDF,
+  // or reuse what they imported on this device before.
+  if (!parsed.supported && parsed.selfImport) {
+    const info = parsed.selfImport;
+    const base: Account = {
+      email,
+      student: parsed.normalized,
+      curriculum: null,
+      faculty: info.facultyLabel,
+      department: "",
+      entryYear: info.entryYear,
+      choices: [],
+      choiceKind: "department",
+      transferred: parsed.transferred,
+      selfImport: info,
+    };
+    const saved = loadSelfCurriculum(parsed.normalized);
+    return saved &&
+      saved.curriculum.entryYear === info.entryYear &&
+      info.departments.some((d) => d.id === saved.curriculum.department)
+      ? { account: withImported(base, saved), step: "upload" }
+      : { account: base, step: "self" };
+  }
+  if (!parsed.supported || (!curriculum && !parsed.choices.length))
+    return {
+      blocked: `${email} の学籍番号から、対応しているカリキュラムを判定できませんでした。現在の対応範囲は ${registry.map((x) => x.label).join("、")} です。別年度・別学科のルールへは切り替えません。`,
+    };
+  const base: Account = {
+    email,
+    student: parsed.normalized,
+    curriculum,
+    faculty: parsed.facultyLabel ?? "",
+    department: curriculum
+      ? `${parsed.facultyLabel} ${parsed.departmentLabel}`
+      : "",
+    entryYear: Number(parsed.entryYear),
+    choices: parsed.choices,
+    choiceKind: parsed.choiceKind ?? "department",
+    transferred: parsed.transferred,
+  };
+  const saved = parsed.choices.length
+    ? loadChosenDepartment(
+        parsed.normalized,
+        parsed.choices.map((x) => x.curriculumId),
+      )
+    : undefined;
+  return {
+    account: saved ? withDepartment(base, saved) : base,
+    step: curriculum || saved ? "upload" : "department",
+  };
+};
+
+const evaluate = (c: Curriculum, gs: Grade[]) => {
+  try {
+    return evaluateOutlook(c, gs, { master: masterFor(c) });
+  } catch {
+    throw new Error(
+      "ルールデータの検証に失敗しました。判定せず、管理者へ確認してください。",
+    );
+  }
+};
+
 // 開発者モード (DemoLogin): `npm run dev`, or the published site with `?dev`
 // in its URL (https://…/kute-sotsugyo-check/?dev).
 const devMode =
   import.meta.env.DEV || new URLSearchParams(location.search).has("dev");
 
+// The screen is named after the # of the address (…/#result), so a page
+// loaded again opens where the student was.
+const steps: Step[] = ["login", "department", "self", "upload", "editor", "result"];
+const stepInUrl = () => {
+  const s = location.hash.slice(1) as Step;
+  return steps.includes(s) ? s : undefined;
+};
+const showStep = (step: Step) => {
+  const url = new URL(location.href);
+  url.hash = step === "login" ? "" : step;
+  if (url.href !== location.href) history.replaceState(history.state, "", url);
+};
+
+// After the page is loaded again in the same tab: the signed-in student and
+// their grades come back from the tab's storage, the result is judged again,
+// and the screen in the address opens. Anything that no longer fits (rules
+// changed, a department picked since) falls back to the upload screen.
+interface Restored {
+  account: Account;
+  step: Step;
+  demo: boolean;
+  grades: Grade[];
+  discarded: Grade[];
+  focusIds: string[];
+  pdfIds: string[];
+  judgedAt: Date;
+  result: Result | null;
+}
+const restore = (): Restored | undefined => {
+  const s = loadScreenSession();
+  if (!s) return undefined;
+  const e = enter(s.email);
+  if ("blocked" in e) return undefined;
+  const { account } = e;
+  const c = account.curriculum;
+  const same = e.step === "upload" && !!c && c.id === s.curriculumId;
+  const grades = same ? s.grades : [];
+  let result: Result | null = null;
+  if (grades.length && c)
+    try {
+      result = evaluate(c, grades);
+    } catch {
+      // Judged again on the next upload.
+    }
+  const wanted = stepInUrl();
+  const step =
+    e.step !== "upload"
+      ? e.step
+      : wanted === "editor" && grades.length
+        ? "editor"
+        : wanted === "result" && result
+          ? "result"
+          : "upload";
+  return {
+    account,
+    step,
+    demo: s.demo && devMode,
+    grades,
+    discarded: same ? s.discarded : [],
+    focusIds: same ? s.focusIds : [],
+    pdfIds: same ? s.pdfIds : [],
+    judgedAt: new Date(s.judgedAt),
+    result,
+  };
+};
+
 export default function App() {
-  const [step, setStep] = useState<Step>("login");
-  const [account, setAccount] = useState<Account | null>(null);
+  const [restored] = useState(restore);
+  const [step, setStep] = useState<Step>(restored?.step ?? "login");
+  const [account, setAccount] = useState<Account | null>(
+    restored?.account ?? null,
+  );
   const [blocked, setBlocked] = useState("");
-  const [grades, setGrades] = useState<Grade[]>([]);
-  const [discarded, setDiscarded] = useState<Grade[]>([]);
+  const [grades, setGrades] = useState<Grade[]>(restored?.grades ?? []);
+  const [discarded, setDiscarded] = useState<Grade[]>(
+    restored?.discarded ?? [],
+  );
   // Rows needing review when the correction screen opened. Kept fixed so a row
   // does not vanish from the list the moment it is fixed.
-  const [focusIds, setFocusIds] = useState<string[]>([]);
-  const [pdfIds, setPdfIds] = useState<string[]>([]);
-  const [judgedAt, setJudgedAt] = useState(new Date());
-  const [result, setResult] = useState<Result | null>(null);
+  const [focusIds, setFocusIds] = useState<string[]>(
+    restored?.focusIds ?? [],
+  );
+  const [pdfIds, setPdfIds] = useState<string[]>(restored?.pdfIds ?? []);
+  const [judgedAt, setJudgedAt] = useState(
+    () => restored?.judgedAt ?? new Date(),
+  );
+  const [result, setResult] = useState<Result | null>(
+    restored?.result ?? null,
+  );
   const [toast, setToast] = useToast();
   // The department dialog reopened from the upload screen (変更).
   const [deptOpen, setDeptOpen] = useState(false);
+  // 開発者モード only: any student number, without Google. The PDF's student
+  // number is not checked, so one PDF can be tried under every pattern.
+  const [demo, setDemo] = useState(restored?.demo ?? false);
   useEffect(() => {
     window.scrollTo(0, 0);
+    showStep(step);
   }, [step]);
+  // Kept in this tab while signed in, for a page loaded again.
+  useEffect(() => {
+    if (!account || step === "login") {
+      clearScreenSession();
+      return;
+    }
+    saveScreenSession({
+      email: account.email,
+      demo,
+      curriculumId: account.curriculum?.id,
+      grades,
+      discarded,
+      focusIds,
+      pdfIds,
+      judgedAt: judgedAt.toISOString(),
+    });
+  }, [account, step, demo, grades, discarded, focusIds, pdfIds, judgedAt]);
 
-  // The signed-in student number decides the curriculum. Only a JX student
-  // (department not in the number) picks the department, in a dialog right
-  // after sign-in; the pick is kept in this browser for the next sign-in.
   const onLogin = (email: string) => {
-    const parsed = parseStudentNumber(email.split("@")[0] ?? "");
-    const curriculum =
-      registry.find((x) => x.id === parsed.curriculumId) ?? null;
-    // Entry year without data: import from the student's own handbook PDF,
-    // or reuse what they imported on this device before.
-    if (!parsed.supported && parsed.selfImport) {
-      const info = parsed.selfImport;
-      const base: Account = {
-        email,
-        student: parsed.normalized,
-        curriculum: null,
-        faculty: info.facultyLabel,
-        department: "",
-        entryYear: info.entryYear,
-        choices: [],
-        choiceKind: "department",
-        transferred: parsed.transferred,
-        selfImport: info,
-      };
-      const saved = loadSelfCurriculum(parsed.normalized);
-      if (
-        saved &&
-        saved.curriculum.entryYear === info.entryYear &&
-        info.departments.some((d) => d.id === saved.curriculum.department)
-      ) {
-        setAccount(withImported(base, saved));
-        setStep("upload");
-      } else {
-        setAccount(base);
-        setStep("self");
-      }
+    const e = enter(email);
+    if ("blocked" in e) {
+      setBlocked(e.blocked);
       return;
     }
-    if (!parsed.supported || (!curriculum && !parsed.choices.length)) {
-      setBlocked(
-        `${email} の学籍番号から、対応しているカリキュラムを判定できませんでした。現在の対応範囲は ${registry.map((x) => x.label).join("、")} です。別年度・別学科のルールへは切り替えません。`,
-      );
-      return;
-    }
-    const base: Account = {
-      email,
-      student: parsed.normalized,
-      curriculum,
-      faculty: parsed.facultyLabel ?? "",
-      department: curriculum
-        ? `${parsed.facultyLabel} ${parsed.departmentLabel}`
-        : "",
-      entryYear: Number(parsed.entryYear),
-      choices: parsed.choices,
-      choiceKind: parsed.choiceKind ?? "department",
-      transferred: parsed.transferred,
-    };
-    const saved = parsed.choices.length
-      ? loadChosenDepartment(
-          parsed.normalized,
-          parsed.choices.map((x) => x.curriculumId),
-        )
-      : undefined;
-    setAccount(saved ? withDepartment(base, saved) : base);
-    setStep(curriculum || saved ? "upload" : "department");
+    setAccount(e.account);
+    setStep(e.step);
   };
   const chooseDepartment = (curriculumId: string) => {
     if (!account) return;
@@ -161,9 +292,6 @@ export default function App() {
     setDeptOpen(false);
     setStep("upload");
   };
-  // 開発者モード only: any student number, without Google. The PDF's student
-  // number is not checked, so one PDF can be tried under every pattern.
-  const [demo, setDemo] = useState(false);
   const onDemoLogin = (email: string) => {
     setDemo(true);
     onLogin(email);
@@ -172,19 +300,6 @@ export default function App() {
   useEffect(() => {
     document.body.classList.toggle("dev-mode", demo);
   }, [demo]);
-  // The student's imported rules become the account's curriculum (参考).
-  const withImported = (a: Account, v: SelfImported): Account => {
-    registerSelfImported(v.curriculum, v.master);
-    const label =
-      a.selfImport?.departments.find((d) => d.id === v.curriculum.department)
-        ?.label ?? "";
-    return {
-      ...a,
-      curriculum: v.curriculum,
-      department: `${a.faculty} ${label}`,
-      selfImported: true,
-    };
-  };
   const signOut = () => {
     setDeptOpen(false);
     setAccount(null);
@@ -197,15 +312,6 @@ export default function App() {
     setDemo(false);
     setStep("login");
     void logout();
-  };
-  const evaluate = (c: Curriculum, gs: Grade[]) => {
-    try {
-      return evaluateOutlook(c, gs, { master: masterFor(c) });
-    } catch {
-      throw new Error(
-        "ルールデータの検証に失敗しました。判定せず、管理者へ確認してください。",
-      );
-    }
   };
 
   const departmentDialog = (a: Account, onClose?: () => void) => (
