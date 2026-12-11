@@ -3,6 +3,7 @@
 // and draws the conditions page so the student can check the numbers against
 // it. Nothing is sent anywhere.
 // The same legacy build as read.ts, which also sets its worker.
+import "./polyfills";
 import { getDocument, OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { documentOptions } from "./read";
 import { readCourseTable } from "../curriculum-import/courseTable";

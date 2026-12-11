@@ -34,8 +34,15 @@ const OLD_BROWSER = `
   delete WeakMap.prototype.getOrInsertComputed;
   delete Math.sumPrecise;
 `;
+// Safari cannot iterate a ReadableStream with for await, which pdf.js uses
+// for page text. Removed in the page only: pdf.js may run its worker code in
+// the page, where removing it again would undo the app's polyfill.
+const SAFARI = `
+  delete ReadableStream.prototype[Symbol.asyncIterator];
+  delete ReadableStream.prototype.values;
+`;
 test("古いスマートフォンのブラウザでも成績PDFを読める", async ({ page }) => {
-  await page.addInitScript(OLD_BROWSER);
+  await page.addInitScript(SAFARI + OLD_BROWSER);
   await page.route("**/pdf.worker*", async (route) => {
     const res = await route.fetch();
     await route.fulfill({
