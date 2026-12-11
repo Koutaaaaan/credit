@@ -126,6 +126,54 @@ test("判定・修正・再判定・卒論着手タブ・ログアウト", async
   expect(errors).toEqual([]);
 });
 
+test("読み込み直しても同じ画面と修正した成績のまま。ログアウト後は最初の画面", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await signIn(page);
+  await page.reload();
+  await expect(
+    page.getByRole("heading", { name: /成績PDFを\s*アップロード/ }),
+  ).toBeVisible();
+  await expect(page).toHaveURL(/#upload$/);
+
+  await judge(page, "Fictional course");
+  await page.getByRole("button", { name: /成績を修正する/ }).click();
+  await expect(page).toHaveURL(/#editor$/);
+  await page
+    .getByRole("combobox", { name: "科目 1", exact: true })
+    .selectOption({ index: 1 });
+  await page
+    .getByRole("combobox", { name: "修得状況 1", exact: true })
+    .selectOption("earned");
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "成績の修正" })).toBeVisible();
+  await expect(
+    page.getByRole("combobox", { name: "修得状況 1", exact: true }),
+  ).toHaveValue("earned");
+
+  await page.getByRole("button", { name: "結果を更新する" }).click();
+  await expect(page).toHaveURL(/#result$/);
+  const judged = await title(page).textContent();
+  expect(judged).not.toContain("あと116単位");
+  await page.reload();
+  await expect(title(page)).toHaveText(judged!);
+  // The toast was for the judgement, not for coming back.
+  await expect(
+    page.getByRole("status").filter({ hasText: "判定しました" }),
+  ).toHaveCount(0);
+
+  await page.getByRole("button", { name: "ログアウト" }).click();
+  await expect(page.getByText("あと何単位？")).toBeVisible();
+  await expect(page).not.toHaveURL(/#/);
+  await page.reload();
+  await expect(
+    page.getByRole("button", { name: "Googleでログイン（テスト）" }),
+  ).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
 test("学籍番号JXはログイン直後のポップアップで学科を選び、選んだ学科で判定する", async ({
   page,
 }) => {
@@ -349,7 +397,9 @@ test("スマートフォン幅で横スクロールしない", async ({ page }) 
   expect(await fits()).toBe(true);
 });
 
-test("成績データを外部へ送信・永続保存しない", async ({ page }) => {
+test("成績データを外部へ送信・永続保存しない（タブの中だけに置き、ログアウトで消す）", async ({
+  page,
+}) => {
   const outgoing: string[] = [];
   page.on("request", (r) => {
     const url = r.url();
@@ -368,9 +418,17 @@ test("成績データを外部へ送信・永続保存しない", async ({ page 
   await expect(title(page)).toContainText("卒業まで");
   expect(outgoing).toEqual([]);
   expect(await page.evaluate(() => Object.keys(localStorage))).toEqual([]);
-  expect(await page.evaluate(() => Object.keys(sessionStorage))).toEqual([]);
+  // Kept in this tab only, so a page loaded again comes back to the result.
+  expect(await page.evaluate(() => Object.keys(sessionStorage))).toEqual([
+    "credit-check:screen",
+  ]);
   await page.reload();
+  await expect(title(page)).toContainText("卒業まで");
+  expect(outgoing).toEqual([]);
+  await page.getByRole("button", { name: "ログアウト" }).click();
   await expect(page.getByText("あと何単位？")).toBeVisible();
+  expect(await page.evaluate(() => Object.keys(sessionStorage))).toEqual([]);
+  expect(await page.evaluate(() => Object.keys(localStorage))).toEqual([]);
 });
 
 test("PDF文字抽出と破損・文字なしの復旧可能なエラー", async ({ page }) => {
