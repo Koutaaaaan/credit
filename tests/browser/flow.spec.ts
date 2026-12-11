@@ -132,15 +132,15 @@ test("読み込み直しても同じ画面と修正した成績のまま。ロ�
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await signIn(page);
+  const address = page.url();
   await page.reload();
   await expect(
     page.getByRole("heading", { name: /成績PDFを\s*アップロード/ }),
   ).toBeVisible();
-  await expect(page).toHaveURL(/#upload$/);
 
   await judge(page, "Fictional course");
   await page.getByRole("button", { name: /成績を修正する/ }).click();
-  await expect(page).toHaveURL(/#editor$/);
+  await expect(page.getByRole("heading", { name: "成績の修正" })).toBeVisible();
   await page
     .getByRole("combobox", { name: "科目 1", exact: true })
     .selectOption({ index: 1 });
@@ -154,7 +154,9 @@ test("読み込み直しても同じ画面と修正した成績のまま。ロ�
   ).toHaveValue("earned");
 
   await page.getByRole("button", { name: "結果を更新する" }).click();
-  await expect(page).toHaveURL(/#result$/);
+  await expect(title(page)).toContainText("卒業まで");
+  // The address does not change from screen to screen.
+  expect(page.url()).toBe(address);
   const judged = await title(page).textContent();
   expect(judged).not.toContain("あと116単位");
   await page.reload();
@@ -166,11 +168,15 @@ test("読み込み直しても同じ画面と修正した成績のまま。ロ�
 
   await page.getByRole("button", { name: "ログアウト" }).click();
   await expect(page.getByText("あと何単位？")).toBeVisible();
-  await expect(page).not.toHaveURL(/#/);
   await page.reload();
   await expect(
     page.getByRole("button", { name: "Googleでログイン（テスト）" }),
   ).toBeVisible();
+  // A screen name an earlier version put after the # is taken away.
+  await page.goto("/#result");
+  await page.reload();
+  await expect(page.getByText("あと何単位？")).toBeVisible();
+  await expect(page).not.toHaveURL(/#/);
   expect(errors).toEqual([]);
 });
 

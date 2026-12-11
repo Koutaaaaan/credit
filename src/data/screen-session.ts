@@ -6,6 +6,8 @@ import type { Grade } from "../domain/schema";
 // and gone when the tab is closed or the student signs out.
 export interface ScreenSession {
   email: string;
+  // The screen open when the page was left (upload, editor, result…).
+  step: string;
   // 開発者モード: the PDF's student number is not checked.
   demo: boolean;
   // The curriculum the grades were judged under.
@@ -19,7 +21,7 @@ export interface ScreenSession {
 }
 
 const key = "credit-check:screen";
-const version = 1;
+const version = 2;
 
 export function loadScreenSession(
   storage: Pick<Storage, "getItem"> | undefined = globalThis.sessionStorage,
@@ -32,6 +34,7 @@ export function loadScreenSession(
     // Anything else (an older shape, a hand-edited value) starts over.
     return s &&
       typeof s.email === "string" &&
+      typeof s.step === "string" &&
       Array.isArray(s.grades) &&
       Array.isArray(s.discarded) &&
       Array.isArray(s.focusIds) &&
