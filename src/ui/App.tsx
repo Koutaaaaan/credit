@@ -157,23 +157,20 @@ const evaluate = (c: Curriculum, gs: Grade[]) => {
 const devMode =
   import.meta.env.DEV || new URLSearchParams(location.search).has("dev");
 
-// The screen is named after the # of the address (…/#result), so a page
-// loaded again opens where the student was.
-const steps: Step[] = ["login", "department", "self", "upload", "editor", "result"];
-const stepInUrl = () => {
-  const s = location.hash.slice(1) as Step;
-  return steps.includes(s) ? s : undefined;
-};
-const showStep = (step: Step) => {
+// The address stays as it is on every screen. A screen name left after the #
+// by an earlier version (…/#result) is taken away.
+const clearOldHash = () => {
+  if (!/^#(login|department|self|upload|editor|result)$/.test(location.hash))
+    return;
   const url = new URL(location.href);
-  url.hash = step === "login" ? "" : step;
-  if (url.href !== location.href) history.replaceState(history.state, "", url);
+  url.hash = "";
+  history.replaceState(history.state, "", url);
 };
 
-// After the page is loaded again in the same tab: the signed-in student and
-// their grades come back from the tab's storage, the result is judged again,
-// and the screen in the address opens. Anything that no longer fits (rules
-// changed, a department picked since) falls back to the upload screen.
+// After the page is loaded again in the same tab: the signed-in student, their
+// grades and the screen they were on come back from the tab's storage, and the
+// result is judged again. Anything that no longer fits (rules changed, a
+// department picked since) falls back to the upload screen.
 interface Restored {
   account: Account;
   step: Step;
@@ -201,8 +198,8 @@ const restore = (): Restored | undefined => {
     } catch {
       // Judged again on the next upload.
     }
-  const wanted = stepInUrl();
-  const step =
+  const wanted = s.step;
+  const step: Step =
     e.step !== "upload"
       ? e.step
       : wanted === "editor" && grades.length
@@ -224,7 +221,10 @@ const restore = (): Restored | undefined => {
 };
 
 export default function App() {
-  const [restored] = useState(restore);
+  const [restored] = useState(() => {
+    clearOldHash();
+    return restore();
+  });
   const [step, setStep] = useState<Step>(restored?.step ?? "login");
   const [account, setAccount] = useState<Account | null>(
     restored?.account ?? null,
@@ -254,7 +254,6 @@ export default function App() {
   const [demo, setDemo] = useState(restored?.demo ?? false);
   useEffect(() => {
     window.scrollTo(0, 0);
-    showStep(step);
   }, [step]);
   // Kept in this tab while signed in, for a page loaded again.
   useEffect(() => {
@@ -264,6 +263,7 @@ export default function App() {
     }
     saveScreenSession({
       email: account.email,
+      step,
       demo,
       curriculumId: account.curriculum?.id,
       grades,

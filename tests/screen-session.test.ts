@@ -17,6 +17,7 @@ const memory = () => {
 };
 const session: ScreenSession = {
   email: "j124000@g.kogakuin.jp",
+  step: "result",
   demo: false,
   curriculumId: "kogakuin-2024-information-cs-v1",
   grades: [],
@@ -45,7 +46,7 @@ describe("読み込み直したときに戻るための、タブの中の保存"
     expect(loadScreenSession(s)).toBeUndefined();
     s.setItem(
       "credit-check:screen",
-      JSON.stringify({ version: 1, session: { ...session, grades: "x" } }),
+      JSON.stringify({ version: 2, session: { ...session, grades: "x" } }),
     );
     expect(loadScreenSession(s)).toBeUndefined();
   });
