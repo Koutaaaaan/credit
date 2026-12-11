@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useState } from "react";
 import {
   registry,
   masterFor,
@@ -30,6 +30,9 @@ import { LoginScreen } from "./LoginScreen";
 import { UploadScreen } from "./UploadScreen";
 import { ResultScreen, useToast } from "./ResultScreen";
 import { EditorScreen, needsReview } from "./EditorScreen";
+
+// 開発者モード「パターンで試す」: loaded only when it is shown.
+const DevPatterns = lazy(() => import("./DevPatterns"));
 
 type Result = Outlook;
 type Step = "login" | "department" | "self" | "upload" | "editor" | "result";
@@ -407,6 +410,24 @@ export default function App() {
           transferred={account.transferred}
           onLogout={signOut}
           onJudge={judge}
+          extra={
+            demo && c ? (
+              <Suspense fallback={null}>
+                <DevPatterns
+                  c={c}
+                  onJudge={(gs, label) => {
+                    setGrades(gs);
+                    setDiscarded([]);
+                    setPdfIds([]);
+                    setJudgedAt(new Date());
+                    setResult(evaluate(c, gs));
+                    setToast(`パターン「${label}」で判定しました`);
+                    setStep("result");
+                  }}
+                />
+              </Suspense>
+            ) : undefined
+          }
         />
         {deptOpen && departmentDialog(account, () => setDeptOpen(false))}
       </>
