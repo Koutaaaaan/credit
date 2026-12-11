@@ -21,6 +21,39 @@ test("暗号化・破損PDFは理由を示し、別のPDFを選び直せる", as
   await expect(page.getByRole("alert")).toContainText("PDF");
 });
 
+// Features older phones lack (iOS before 18.2, Chrome before 140), removed in
+// the page and in the PDF worker alike.
+const OLD_BROWSER = `
+  delete Promise.try;
+  delete Uint8Array.prototype.toHex;
+  delete Uint8Array.prototype.toBase64;
+  delete Uint8Array.fromBase64;
+  delete Map.prototype.getOrInsert;
+  delete Map.prototype.getOrInsertComputed;
+  delete WeakMap.prototype.getOrInsert;
+  delete WeakMap.prototype.getOrInsertComputed;
+  delete Math.sumPrecise;
+`;
+test("古いスマートフォンのブラウザでも成績PDFを読める", async ({ page }) => {
+  await page.addInitScript(OLD_BROWSER);
+  await page.route("**/pdf.worker*", async (route) => {
+    const res = await route.fetch();
+    await route.fulfill({
+      response: res,
+      body: OLD_BROWSER + (await res.text()),
+    });
+  });
+  await signIn(page);
+  await page.getByLabel("成績PDF", { exact: true }).setInputFiles({
+    name: "fictional.pdf",
+    mimeType: "application/pdf",
+    buffer: Buffer.from(pdf(gradeRow("Fictional course"))),
+  });
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "卒業まで",
+  );
+});
+
 test("PDF以外のファイルは選べない", async ({ page }) => {
   await signIn(page);
   await page.getByLabel("成績PDF", { exact: true }).setInputFiles({
@@ -69,7 +102,10 @@ test("成績PDFの出し方：ポップアップで手順を見て、閉じて�
   await expect(dialog.getByRole("img")).toHaveCount(3);
   // Only Ku-Port opens in a new tab; the upload screen stays.
   const link = dialog.getByRole("link", { name: /キューポートを開く/ });
-  await expect(link).toHaveAttribute("href", "https://ku-port.sc.kogakuin.ac.jp/");
+  await expect(link).toHaveAttribute(
+    "href",
+    "https://ku-port.sc.kogakuin.ac.jp/",
+  );
   await expect(link).toHaveAttribute("target", "_blank");
   await page.keyboard.press("Escape");
   await expect(dialog).toHaveCount(0);
@@ -88,5 +124,7 @@ test("成績PDFの出し方：ポップアップで手順を見て、閉じて�
     .click();
   await expect(dialog).toBeVisible();
   await dialog.getByRole("button", { name: "閉じる" }).click();
-  await expect(page.getByRole("button", { name: "別のPDFを選ぶ" })).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "別のPDFを選ぶ" }),
+  ).toBeVisible();
 });

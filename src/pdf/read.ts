@@ -1,5 +1,11 @@
-import { getDocument, GlobalWorkerOptions } from "pdfjs-dist";
-import worker from "pdfjs-dist/build/pdf.worker.min.mjs?url";
+// The legacy build: the default build calls Promise.try and
+// Uint8Array.prototype.toHex without fallbacks, so older phones (iOS before
+// 18.2, Chrome before 140) failed to read any PDF.
+import {
+  getDocument,
+  GlobalWorkerOptions,
+} from "pdfjs-dist/legacy/build/pdf.mjs";
+import worker from "pdfjs-dist/legacy/build/pdf.worker.min.mjs?url";
 import {
   parseTextLines,
   validatePdfFile,
@@ -26,6 +32,11 @@ export const documentOptions = (data: Uint8Array) => ({
   stopAtErrors: true,
   verbosity: 0,
 });
+function errorDetail(e: unknown) {
+  const text =
+    e instanceof Error ? `${e.name}: ${e.message}` : String(e ?? "不明");
+  return text.length > 120 ? `${text.slice(0, 120)}…` : text;
+}
 export async function readPdf(file: File, c: Curriculum) {
   validatePdfFile(file);
   const bytes = new Uint8Array(await file.arrayBuffer());
@@ -85,8 +96,9 @@ export async function readPdf(file: File, c: Curriculum) {
         "PDFが破損している可能性があります。保存し直してください。",
       );
     if (e instanceof Error && /PDF|ページ|文字行/.test(e.message)) throw e;
+    // Keep the original error so a screenshot of this message tells the cause.
     throw new Error(
-      "PDFを読み取れませんでした。別のPDFでもう一度お試しください。",
+      `PDFを読み取れませんでした。別のPDFでもう一度お試しください。（詳細：${errorDetail(e)}）`,
     );
   } finally {
     await task.destroy();
