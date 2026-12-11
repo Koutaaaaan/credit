@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   Alert,
   Blob,
@@ -30,6 +30,7 @@ export function UploadScreen({
   transferred,
   onLogout,
   onJudge,
+  extra,
 }: {
   email: string;
   department: string;
@@ -43,6 +44,8 @@ export function UploadScreen({
   onLogout: () => void;
   // Reads and assesses the file; resolves with the step that shows the result.
   onJudge: (file: File) => Promise<() => void>;
+  // Shown under the drop area while no file is chosen (開発者モード).
+  extra?: ReactNode;
 }) {
   const entered = useEntered();
   const [hover, setHover] = useState(false);
@@ -231,11 +234,14 @@ export function UploadScreen({
           }}
         >
           {phase === "empty" ? (
-            <FileDropzone
-              onFile={pick}
-              error={fileError || undefined}
-              description="またはボタンからファイルを選択してください（PDF形式・1ファイル）"
-            />
+            <>
+              <FileDropzone
+                onFile={pick}
+                error={fileError || undefined}
+                description="またはボタンからファイルを選択してください（PDF形式・1ファイル）"
+              />
+              {extra}
+            </>
           ) : (
             <div className="file-panel">
               <div className="row-between">

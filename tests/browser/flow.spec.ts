@@ -180,6 +180,38 @@ test("読み込み直しても同じ画面と修正した成績のまま。ロ�
   expect(errors).toEqual([]);
 });
 
+test("開発者モードはPDFなしで、パターンから作った成績で判定できる", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/");
+  const selects = page.locator(".demo-login select");
+  await selects.nth(0).selectOption({ label: "2024年度" });
+  await selects.nth(1).selectOption({ label: "情報学部" });
+  await selects.nth(2).selectOption({ label: "コンピュータ科学科" });
+  await page.getByRole("button", { name: "この学科で入る" }).click();
+  const pattern = page.getByLabel("パターン");
+  await pattern.selectOption({ label: "卒業できる（ちょうど）" });
+  await page.getByRole("button", { name: "このパターンで判定" }).click();
+  await expect(
+    page.getByRole("status").filter({
+      hasText: "パターン「卒業できる（ちょうど）」で判定しました",
+    }),
+  ).toBeVisible();
+  await expect(page.getByText("不足なし", { exact: true })).toBeVisible();
+
+  // The made grades can be changed like those read from a PDF.
+  await page.getByRole("button", { name: /成績を修正する/ }).click();
+  await expect(page.getByRole("heading", { name: "成績の修正" })).toBeVisible();
+  await page.getByRole("button", { name: "取り込み直す" }).click();
+  await page.getByLabel("パターン").selectOption({ label: "何も取っていない（1年生の最初）" });
+  await page.getByRole("button", { name: "このパターンで判定" }).click();
+  // The 卒論 is taken as given, as for a student who has not started it.
+  await expect(title(page)).toContainText("あと116単位");
+  expect(errors).toEqual([]);
+});
+
 test("学籍番号JXはログイン直後のポップアップで学科を選び、選んだ学科で判定する", async ({
   page,
 }) => {

@@ -2116,6 +2116,17 @@ body.dev-mode::after {
 .demo-login p {
   margin: 0;
 }
+/* 開発者モード「パターンで試す」(成績アップロード画面) */
+.dev-patterns {
+  margin-top: var(--space-4);
+}
+.dev-patterns .demo-pick label {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+.dev-patterns .demo-pick select {
+  width: 100%;
+}
 .demo-presets {
   display: flex;
   flex-direction: column;
